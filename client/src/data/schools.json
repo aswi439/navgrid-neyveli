@@ -1,0 +1,191 @@
+[
+  {
+    "id": "sch-1",
+    "name": "Jawahar Higher Secondary School CBSE",
+    "type": "CBSE School",
+    "lat": 11.6099396,
+    "lng": 79.5017521
+  },
+  {
+    "id": "sch-2",
+    "name": "St. Joseph of Cluny Public School, CBSE",
+    "type": "High School",
+    "lat": 11.602874,
+    "lng": 79.4970436
+  },
+  {
+    "id": "sch-3",
+    "name": "Seventhday Adventist N&P School",
+    "type": "General Education",
+    "lat": 11.53607,
+    "lng": 79.489895
+  },
+  {
+    "id": "sch-4",
+    "name": "Sacred Heart Matriculation Hr. Sec. School",
+    "type": "Secondary School",
+    "lat": 11.5365468,
+    "lng": 79.4847353
+  },
+  {
+    "id": "sch-5",
+    "name": "Jawahar Matriculation Higher Secondary School",
+    "type": "Secondary School",
+    "lat": 11.5377223,
+    "lng": 79.4742068
+  },
+  {
+    "id": "sch-6",
+    "name": "JPA Vidyalaya Matriculation School",
+    "type": "Secondary School",
+    "lat": 11.5383734,
+    "lng": 79.4886026
+  },
+  {
+    "id": "sch-7",
+    "name": "AR-Rahmath Matriculation School",
+    "type": "Secondary School",
+    "lat": 11.5393531,
+    "lng": 79.483601
+  },
+  {
+    "id": "sch-8",
+    "name": "Best Play School",
+    "type": "Preschool",
+    "lat": 11.5392863,
+    "lng": 79.4822851
+  },
+  {
+    "id": "sch-9",
+    "name": "Maharishi Vidya Mandir CBSE School",
+    "type": "CBSE School",
+    "lat": 11.6090242,
+    "lng": 79.4945256
+  },
+  {
+    "id": "sch-10",
+    "name": "Kendriya Vidyalaya NLC Neyveli",
+    "type": "CBSE School",
+    "lat": 11.622852,
+    "lng": 79.5111206
+  },
+  {
+    "id": "sch-11",
+    "name": "NLC Higher Secondary School, Mandhaarakkuppam",
+    "type": "Secondary School",
+    "lat": 11.5378543,
+    "lng": 79.4718401
+  },
+  {
+    "id": "sch-12",
+    "name": "St. Paul's Matriculation Higher Secondary School",
+    "type": "Secondary School",
+    "lat": 11.543501,
+    "lng": 79.474802
+  },
+  {
+    "id": "sch-13",
+    "name": "Tagore Matriculation Higher Secondary School",
+    "type": "Secondary School",
+    "lat": 11.5421,
+    "lng": 79.4755
+  },
+  {
+    "id": "sch-14",
+    "name": "Aurobindho Vidhyalaya School",
+    "type": "General Education",
+    "lat": 11.5375,
+    "lng": 79.4812
+  },
+  {
+    "id": "sch-15",
+    "name": "NLC Boys Higher Secondary School (Block 10)",
+    "type": "Boys Higher Secondary",
+    "lat": 11.6095,
+    "lng": 79.4895
+  },
+  {
+    "id": "sch-16",
+    "name": "NLC Girls Higher Secondary School (Block 11)",
+    "type": "Girls Higher Secondary",
+    "lat": 11.61623,
+    "lng": 79.4945
+  },
+  {
+    "id": "sch-17",
+    "name": "NLC Girl's High School (Mandarakuppam)",
+    "type": "Girls High School",
+    "lat": 11.5375,
+    "lng": 79.4715
+  },
+  {
+    "id": "sch-18",
+    "name": "NLC Elementary School",
+    "type": "Elementary School",
+    "lat": 11.5372,
+    "lng": 79.4712
+  },
+  {
+    "id": "sch-19",
+    "name": "St. Antony's Matriculation Higher Secondary School",
+    "type": "Secondary School",
+    "lat": 11.605919,
+    "lng": 79.458103
+  },
+  {
+    "id": "sch-20",
+    "name": "Jawahar Science College",
+    "type": "College",
+    "lat": 11.613466,
+    "lng": 79.468946
+  },
+  {
+    "id": "sch-21",
+    "name": "N.M.J Matriculation School",
+    "type": "Secondary School",
+    "lat": 11.614478,
+    "lng": 79.48534
+  },
+  {
+    "id": "sch-22",
+    "name": "Jawahar CBSE School (CNN Campus)",
+    "type": "CBSE School",
+    "lat": 11.620825,
+    "lng": 79.494839
+  },
+  {
+    "id": "sch-23",
+    "name": "Smart Kids Play School",
+    "type": "Preschool",
+    "lat": 11.622926,
+    "lng": 79.49499
+  },
+  {
+    "id": "sch-24",
+    "name": "Jawahar Annexe Block-9",
+    "type": "Secondary School",
+    "lat": 11.613378,
+    "lng": 79.514764
+  },
+  {
+    "id": "sch-25",
+    "name": "Jawahar School Block-5 Annexe",
+    "type": "Secondary School",
+    "lat": 11.62039,
+    "lng": 79.49766
+  },
+  {
+    "id": "sch-26",
+    "name": "Jawahar Matriculation Higher Secondary School Block-24",
+    "type": "Secondary School",
+    "lat": 11.602777,
+    "lng": 79.503143
+  },
+  {
+    "id": "sch-27",
+    "name": "Junior Jawahar Matric Higher Secondary School",
+    "type": "Secondary School",
+    "lat": 11.622831,
+    "lng": 79.487438
+  }
+]

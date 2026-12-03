@@ -1,0 +1,9 @@
+[
+  { "id": "fuel-1", "name": "EV Charging Station",             "lat": 11.618977860050386, "lng": 79.53793773917921, "subtitle": "Block-1" },
+  { "id": "fuel-2", "name": "IndianOil Petrol Bunk",           "lat": 11.61901180413801,  "lng": 79.53559067137368, "subtitle": "Block-1" },
+  { "id": "fuel-3", "name": "IndianOil Petrol Bunk",           "lat": 11.611818667063693, "lng": 79.48250690315822, "subtitle": "Block-19" },
+  { "id": "fuel-4", "name": "HP Petrol Bunk",                  "lat": 11.603591185344373, "lng": 79.50925539986991, "subtitle": "CBS" },
+  { "id": "fuel-5", "name": "HP Petrol Bunk",                  "lat": 11.626042428704498, "lng": 79.49065749537347, "subtitle": "Block-5" },
+  { "id": "fuel-6", "name": "HP Petrol Bunk",                  "lat": 11.605126252510436, "lng": 79.46620710822066, "subtitle": "Block-21" },
+  { "id": "fuel-7", "name": "Bharat Petrol and CNG Bunk",      "lat": 11.618952961103124, "lng": 79.50620582935103, "subtitle": "Block-10" }
+]

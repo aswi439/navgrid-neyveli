@@ -1,0 +1,3626 @@
+[
+  {
+    "blockNumber": "2",
+    "streetName": "BHARATHIDASAN SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "DOCTOR STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "FIG LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "GOOSE BERRY LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "INDIRA GANDHI SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "MADRAS ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "MANICKAVASAGAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "METTUR STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "N.K.RAMALINGAM SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "OTTAKUTHAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PAPANASAM STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PEN LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PENCIL LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PUKHAZENDHI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "SAILOR LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "SOLDIER LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "T.M.S.MANI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "THUNGABHADRA ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "V.O.CHIDAMBARAM STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "VISITORS ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "-",
+    "type": "SMALL HOSTEL",
+    "houseTypeNumber": 500
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BALOON LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BANGLE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BANGLE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BENCH STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BHARATHIDASAN SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BRAHMAPUTRA ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "COCK LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "COT LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "COT LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "CRADLE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "DISC LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "EMPORIUM ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "FORK LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "FOWL LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HARE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HAT LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HEMP LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "INDIRA GANDHI SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SAMRAT ASHOKAR SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SATHYAMOORTHY SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SATHYAMOORTHY SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SATHYAMOORTHY SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SWAMI VIVEKANANDA SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "TAPE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "TAPTI STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "UMBRELLA STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "UMBRELLA STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BALANCE LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BLACK GRAM LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BRAN LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CAMEL BACK ROAD",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CAMEL BACK ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CORIANDER LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "COTTON SEED LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CROW BAR ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "FISHERMAN LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "GANGA ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "GANGA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "GANGA ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "HIBISCUS STREET",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "HIGH SCHOOL ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "INDIRA GANDHI SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "INDIRA GANDHI SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "INDIRA GANDHI SALAI",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KAMBAR ROAD",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KAMBAR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KAMBAR ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KANJIRA LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KUNDHA STREET",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "MICA LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "MRIDANGAM STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "OIL CAKE LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "PUNJAB ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "PUNJAB ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "RED GRAM LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "SWAMI VIVEKANANDA SALAI",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "SWISS LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "TIRUPPATHUR LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "TURMERIC LANE",
+    "type": "TYPE-Z",
+    "houseTypeNumber": 55
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "FA",
+    "houseTypeNumber": 1001
+  },
+  {
+    "blockNumber": "5",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "5",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "5",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "BEH/BLOCK-6, BEH/BLOCK-17-D, BEH/BLOCK-17-S",
+    "houseTypeNumber": 1002
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "NURSES QRS. INSIDE GH COMP.-NEW",
+    "houseTypeNumber": 60
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "type": "NURSES QRS. INSIDE GH COMP.-OLD",
+    "houseTypeNumber": 65
+  },
+  {
+    "blockNumber": "7",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "BANYAN SQUARE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "BHARATHIDASAN SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CANDLE STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CARPET STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CHIDAMBARAM ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CHIDAMBARAM ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "HORSEMAN LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-G",
+    "houseTypeNumber": 35
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-J",
+    "houseTypeNumber": 45
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-K",
+    "houseTypeNumber": 50
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "MADRAS ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "ROYAPETTAH ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "ROYAPETTAH ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "T.M.S.MANI ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "TAILOR LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "ACCOUNTANT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "BHARATHI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "BHARATHIDASAN SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "COMMUNITY WELFARE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "EAST GRANITE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "EAST PEBBLE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "GREENFIELD NORTH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "GREENFIELD SOUTH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "J.C.BOSE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "JACK TREE EAST LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "JACK TREE WEST LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "KANYAKUMARI STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "LADIES CLUB ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "LECO STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MACHINE EAST LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MACHINE WEST LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MILKMEN LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "NORTH CEMENT STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "NORTH COMB LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "PANRUTI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SANDALWOOD STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SOUTH CEMENT STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SOUTH COMB ROAD",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEAVERS LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEST GRANITE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEST PEBBLE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WRITERS NORTH STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WRITERS SOUTH STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "-",
+    "type": "SMALL HOSTEL BL-2 AND KITCHENS",
+    "houseTypeNumber": 505
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "-",
+    "type": "SMALL HOSTEL",
+    "houseTypeNumber": 500
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "AEROPLANE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "AXE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "BHAVANI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "BHOPAL ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "EMERALD STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "FLUTE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "GOLDEN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "GRAPE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "GRAPE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "HIGH SCHOOL ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "JAPANESE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MAGICIAN STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MAT LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MORSING LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MYNA LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "NANDHI ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "NEEDLE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "NEEDLE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "PUNJAB ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "RAMALINGAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "TABALA LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THIRUVALLUVAR SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THREAD LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "ARCH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "ARROW STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "BOLT LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "BRACKET STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "CHENGALPET ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "COIR LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DAGGER LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DEER STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DEER STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DUCK LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "FRENCH STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "FRENCH STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "GATAM LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "GATAM LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "HIGH SCHOOL ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "HOOK LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "KUNDAN TANK STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "LANCE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "LILY LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "N.S.C.BOSE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "NAGERCOIL ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PARROT LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PIGEON LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PONDICHERRY ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SCREW LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SWORD ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "T.T.KRISHNAMACHARI SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "-",
+    "type": "408-QTRS.",
+    "houseTypeNumber": 115
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "-",
+    "type": "QRS ABOVE MAIN BAZAAR SHOPS",
+    "houseTypeNumber": 815
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "ADZE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "ARECANUT LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BAKERY LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BEE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BIRD LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BIRD LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BIRD LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "CUP LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "HOOK LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "IMPHAL STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "JAMMU ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "K.N.SUBBARAMAN SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "KASHMIR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "MANIPUR STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "MOSQUE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SEMAPHORE ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "T.T.KRISHNAMACHARI SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "WIRE NAIL LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "-",
+    "type": "TYPE-IV",
+    "houseTypeNumber": 90
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "A.SRINIVASAN SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "C.V.RAMAN SALAI",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "C.V.RAMAN SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "C.V.RAMAN SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MATE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MEDAL LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MEDAL LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MURUGAN KOIL STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "NEW STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PILLOW LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PINAPPLE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PLOUGH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PUPIL LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "QUILT LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RABBIT LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RABINDRANATH TAGORE SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RUG LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SCALE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SCULPTURE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SMITH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SPOON STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "WARRIOR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "WARRIOR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "15",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "15",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "-",
+    "type": "TYPE-IV",
+    "houseTypeNumber": 90
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "AMARAVATHY ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "ARALI LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "CHIMINY LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "CO-OP. BANK ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "CO-OP. BANK ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "GARDNER LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-G",
+    "houseTypeNumber": 35
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-J",
+    "houseTypeNumber": 45
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "MANIMEKALAI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "PEARL LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POST OFFICE ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER EAST LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER NORTH LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER NORTH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER SOUTH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "SUN HEDGE LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TAMARIND STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TELEPHONE EXCHANGE ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TELEPHONE EXCHANGE ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "VELLORE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ALUMINIUM STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BACHELOR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BANGALORE ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BANGALORE ROAD",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BRASS LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "COIMBATORE ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "COIMBATORE ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "DIAMOND ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "GUHA LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "KETHU STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "M.G.ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "MAMOOTI LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "OILMEN STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PALAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PATTINATHAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PLANTAIN TREE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PRINTERS STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SAMANDHI LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SPADE LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SUN FLOWER STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "THIRUVALLUVAR SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TIN SMITH LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TOWN CLUB ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TURKEY STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "VANGI LANE (BANK ROAD)",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "WIREMAN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "WIREMAN ROAD",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "APPAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "AUROBINDO STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "BELL LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "BRIDGE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CARPENTER ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CHENGALPET ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "COCONUT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CORAL SQUARE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DANISH ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DATE TREE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DOME SQUARE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "EAST ASWIN STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "EAST PIER STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "GARLAND SQUARE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "KAMARAJ ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "M.G.ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "N.S.C.BOSE ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "N.S.C.BOSE ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "NORTH VELI LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ORISSA ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PALMYRAH STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PANA SQUARE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PIPE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "RIGHT ANGLE LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ROSE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "SAINIK ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "SOUTH VELI STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "THAMBARAPARANI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "TOPAZ LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WELDER STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WEST ASWIN STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WEST PIER LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "-",
+    "type": "408-QTRS.",
+    "houseTypeNumber": 115
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "-",
+    "type": "QRS ABOVE MAIN BAZAAR SHOPS",
+    "houseTypeNumber": 815
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "AUROBINDO STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "BOMBAY CRESCENT",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "BOMBAY CRESCENT",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "COLEROON STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "GNANASAMBANDAR ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "GUJARAT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "K.N.SUBBARAMAN SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "KATTLAI LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "LIME STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MAHARASHTRA ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MERCHANT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MOON ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "NORTH ARCOT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "ORANGE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "PEA COCK STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "PULLAMBADI LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "RUBY ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "SOUTH ARCOT ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "SWEEDISH ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "TANA LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "TWENTY HOUSE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "-",
+    "type": "EXECUTIVE HOSTEL - BL.20",
+    "houseTypeNumber": 810
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "A.SRINIVASAN SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "A.SRINIVASAN SALAI",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AUROBINDO STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AUSTRALIAN ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BALAGANGADHAR THILAK SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BIHAR STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BOW SQUARE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BRINJAL STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CASURINA STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CHEMISTRY STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CHISEL STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "GOPALAKRISHNA GOKHALE STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "GOPALAKRISHNA GOKHALE STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "GREEN GRASS LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "HUNTER LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "MURUGAN KOIL STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "NELLIKUPPAM LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "RABINDRANATH TAGORE SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "RANCHI STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "SARDAR VALLABHAI PATEL ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "VEENA STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "21",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "22",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "22",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "22",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "23",
+    "streetName": "-",
+    "type": "CONTRACTORS COLONY-Y",
+    "houseTypeNumber": 705
+  },
+  {
+    "blockNumber": "23",
+    "streetName": "-",
+    "type": "CONTRACTOR'S COLONY - Z",
+    "houseTypeNumber": 710
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "-",
+    "type": "TYPE-IV",
+    "houseTypeNumber": 90
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BOREWELL LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BUCKET WHEEL ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BUCKET WHEEL ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BULL DOZER STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CHURCH ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CONVEYOR STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CONVEYOR STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CRAWLER STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "DRILLER STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "DUMPER STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "DUMPER STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "FAILING LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "GADILAM STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "H.K.GHOSE LANE",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "H.K.GHOSE LANE",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAMBULINGA MUDALIAR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAMBULINGA MUDALIAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-G",
+    "houseTypeNumber": 35
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-H",
+    "houseTypeNumber": 40
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "KOORAIPETTAI STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "LIGNITE ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "LIGNITE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "M.G.ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "MINE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "MINERAL STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "NORTH PUMP LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "PILOT QUARRY LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "SAND STONE ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "SAND STONE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "SOUTH PUMP LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "TRACTOR STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 10 AND 27 / HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 120
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 125
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "type": "SMALL HOSTEL BL-2 AND KITCHENS",
+    "houseTypeNumber": 505
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "type": "SMALL HOSTEL",
+    "houseTypeNumber": 500
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "AVVAYAR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "AVVAYAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "CARPENTER ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "CASHEW STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "CASHEW STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "EAST CHESS STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "EAST CHESS STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "ENGINEER ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "FENCE STREET",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GERMAN ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GRASS HOPPER LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GREEN SQUARE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "HAND CART STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "KERALA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "M.G.ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "MESON STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "MIDDLE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "MIDDLE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "NORTH CHESS LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "PARK CLUB ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "PONNIAYAR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "PONNIAYAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "RED SQUARE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "SOUTH CHESS LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "THIRU VE KA SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "THIRU VE KA SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "WEST CHESS LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "WOOD CUTTER LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "WOOD CUTTER LANE",
+    "type": "FLY ASH QUARTERS-BL 4 / FLY ASH QUARTERS-BL 25",
+    "houseTypeNumber": 100
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "AMPHERE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "AMPHERE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BOILER ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BOKHARO ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BOKHARO ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BROADWAY ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BROADWAY ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "CABLE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "CABLE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "COPPER STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "COPPER STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EARTH STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EARTH STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EAST CLIP LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EAST CLIP LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "ELECTRIC LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "ELECTRIC LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MAGNET STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MAGNET STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MANIMUTHAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MOSCOW ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MOSCOW ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MYSORE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "NEW STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "NORTH ISLAND STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "NORTH ISLAND STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "OHM LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "POSITIVE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "PYLON LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "RAJAJI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SHORT STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SHORT STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SOUTH ISLAND STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SOUTH ISLAND STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SUNDARAR ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SUNDARAR ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TABLE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TABLE LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TURBINE ROAD",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TURBINE ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "U.V.SWAMINATHA IYER SALAI",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "U.V.SWAMINATHA IYER SALAI",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "VOLT LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WATT LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WATT LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WEST CLIP LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WOOD APPLE STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WOOD APPLE STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 125
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "SMALL HOSTEL BL-2 AND KITCHENS",
+    "houseTypeNumber": 505
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "SMALL HOSTEL",
+    "houseTypeNumber": 500
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "TRAINEE HOSTEL BLOCK-27",
+    "houseTypeNumber": 520
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "VISITOR'S HOSTEL (OLD)",
+    "houseTypeNumber": 1004
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "type": "VISITOR'S HOSTEL (NEW)",
+    "houseTypeNumber": 1003
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALKALI LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALMOND LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALMOND LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALWAYE ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALWAYE ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "AMBEDKAR ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "AMMONIA STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "AMMONIA STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ANNA ROAD",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "BUNSEN ALLEY LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "BUNSEN ALLEY LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "COMPRESSOR LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "COMPRESSOR LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "DELHI ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "FOUR HOUSE LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "FOUR HOUSE LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "GOLD SMITH LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "GOLD SMITH LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "HYDROGEN LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ITALIAN AVENUE",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ITALIAN AVENUE",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "LANTERN STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "LANTERN STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MARGOSA LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MARGOSA LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MERCURY LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MERCURY LANE",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MURUGAN KOIL STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "NANGAL ROAD",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "NORTH DRUM LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "OXYGEN LANE",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "PERUMAL KOIL STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "PERUMAL KOIL STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "RAJENDRA PRASAD ROAD",
+    "type": "TYPE-F",
+    "houseTypeNumber": 30
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "SOUTH DRUM STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "SUGAR CANE LANE",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "U.V.SWAMINATHA IYER SALAI",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "UREA STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VELLYANKUPPAM STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VELLYANKUPPAM STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VELLYANKUPPAM STREET",
+    "type": "TYPE-D",
+    "houseTypeNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VISITORS HOSTEL EAST STREET",
+    "type": "TYPE-B",
+    "houseTypeNumber": 10
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VISITORS HOSTEL EAST STREET",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VISITORS HOSTEL WEST ROAD",
+    "type": "TYPE-C",
+    "houseTypeNumber": 15
+  },
+  {
+    "blockNumber": "28",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "28",
+    "streetName": "-",
+    "type": "BLOCK28-LOW COST HOUSE",
+    "houseTypeNumber": 95
+  },
+  {
+    "blockNumber": "28",
+    "streetName": "-",
+    "type": "SAINIK BARRAKS-BL 28",
+    "houseTypeNumber": 110
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "CONTRACTOR'S COLONY - X",
+    "houseTypeNumber": 700
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "CONTRACTORS COLONY-Y",
+    "houseTypeNumber": 705
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "CONTRACTOR'S COLONY - Z",
+    "houseTypeNumber": 710
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "HOSTEL TYPE-BL 17,25 AND 27",
+    "houseTypeNumber": 125
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "TYPE-I",
+    "houseTypeNumber": 75
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "type": "TYPE-II",
+    "houseTypeNumber": 80
+  },
+  {
+    "blockNumber": "1",
+    "streetName": "-",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "-",
+    "type": "TYPE-A",
+    "houseTypeNumber": 5
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "-",
+    "type": "SMALL HOSTEL BL-2 AND KITCHENS",
+    "houseTypeNumber": 505
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TEACHERS STREET",
+    "type": "TYPE-E",
+    "houseTypeNumber": 25
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "-",
+    "type": "BEH/BLOCK-17-S",
+    "houseTypeNumber": 515
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "-",
+    "type": "BEH/BLOCK-17-D",
+    "houseTypeNumber": 516
+  },
+  {
+    "blockNumber": "21",
+    "streetName": "-",
+    "type": "TYPE-III",
+    "houseTypeNumber": 85
+  }
+]

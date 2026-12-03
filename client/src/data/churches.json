@@ -1,0 +1,23 @@
+[
+  {"id":"ch-1","name":"Our Lady of Presentation Church","block":"","lat":11.599295,"lng":79.502649},
+  {"id":"ch-2","name":"St. Joseph's Church Block-4","block":"Block-4","lat":11.619882,"lng":79.505301},
+  {"id":"ch-3","name":"Holy Land Assemblies of God Church Block-5","block":"Block-5","lat":11.619436,"lng":79.490881},
+  {"id":"ch-4","name":"C.S.I St. John's Church Block-11","block":"Block-11","lat":11.616864,"lng":79.493567},
+  {"id":"ch-5","name":"A.L.C Christ Church Block-19","block":"Block-19","lat":11.610505,"lng":79.489639},
+  {"id":"ch-6","name":"Holy Redeemer's Church Block-20","block":"Block-20","lat":11.610419,"lng":79.478674},
+  {"id":"ch-7","name":"Jesus Soon Coming Church Block-21","block":"Block-21","lat":11.607905,"lng":79.471516},
+  {"id":"ch-8","name":"JPM Church Neyveli Block-20","block":"Block-20","lat":11.609738,"lng":79.474067},
+  {"id":"ch-9","name":"I.P.C Church Block-13","block":"Block-13","lat":11.614834,"lng":79.481878},
+  {"id":"ch-10","name":"Neyveli Telugu Church Block-21","block":"Block-21","lat":11.608936,"lng":79.468968},
+  {"id":"ch-11","name":"The Pentecostal Mission Church Block-19","block":"Block-19","lat":11.610648,"lng":79.484866},
+  {"id":"ch-12","name":"Christian Brethren Church Block-6","block":"Block-6","lat":11.620944,"lng":79.487516},
+  {"id":"ch-13","name":"ALC St. Peter's Church Block-3","block":"Block-3","lat":11.620366,"lng":79.507819},
+  {"id":"ch-14","name":"Saviour Christ Church Block-4","block":"Block-4","lat":11.625895,"lng":79.506899},
+  {"id":"ch-15","name":"Jerusalem Mar Thoma Church Block-19","block":"Block-19","lat":11.610363,"lng":79.486363},
+  {"id":"ch-16","name":"Resurrection Church Block-28","block":"Block-28","lat":11.60072761487332,"lng":79.46864258016878},
+  {"id":"ch-17","name":"St. Thomas Orthodox Church Block-12","block":"Block-12","lat":11.61460895133345,"lng":79.4895313904219},
+  {"id":"ch-18","name":"Church Of God Block-21","block":"Block-21","lat":11.605198700183337,"lng":79.46543764176558},
+  {"id":"ch-19","name":"St. Anthony's Church Block-30","block":"Block-30","lat":11.600489040657186,"lng":79.4545608840034},
+  {"id":"ch-20","name":"Ennai Thedi Vantha Yesu Church Block-30","block":"Block-30","lat":11.604152875651915,"lng":79.45564918220606},
+  {"id":"ch-21","name":"ALC King Jesus Church Block-28","block":"Block-28","lat":11.601863094809234,"lng":79.46626219912702}
+]

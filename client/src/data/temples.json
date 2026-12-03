@@ -1,0 +1,23 @@
+[
+  {"id": "t1", "name": "Veludayanpattu Murugan Temple", "block": "Neyveli T.S", "lat": 11.6020431, "lng": 79.5186874, "address": "JG29+RF7, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t2", "name": "Natarajar Kovil (Azhagiya Thiruchitrambalamudaiyan Temple)", "block": "Block-16", "lat": 11.6099944, "lng": 79.5081726, "address": "Vellore Rd, Neyveli Twp Block-16, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t3", "name": "Shri Ayyappan Temple", "block": "Block-4", "lat": 11.6197011, "lng": 79.5017098, "address": "JG92+VMP, Thanthai Periyar Rd, Neyveli Twp Block-4, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t4", "name": "Shri Shirdi Sai Baba Temple", "block": "Block-27", "lat": 11.6055066, "lng": 79.4755087, "address": "D-11, Perumal Koil Street, Neyveli Twp Block-27, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t5", "name": "Hanuman Temple", "block": "Block-13", "lat": 11.6182951, "lng": 79.4794331, "address": "Sir. C.V.Raman Salai, Neyveli Twp Block-13, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t6", "name": "Perumal Koil (Srinivasa Perumal Temple)", "block": "Block-27", "lat": 11.6054647, "lng": 79.4763639, "address": "JF4G+5GQ, Neyveli Twp Block-27, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t7", "name": "Veppamaram Pillayar Temple", "block": "Neyveli T.S", "lat": 11.6060770, "lng": 79.4877583, "address": "JF4Q+C4J, Anna Rd, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t8", "name": "Murugan Temple", "block": "Block-29", "lat": 11.6013810, "lng": 79.4611763, "address": "JF26+HF3, Neyveli Township Block-29, Neyveli T.S, Tamil Nadu 607807"},
+  {"id": "t9", "name": "Kasi Viswanathar Temple", "block": "Block-29", "lat": 11.6037281, "lng": 79.4640273, "address": "JF37+FJR, Neyveli Township Block-29, Neyveli T.S, Tamil Nadu 607807"},
+  {"id": "t10", "name": "Krishnan Temple (Sri Krishnan Temple)", "block": "Block-10", "lat": 11.6154912, "lng": 79.5035172, "address": "JG83+5CR, Bhavani Road, Neyveli Twp Block-10, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t11", "name": "Arulmigu Munishwarar Temple", "block": "Thoppalikuppam", "lat": 11.5658642, "lng": 79.4639531, "address": "HF87+8HW, Thoppalikuppam, Neyveli, Tamil Nadu 607802"},
+  {"id": "t12", "name": "Anugraha Shri Kubera Sai Baba Temple", "block": "Neyveli", "lat": 11.6082843, "lng": 79.5406490, "address": "Sai campus, near Om, Murugu Nagar, Cuddalore, Tamil Nadu 607303"},
+  {"id": "t13", "name": "Puthu Mariamman Temple", "block": "Block-18", "lat": 11.6072350, "lng": 79.4945279, "address": "JF4V+VRR, Neyveli Twp Block-18, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t14", "name": "Raghavendra Temple", "block": "Block-9", "lat": 11.6131254, "lng": 79.5077563, "address": "JG75+742, Dr Zakir Hussain Rd, Neyveli Twp Block-9, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t15", "name": "Sri Dhava Muneeswarar Temple", "block": "Neyveli T.S", "lat": 11.6316237, "lng": 79.4877490, "address": "JFJQ+J3W, Neyveli T.S, Tamil Nadu 607805"},
+  {"id": "t16", "name": "Shree Vinayakar and Bhuvaneshwari Temple", "block": "Block-2", "lat": 11.6194223, "lng": 79.5166656, "address": "JG98+QM7, Neyveli Township Block-2, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t17", "name": "Annai Muthu Mariamman Temple", "block": "Block-24", "lat": 11.6039725, "lng": 79.5008683, "address": "Neyveli Twp Block-24, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t18", "name": "Thiru Murugan Temple", "block": "Block-16", "lat": 11.6090341, "lng": 79.5095228, "address": "JG55+JR6, Neyveli Twp Block-16, Neyveli T.S, Tamil Nadu 607801"},
+  {"id": "t19", "name": "Shri Anantharama Ganapathi Temple", "block": "Block-18", "lat": 11.6115899, "lng": 79.4947955, "address": "Neyveli Twp Block-18, Neyveli T.S, Tamil Nadu 607803"},
+  {"id": "t20", "name": "Shri Murugan Temple", "block": "Block-29", "lat": 11.6013810, "lng": 79.4611763, "address": "JF26+HF3, Neyveli Township Block-29, Neyveli T.S, Tamil Nadu 607807"},
+  {"id": "t21", "name": "Madurai Veeran Kovil", "block": "Nanthanar Nagar", "lat": 11.5402859, "lng": 79.4976651, "address": "Periyakurichi, NH532, Nanthanar Nagar, Neyveli, Tamil Nadu 607802"}
+]

@@ -1,0 +1,375 @@
+{
+  "Block 2": {
+    "grocery": [
+      "PHENIX STORE (STORE RD)",
+      "SAI MALIGAI (TUNGABATRA SL)",
+      "SRI BALAMURUGAN MALIGAI (PUGAZHENDHI SL)",
+      "TIRUPATHI MALIGAI (PUGAZHENDHI SL)",
+      "SRI BALAMURUGAN MALIGAI (PUGAZHENDHI SL)"
+    ],
+    "medical": [],
+    "food": [
+      "BARATHI HOTEL (T.P.SALAI)"
+    ]
+  },
+  "Block 3": {
+    "grocery": [
+      "AMBIGA STORE (S.V.SALAI)"
+    ],
+    "medical": [
+      "SRI VENGATESWERA MEDICAL (2 B)"
+    ],
+    "food": []
+  },
+  "Block 4": {
+    "grocery": [
+      "AMBIGA STORE (S.V.SALAI)",
+      "HASINA STORE (S.V.SALAI)",
+      "KUMAR MALIGAI (S.V.SALAI)",
+      "MARY VEGETABLE (S.V.SALAI)",
+      "MURUGAN PROFESSIONAL STORE (S.V.SALAI)",
+      "NEW MURUGAN STORE (S.V.SALAI)",
+      "NEW SUPER MALIGAI (S.V.SALAI)",
+      "NEW VENKATESWARI STORE (S.V.SALAI)",
+      "SRS MALIGAI (S.V.SALAI)",
+      "SUPER MALIGAI (S.V.SALAI)",
+      "VKR RICE MILL (S.V.SALAI)"
+    ],
+    "medical": [
+      "SRI MAHALAKSHMI MEDICALS (4)"
+    ],
+    "food": [
+      "RAJESH HOTEL (S.V.SALAI)"
+    ]
+  },
+  "Block 5": {
+    "grocery": [
+      "ANNAI THERESA RICE ()",
+      "NEYVELI MALIGAI STORE (4)",
+      "RAJA STORE (3)",
+      "SELVA VINYAGAR STORE (SHOPPING COMPLEX)",
+      "SRI RAJESWARI STORE (4)"
+    ],
+    "medical": [
+      "MARUTHI HOME CLINIC (1)",
+      "SRI MALAR MEDICALS (4)"
+    ],
+    "food": [
+      "K.KOVINTHA VALLI MILK STORE (22)",
+      "NEW AYYA RESTAURANT ()"
+    ]
+  },
+  "Block 6": {
+    "grocery": [
+      "HONESTY STORES (SH.COM)",
+      "MEENA MALIGAI (RAJAJI RD)",
+      "SARASWATHI STORES (8)"
+    ],
+    "medical": [],
+    "food": []
+  },
+  "Block 7": {
+    "grocery": [
+      "A.K STORES (1)",
+      "SUNITHA MALIGAI (2)"
+    ],
+    "medical": [
+      "SURIYA MEDICALS (2)"
+    ],
+    "food": []
+  },
+  "Block 8": {
+    "grocery": [
+      "CR PREMKUMAR MALIGAI (DR.RATHAKRISHNAN SI)",
+      "FOOD SUPER MARKET (1 NEW SHOP COM.OPP.NEHRU PARK)",
+      "SARAVANA GENERAL MERCHANT (DR.RATHAKRISHNAN  SL)",
+      "SRI BALAJI STORE (DR.RATHAKRISHNAN  SL)",
+      "ARASAN MALIGAI (NEAR WATER TANK)"
+    ],
+    "medical": [],
+    "food": []
+  },
+  "Block 9": {
+    "grocery": [
+      "DEVI MALIGAI STORE (ACCOUNTANT ST)",
+      "GANESH MALIGAI (NEAR WATER TANK )",
+      "H.KRISHNASAMY  CHETTIYAR RISE STORE (WATER TANK )"
+    ],
+    "medical": [
+      "SAI MEDICAL (SAI MEDICAL)",
+      "SAO MEDICAL (ZAHIR HUSSAIN RD)"
+    ],
+    "food": [
+      "MARIA INTERNET CAFE (WATER TANK)",
+      "RAJA TEA STALL (Z.H.RD)"
+    ]
+  },
+  "Block 10": {
+    "grocery": [
+      "DHANALAKSHMI RICE MILL (RAMALINGAR RD)"
+    ],
+    "medical": [
+      "SRI KRISHNA MEDICALS (NEAR COMM. HALL )"
+    ],
+    "food": []
+  },
+  "Block 11": {
+    "grocery": [
+      "ANBU MALIGAI STORE (RADHAKRISHNAN SL)",
+      "KALPANA STORE (12)"
+    ],
+    "medical": [
+      "NEYVELI MEDICAL (RADHAKRISHNAN SL)"
+    ],
+    "food": []
+  },
+  "Block 12": {
+    "grocery": [
+      "SRI LAKSHMI STORE (DR.AMBEDKAR SI)",
+      "SRI THANGA MALIGAI (MAIN BAZAAR)",
+      "HAMEEDHIA STORES (3/11-A)"
+    ],
+    "medical": [
+      "JAYA MEDICAL STORES (6/3)",
+      "KEMBU DIGITAL COLOR LAB (3/2)",
+      "THIRUMAGAL MEDICALS (DR.AMBEDKAR SI)",
+      "APOLLO PHARMACY (T2)",
+      "ARASU MEDICALS (MAIN BAZAAR)"
+    ],
+    "food": [
+      "SRI KUMARAN NESE SAIVA HOTEL (DR.AMBEDKAR SI)",
+      "SUDHA MILK AGENCY (THANTHAI PERIYAR RD)",
+      "VASANTHAM MILK AGENCIES (THANTHAI PERIYAR RD)",
+      "BABU COFFEE WORKS (MAIN BAZAAR)",
+      "INDIA COFFEE HOUSE (MAIN BAZAAR)",
+      "LAKSHMI BAKERY (8/3)",
+      "SNEHA AMRUTH HOTEL (MAIN BAZAAR)",
+      "SNEHA POUSTIKA GARDEN CAFETERIA (MAIN BAZAAR)",
+      "ANNAM SWEET STALL (MAIN BAZAAR)",
+      "ARATHANA HOTEL (T.P RD )"
+    ]
+  },
+  "Block 13": {
+    "grocery": [
+      "DHANALAKSHMI RICE STORE (GH)",
+      "KANNIKA PARAMESHWARI MALIGAI (RABINDRANATH TAGORE RD)",
+      "MANI MALIGAI (GH OPP)",
+      "SRI MANI MALIGAI (RABINDRANATH TAGORE RD)",
+      "VALARBIRAI RICE MILL (RABINDRANATH TAGORE SL)"
+    ],
+    "medical": [
+      "NEW NEYVELI MEDICALS (DR.AMBEDHKAR RD)"
+    ],
+    "food": [
+      "LAVANYA SWEETS (GH )"
+    ]
+  },
+  "Block 16": {
+    "grocery": [
+      "LAKSHMI MALIGAI (47)",
+      "PR MALIGAI (A.M COMPLEX )"
+    ],
+    "medical": [
+      "BEST MED FAMILY CLINIC (27)",
+      "DENTAL CLINIC (AM)",
+      "JAIN MEDICAL (38)",
+      "KINGS CLINICAL LAB (31)",
+      "SAKUNTHALA DENTAL CLINIC (3)",
+      "THE DENTAL CLINIC (32)",
+      "VASANTHAM SKIN CLINIC (48)",
+      "APOLLO PHARMACY (14)"
+    ],
+    "food": [
+      "RADHA HOTEL (CBS)",
+      "SRI BALA MURUGAN MILK AGENCIES (35)"
+    ]
+  },
+  "Block 17": {
+    "grocery": [],
+    "medical": [
+      "SENTHIL MEDICAL (ANNA RD)"
+    ],
+    "food": []
+  },
+  "Block 18": {
+    "grocery": [],
+    "medical": [
+      "BABU MEDICALS (ANNA RD)"
+    ],
+    "food": [
+      "MOIDEEN HOTEL (KAMARAJ SL)"
+    ]
+  },
+  "Block 19": {
+    "grocery": [
+      "RAMANI FANCY STORES (111)",
+      "KAMATCHI MALIGAI (129)",
+      "KAMARAJ RICE MERCHANTS (62)",
+      "KURINJI FANCY STORE (115)",
+      "SEKAR FRUIT STALL (21)",
+      "SELVAM FRUITS (DAILY BAZAAR)",
+      "LAKSHMI FANCY STORE (DAILY BAZAAR)",
+      "LUCKY STORES (5/7)",
+      "MAHAA GENERAL STORE (46/A)",
+      "PANDIYAN MALIGAI (MAIN BAZAAR)",
+      "VIJAYA GENERAL (25)",
+      "PADMA MALIGAI (5/4)",
+      "BABY FANCY STORE (55)",
+      "SIVAMANI STORE (39)",
+      "SRI BALAJI CYCLE STORE (MAIN BAZAAR)",
+      "SRI KRISHNA STORES (92)",
+      "SRI RADHA THANGA MALIGAI (5)",
+      "SRI THANALAKSHMI STORES (83)",
+      "THE MADRES STORES (11/4)",
+      "AMUTHAM DEPARTMENTAL STORE (DAILY BAZAAR )",
+      "ANNA RICE STORE (130)",
+      "ANNACHI RICE STORE (130)"
+    ],
+    "medical": [
+      "RASHIKAA BEAUTY CLINIC (8-6A MAIN BAZAAR)",
+      "SUN PHARMACY (3/5MAIN BAZAAR)",
+      "TAJ MEDICALS (29 DAILY MARKET)",
+      "TAMILNADU MEDICALS (DAILY MARKET)",
+      "LAKSHMI EYE CARE (2)",
+      "RAJU CLINICAL LAB (MAIN BAZAAR)",
+      "CITY MEDICAL HALL (5/6 MAIN BAZAAR)",
+      "SEENU MEDICALS (17)",
+      "HONEST MEDICAL (52)"
+    ],
+    "food": [
+      "SURESSH TEA STALL (63)",
+      "KRISHNA BAKERY (12)",
+      "OM SAKTHI HOT POPCORN (94)",
+      "RAJENDRA HOT CHIPS (54)",
+      "RAJENDIRA SWEETS (DAILY BAZAAR)",
+      "BLUE DIAMOND HOTEL (MAIN BAZAAR)",
+      "SOWDAMBIGAA SWEETS (53)",
+      "FRIENDS TEA STALL (129 )",
+      "ARASAN BAKERY (6)"
+    ]
+  },
+  "Block 20": {
+    "grocery": [
+      "VALLALAR MALIGAI (EXE)"
+    ],
+    "medical": [],
+    "food": [
+      "SRI VIGNESWARA HOTEL (PUDHUKUPPAM)"
+    ]
+  },
+  "Block 21": {
+    "grocery": [],
+    "medical": [],
+    "food": []
+  },
+  "Block 22": {
+    "grocery": [
+      "SRI DHANALAKSHMI STORES (1)",
+      "SURIYA MALIGAI (6)"
+    ],
+    "medical": [],
+    "food": []
+  },
+  "Block 24": {
+    "grocery": [
+      "NAGARAJAN FRUIT (CBS)",
+      "SR MALIGAI STORE (CBS)"
+    ],
+    "medical": [],
+    "food": [
+      "ANANDHA SWEETS (CBS )",
+      "ANITHA HOTEL SWEETS (CENTRAL BUS STAND)",
+      "DHURAI HOTEL (JM SI)",
+      "GANESH TEA STALL (JM SI)",
+      "NEW SWARNA BHAVAN HOTEL (CBS)",
+      "RAJA TEA STALL (JM)",
+      "SRI KRISHNA SWEET STALLS (CBS)",
+      "SVM TEA STALL (CBS)"
+    ]
+  },
+  "Block 25": {
+    "grocery": [
+      "KANNIKA PARAMESWARI MALIGAI STORE (J.M RD)",
+      "KASTHURI MALIGAI STORE (J.M RD)",
+      "KURESHA MALIGAI STORE (EIGHT RD)",
+      "NAVEEN MALIGAI STORE (EIGHT RD)",
+      "SINU MALIGAI (J.M RD)",
+      "SRI MAHALAKSHMI RICE STORE (J.M RD)",
+      "UMA A TO Z FRUITS (EIGHT RD)",
+      "VASAVI STORES (J.M RD)",
+      "VRM RICE STORE (J.M RD)"
+    ],
+    "medical": [
+      "KASTHURI MEDICALS (J.M RD)"
+    ],
+    "food": [
+      "APSARA HOTEL (EIGHT ROAD)",
+      "DAYAL COFFEE WORKS (J.M RD)",
+      "PREMA HOTEL (J.M RD)"
+    ]
+  },
+  "Block 26": {
+    "grocery": [
+      "DEEPIKA STORES (TABAN SALAI)",
+      "MINERVA STORES (SUNDARAR SALAI )"
+    ],
+    "medical": [
+      "MARAN HOMEO HEALTH CLINIC (228)",
+      "SHANMUGA MEDICALS (PUTHUKUPPAM)"
+    ],
+    "food": []
+  },
+  "Block 27": {
+    "grocery": [
+      "JALEEL MALIGAI (-)",
+      "MATHINA STORES (-)",
+      "NATIONAL MALIGAI (-)"
+    ],
+    "medical": [
+      "ANNAI MEDICALS (9)"
+    ],
+    "food": [
+      "ARASAN SWEET STALLS (-)",
+      "MOIDEEN HOTEL (-)",
+      "SANGEETHA SWEET STALLS (-)",
+      "SRI  VENKATESWARA HOTEL (PUDHUKUPPAM)",
+      "ULTRA HOTEL (- U. V. SWAMINATHAN SL)"
+    ]
+  },
+  "Block 28": {
+    "grocery": [
+      "EASURAJA MALIGAI (271)",
+      "IYYANAR MALIGAI (SUPER BAZAR )",
+      "MILLAN MALIGAI (SUPER BAZAR )",
+      "OMSAKTHI RICE MILL (NEW BAZAR )",
+      "PHONIX STORES (19-A)",
+      "RPM MALIGAI STORE (NEW BAZAR )",
+      "SANKAR MALIGAI STORE (NEW BAZAR )",
+      "SK SUPER MARKET (NEW BAZAR )",
+      "SRI GOBI MALIGAI STORES (SUPER BAZAR )"
+    ],
+    "medical": [
+      "SHRI KASTHURI MEDICALS (SUPER BAZAR )",
+      "SIVA CLINIC (NEW BAZAR )"
+    ],
+    "food": [
+      "AYYA RESTAURANT (NEW BAZAR )",
+      "BR BONDU KADAI (NEW BAZAR )",
+      "LAVANYA SWEETS (NEW BAZAR )",
+      "RELAX HOTEL (NEW BAZAR )",
+      "VELS RESTAURANT (NEW BAZAR )"
+    ]
+  },
+  "Block 29": {
+    "grocery": [],
+    "medical": [],
+    "food": [
+      "NIVETHA SWEETS (SUPER BAZAAR )"
+    ]
+  },
+  "Block 93": {
+    "grocery": [],
+    "medical": [],
+    "food": []
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "officeName": "Corporate Office",
+    "category": "Administrative",
+    "latitude": 11.6213492,
+    "longitude": 79.5318911
+  },
+  {
+    "officeName": "Central Technical Office",
+    "category": "Administrative",
+    "latitude": 11.6200494,
+    "longitude": 79.5287848
+  },
+  {
+    "officeName": "Township Admn. Office",
+    "category": "Administrative",
+    "latitude": 11.6134891,
+    "longitude": 79.4991101
+  },
+  {
+    "officeName": "Public Relations Office",
+    "category": "Administrative",
+    "latitude": 11.61941,
+    "longitude": 79.5251614
+  },
+  {
+    "officeName": "Office of the Chief Vigilance Officer",
+    "category": "Administrative",
+    "latitude": 11.6162228,
+    "longitude": 79.5222254
+  },
+  {
+    "officeName": "Corporate Office Visitor Reception (CARD gate)",
+    "category": "Administrative",
+    "latitude": 11.5948066,
+    "longitude": 79.4594202
+  },
+  {
+    "officeName": "Material Mgt. Complex (MMC)",
+    "category": "Stores/Logistics",
+    "latitude": 11.5995412,
+    "longitude": 79.4770304
+  },
+  {
+    "officeName": "Permanent Central Stores (PCS)",
+    "category": "Stores/Logistics",
+    "latitude": 11.5951242,
+    "longitude": 79.4639423
+  },
+  {
+    "officeName": "Mine-I Administrative Office",
+    "category": "Mines",
+    "latitude": 11.5858597,
+    "longitude": 79.481595
+  },
+  {
+    "officeName": "Mine-IA Administrative Office",
+    "category": "Mines",
+    "latitude": 11.5388501,
+    "longitude": 79.4794641
+  },
+  {
+    "officeName": "Mine-II Administrative Office",
+    "category": "Mines",
+    "latitude": 11.5208119,
+    "longitude": 79.4760133
+  },
+  {
+    "officeName": "Learning & Dev. Centre",
+    "category": "Training",
+    "latitude": 11.6117767,
+    "longitude": 79.4785718
+  },
+  {
+    "officeName": "NLC General Hospital",
+    "category": "Medical",
+    "latitude": 11.6202221,
+    "longitude": 79.4825371
+  },
+  {
+    "officeName": "Neyveli Airport",
+    "category": "Transport",
+    "latitude": 11.6142265,
+    "longitude": 79.5262269
+  },
+  {
+    "officeName": "NLC Security Office (HQ)",
+    "category": "Security",
+    "latitude": 11.6121818,
+    "longitude": 79.4969275
+  },
+  {
+    "officeName": "CISF Unit Headquarters Neyveli",
+    "category": "Security",
+    "latitude": 11.5926653,
+    "longitude": 79.4650062
+  },
+  {
+    "officeName": "CISF DIG Office Neyveli",
+    "category": "Security",
+    "latitude": 11.6077532,
+    "longitude": 79.5136728
+  },
+  {
+    "officeName": "Thermal Power Station - I (TPS-I)",
+    "category": "Power Plant",
+    "latitude": 11.59278,
+    "longitude": 79.47139
+  },
+  {
+    "officeName": "Thermal Power Station - I Expansion",
+    "category": "Power Plant",
+    "latitude": 11.592672,
+    "longitude": 79.468446
+  },
+  {
+    "officeName": "Thermal Power Station - II (TPS-II)",
+    "category": "Power Plant",
+    "latitude": 11.5603375,
+    "longitude": 79.4418594
+  },
+  {
+    "officeName": "Neyveli New Thermal Power Station (NNTPS)",
+    "category": "Power Plant",
+    "latitude": 11.5913702,
+    "longitude": 79.4528762
+  },
+  {
+    "officeName": "Neyveli TS CBS Bus Stand",
+    "category": "Transport",
+    "latitude": 11.605446689320877,
+    "longitude": 79.5069177189221
+  }
+]

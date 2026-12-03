@@ -1,0 +1,6499 @@
+{
+  "quality": {
+    "total": 1412,
+    "hasNameValid": 660,
+    "hasNameDummy": 752,
+    "hasAddressValid": 660,
+    "hasAddressDummy": 752,
+    "hasPhone": 607,
+    "noPhone": 805,
+    "hasGPS": 544,
+    "noGPS": 868,
+    "totalDummy": 752,
+    "validCount": 660,
+    "fullyComplete": 498,
+    "completeNoGPS": 109,
+    "completeNoPhone": 46,
+    "partialValid": 7
+  },
+  "blocks": {
+    "Block 4": {
+      "total": 29,
+      "withGPS": 9,
+      "withPhone": 27,
+      "categories": {
+        "Automobile / Workshop": [
+          {
+            "id": "s1",
+            "name": "A SENTHAMARAI KANNAN MECHANIC",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9095129953",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s23",
+            "name": "KAVITHA CYCLE WORKS",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "8754284248",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s48",
+            "name": "SAKTHI AUTOMOBLIES SERVICE",
+            "address": "131-A S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9442426209",
+            "hasGPS": true,
+            "lat": 11.622338,
+            "lng": 79.507164
+          },
+          {
+            "id": "s49",
+            "name": "SAKTHI VIGNESH AUTO WORK",
+            "address": "165,S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9788925766",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s2",
+            "name": "MADURA AUTOMOBILES",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9443444746",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s26",
+            "name": "MADURA AUTOMOBILES",
+            "address": "131, V SALAI, Block-4, Neyveli TS",
+            "phone": "9443208865",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s3",
+            "name": "AMBIGA STORE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "253343",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s21",
+            "name": "HASINA STORE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9443442722",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s24",
+            "name": "KUMAR MALIGAI",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9791476480",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s32",
+            "name": "MURUGAN PROFESSIONAL STORE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9976573798",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s37",
+            "name": "NEW MURUGAN STORE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9884455006",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s38",
+            "name": "NEW SUPER MALIGAI",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9791325892",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s39",
+            "name": "NEW VENKATESWARI STORE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "250753",
+            "hasGPS": true,
+            "lat": 11.622404,
+            "lng": 79.506523
+          },
+          {
+            "id": "s56",
+            "name": "SRS MALIGAI",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9655767114",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s58",
+            "name": "SUPER MALIGAI",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "7598816272",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s4",
+            "name": "BALU TAILORS",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9489370915",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s17",
+            "name": "G.K.TAILORS",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9788075679",
+            "hasGPS": true,
+            "lat": 11.622253,
+            "lng": 79.499535
+          },
+          {
+            "id": "s20",
+            "name": "GOLDEN TAILORS",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9095988490",
+            "hasGPS": true,
+            "lat": 11.622241,
+            "lng": 79.49955
+          },
+          {
+            "id": "s536",
+            "name": "CITIZEN TAILORS",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.622271,
+            "lng": 79.502754
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s12",
+            "name": "CHANDRU SALOON",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9600662214",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s28",
+            "name": "MANI SALOON",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9095081134",
+            "hasGPS": true,
+            "lat": 11.622367,
+            "lng": 79.506989
+          },
+          {
+            "id": "s35",
+            "name": "NEW ELANDHRU SALOON",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9600662214",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s16",
+            "name": "FRIENDS NET POINT",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "252911",
+            "hasGPS": true,
+            "lat": 11.622249,
+            "lng": 79.502449
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s31",
+            "name": "MARY VEGETABLE",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9524362040",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s34",
+            "name": "NITHESH",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9443878534",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s62",
+            "name": "VKR RICE MILL",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9095661245",
+            "hasGPS": true,
+            "lat": 11.622214,
+            "lng": 79.504654
+          },
+          {
+            "id": "s661",
+            "name": "KUVIYAM STUDIO",
+            "address": "S.V SALAI, Block-4, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.622286,
+            "lng": 79.502533
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s41",
+            "name": "RAJESH HOTEL",
+            "address": "S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9629484077",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s53",
+            "name": "SRI MAHALAKSHMI MEDICALS",
+            "address": "4,S.V.SALAI, Block-4, Neyveli TS",
+            "phone": "9443043783",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    },
+    "Block 19": {
+      "total": 179,
+      "withGPS": 140,
+      "withPhone": 176,
+      "categories": {
+        "Mobile / Electronics": [
+          {
+            "id": "s5",
+            "name": "RAM MOBILES",
+            "address": "11-A,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "8940040040",
+            "hasGPS": true,
+            "lat": 11.611802,
+            "lng": 79.489632
+          },
+          {
+            "id": "s50",
+            "name": "SUYAMBU ELECTRONICS",
+            "address": "54,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443405916",
+            "hasGPS": true,
+            "lat": 11.611918,
+            "lng": 79.489609
+          },
+          {
+            "id": "s113",
+            "name": "SAKTHI DIGITALS",
+            "address": "8, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443293577",
+            "hasGPS": true,
+            "lat": 11.611935,
+            "lng": 79.489609
+          },
+          {
+            "id": "s169",
+            "name": "MOBILE BOOTH",
+            "address": "53,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9345522575",
+            "hasGPS": true,
+            "lat": 11.611824,
+            "lng": 79.488831
+          },
+          {
+            "id": "s202",
+            "name": "VIGRAGA DIGITAL STUDIO",
+            "address": "49,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443539500",
+            "hasGPS": true,
+            "lat": 11.61221,
+            "lng": 79.488937
+          },
+          {
+            "id": "s211",
+            "name": "PRINCE MOBILES",
+            "address": "123, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9489889933",
+            "hasGPS": true,
+            "lat": 11.611887,
+            "lng": 79.489525
+          },
+          {
+            "id": "s216",
+            "name": "RAINBOW MOBILES",
+            "address": "74, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "229123",
+            "hasGPS": true,
+            "lat": 11.611933,
+            "lng": 79.489464
+          },
+          {
+            "id": "s422",
+            "name": "CHANDRA ELECTRONICS",
+            "address": "19,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443214231",
+            "hasGPS": true,
+            "lat": 11.611917,
+            "lng": 79.489609
+          },
+          {
+            "id": "s463",
+            "name": "SRI SRINIVASA AUTOMOBILE",
+            "address": "SS/8, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443405916",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s464",
+            "name": "SRI SUYAMBU ELECTRONICS",
+            "address": "35, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443405916",
+            "hasGPS": true,
+            "lat": 11.611787,
+            "lng": 79.489006
+          },
+          {
+            "id": "s509",
+            "name": "GSM COMMUNICATION",
+            "address": "KAMARAJ RD,, Block-19, Neyveli TS",
+            "phone": "98432296705",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s6",
+            "name": "RAM READY -MADES",
+            "address": "105, DAILY BAZAR, Block-19, Neyveli TS",
+            "phone": "75028029002",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s64",
+            "name": "K.P.M SILKS",
+            "address": "8/4,MAIN BASAR, Block-19, Neyveli TS",
+            "phone": "3272029443270669",
+            "hasGPS": true,
+            "lat": 11.611977,
+            "lng": 79.489624
+          },
+          {
+            "id": "s78",
+            "name": "KARTHIK TEXTILE",
+            "address": "89,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9488447952",
+            "hasGPS": true,
+            "lat": 11.612013,
+            "lng": 79.489601
+          },
+          {
+            "id": "s97",
+            "name": "KOSMOS MENS WEAR",
+            "address": "10,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "8015336272",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s131",
+            "name": "SELVARAMANI LADIES TAILOR",
+            "address": "111, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9659025931",
+            "hasGPS": true,
+            "lat": 11.611839,
+            "lng": 79.489647
+          },
+          {
+            "id": "s132",
+            "name": "LAKSHMI SILKS",
+            "address": "5A/4,MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228154",
+            "hasGPS": true,
+            "lat": 11.612182,
+            "lng": 79.488525
+          },
+          {
+            "id": "s205",
+            "name": "VIJAYA TEXTILES",
+            "address": "7/4,MAIN BAZAAR , Block-19, Neyveli TS",
+            "phone": "9443046998",
+            "hasGPS": true,
+            "lat": 11.612046,
+            "lng": 79.48835
+          },
+          {
+            "id": "s217",
+            "name": "RAJA TEXTILES",
+            "address": "79, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9486548022",
+            "hasGPS": true,
+            "lat": 11.612004,
+            "lng": 79.489388
+          },
+          {
+            "id": "s281",
+            "name": "JEEVA TAILOR",
+            "address": "16,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9791439979",
+            "hasGPS": true,
+            "lat": 11.611712,
+            "lng": 79.489578
+          },
+          {
+            "id": "s437",
+            "name": "CHANDRU READY MADES",
+            "address": "33,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228993",
+            "hasGPS": true,
+            "lat": 11.61217,
+            "lng": 79.489525
+          },
+          {
+            "id": "s439",
+            "name": "SRI BALAJI SILKS",
+            "address": "41, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443046928",
+            "hasGPS": true,
+            "lat": 11.611947,
+            "lng": 79.48967
+          },
+          {
+            "id": "s446",
+            "name": "SRI KARTHIK TEXTILES",
+            "address": "92, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9442780959",
+            "hasGPS": true,
+            "lat": 11.611826,
+            "lng": 79.489388
+          },
+          {
+            "id": "s450",
+            "name": "DELIGHT TAILORING",
+            "address": "DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9841192385",
+            "hasGPS": true,
+            "lat": 11.611883,
+            "lng": 79.489464
+          },
+          {
+            "id": "s466",
+            "name": "SRI VIGNESHWARA TEXTILES",
+            "address": "64-66, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9791608143",
+            "hasGPS": true,
+            "lat": 11.611967,
+            "lng": 79.489578
+          },
+          {
+            "id": "s467",
+            "name": "ESHWARI TEXTILES",
+            "address": "88 DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9442470709",
+            "hasGPS": true,
+            "lat": 11.611992,
+            "lng": 79.489632
+          },
+          {
+            "id": "s505",
+            "name": "GLAMOUR TAILORING",
+            "address": "15, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9750705207",
+            "hasGPS": true,
+            "lat": 11.611817,
+            "lng": 79.489563
+          },
+          {
+            "id": "s574",
+            "name": "AJM LADIES TAILOR",
+            "address": "70,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9578246820",
+            "hasGPS": true,
+            "lat": 11.61197,
+            "lng": 79.489601
+          },
+          {
+            "id": "s575",
+            "name": "AMUDHA TEXTILES",
+            "address": "5/8,MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9003284592",
+            "hasGPS": true,
+            "lat": 11.611884,
+            "lng": 79.48687
+          }
+        ],
+        "Jewellery / Fashion / Footwear": [
+          {
+            "id": "s7",
+            "name": "RAMANI FANCY STORES",
+            "address": "111, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443289663",
+            "hasGPS": true,
+            "lat": 11.612023,
+            "lng": 79.487129
+          },
+          {
+            "id": "s87",
+            "name": "KASTHURI FANCY",
+            "address": "40,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9445115704",
+            "hasGPS": true,
+            "lat": 11.612012,
+            "lng": 79.489601
+          },
+          {
+            "id": "s92",
+            "name": "THANGAM FANCY GOODS",
+            "address": "27,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9976993843",
+            "hasGPS": true,
+            "lat": 11.611783,
+            "lng": 79.489113
+          },
+          {
+            "id": "s96",
+            "name": "RICH FASHION",
+            "address": "28, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9500950046",
+            "hasGPS": true,
+            "lat": 11.61196,
+            "lng": 79.489616
+          },
+          {
+            "id": "s118",
+            "name": "SANTHINI JEWELLERY",
+            "address": "97, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443270835",
+            "hasGPS": true,
+            "lat": 11.611927,
+            "lng": 79.489441
+          },
+          {
+            "id": "s120",
+            "name": "SARAVANA FANCY",
+            "address": "85,86, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9789306756",
+            "hasGPS": true,
+            "lat": 11.611793,
+            "lng": 79.489395
+          },
+          {
+            "id": "s124",
+            "name": "KURINJI FANCY STORE",
+            "address": "115,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "8675638332",
+            "hasGPS": true,
+            "lat": 11.611853,
+            "lng": 79.487
+          },
+          {
+            "id": "s130",
+            "name": "LAKSHMI FANCY STORE",
+            "address": "DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9688875344",
+            "hasGPS": true,
+            "lat": 11.611748,
+            "lng": 79.489471
+          },
+          {
+            "id": "s143",
+            "name": "LOOK AT ME MEN FASHION",
+            "address": "30,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9942980947",
+            "hasGPS": true,
+            "lat": 11.611755,
+            "lng": 79.489113
+          },
+          {
+            "id": "s187",
+            "name": "NEW ROYAL SHOE MART",
+            "address": "27,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9566448657",
+            "hasGPS": true,
+            "lat": 11.61248,
+            "lng": 79.489204
+          },
+          {
+            "id": "s188",
+            "name": "NEW ROYAL SHOE MART",
+            "address": "27,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9566448657",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s199",
+            "name": "OMEGA FOOTWEAR WATCH",
+            "address": "54, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9486757416",
+            "hasGPS": true,
+            "lat": 11.611845,
+            "lng": 79.488823
+          },
+          {
+            "id": "s409",
+            "name": "BABY FANCY STORE",
+            "address": "55,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9842998525",
+            "hasGPS": true,
+            "lat": 11.61186,
+            "lng": 79.488869
+          },
+          {
+            "id": "s435",
+            "name": "CHANDRU FASHION",
+            "address": "36,DAILYMARKET, Block-19, Neyveli TS",
+            "phone": "33024402377",
+            "hasGPS": true,
+            "lat": 11.61217,
+            "lng": 79.489555
+          },
+          {
+            "id": "s469",
+            "name": "FASHION WORLD",
+            "address": "5/2 , MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "99522880244",
+            "hasGPS": true,
+            "lat": 11.611932,
+            "lng": 79.487259
+          },
+          {
+            "id": "s473",
+            "name": "SUBAM JEWELLERY",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443537366",
+            "hasGPS": true,
+            "lat": 11.611904,
+            "lng": 79.487434
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s14",
+            "name": "RASHIKAA BEAUTY CLINIC",
+            "address": "8-6A MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9894054762",
+            "hasGPS": true,
+            "lat": 11.611952,
+            "lng": 79.489616
+          },
+          {
+            "id": "s45",
+            "name": "SUN PHARMACY",
+            "address": "3/5MAIN BAZAAR, , Block-19, Neyveli TS",
+            "phone": "9360329099",
+            "hasGPS": true,
+            "lat": 11.611844,
+            "lng": 79.487228
+          },
+          {
+            "id": "s65",
+            "name": "TAJ MEDICALS",
+            "address": "29 DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228108",
+            "hasGPS": true,
+            "lat": 11.612215,
+            "lng": 79.48938
+          },
+          {
+            "id": "s90",
+            "name": "TAMILNADU MEDICALS",
+            "address": "DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "229229",
+            "hasGPS": true,
+            "lat": 11.611947,
+            "lng": 79.489479
+          },
+          {
+            "id": "s127",
+            "name": "LAKSHMI EYE CARE",
+            "address": "2, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "326251",
+            "hasGPS": true,
+            "lat": 11.612467,
+            "lng": 79.489433
+          },
+          {
+            "id": "s224",
+            "name": "RAJU CLINICAL LAB",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9344865129",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s445",
+            "name": "CITY MEDICAL HALL",
+            "address": "5/6 MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9487268183",
+            "hasGPS": true,
+            "lat": 11.611892,
+            "lng": 79.487015
+          },
+          {
+            "id": "s470",
+            "name": "SEENU MEDICALS",
+            "address": "17, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443079907",
+            "hasGPS": true,
+            "lat": 11.611745,
+            "lng": 79.489471
+          },
+          {
+            "id": "s510",
+            "name": "HONEST MEDICAL",
+            "address": "52,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "7845462959",
+            "hasGPS": true,
+            "lat": 11.612217,
+            "lng": 79.488937
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s47",
+            "name": "SURESSH TEA STALL",
+            "address": "63,DAILY MARKET,, Block-19, Neyveli TS",
+            "phone": "8903429897",
+            "hasGPS": true,
+            "lat": 11.611982,
+            "lng": 79.489639
+          },
+          {
+            "id": "s220",
+            "name": "RAJENDRA HOT CHIPS",
+            "address": "54, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228110",
+            "hasGPS": true,
+            "lat": 11.611951,
+            "lng": 79.488876
+          },
+          {
+            "id": "s413",
+            "name": "BLUE DIAMOND HOTEL",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "229714",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s502",
+            "name": "FRIENDS TEA STALL",
+            "address": "129 , DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "8754713685",
+            "hasGPS": true,
+            "lat": 11.611887,
+            "lng": 79.489525
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s61",
+            "name": "SWAMY STATIONERY MART",
+            "address": "32,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "229088",
+            "hasGPS": true,
+            "lat": 11.612143,
+            "lng": 79.489449
+          },
+          {
+            "id": "s137",
+            "name": "SHRI THAILA STATIONARY",
+            "address": "124, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443880740",
+            "hasGPS": true,
+            "lat": 11.611875,
+            "lng": 79.489166
+          },
+          {
+            "id": "s198",
+            "name": "VETRI STATIONERY",
+            "address": "28,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9486158962",
+            "hasGPS": true,
+            "lat": 11.612508,
+            "lng": 79.489433
+          },
+          {
+            "id": "s213",
+            "name": "RACHAEL STATIONERY",
+            "address": "42, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9489421136",
+            "hasGPS": true,
+            "lat": 11.611963,
+            "lng": 79.489662
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s68",
+            "name": "TAMILNADU BOOM HOUSE",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9442865842",
+            "hasGPS": true,
+            "lat": 11.611943,
+            "lng": 79.48951
+          },
+          {
+            "id": "s74",
+            "name": "KAMARAJ RICE MERCHANTS",
+            "address": "62,63,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "934575304229053",
+            "hasGPS": true,
+            "lat": 11.611963,
+            "lng": 79.488907
+          },
+          {
+            "id": "s84",
+            "name": "KARUNA AGENCIES",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443878118",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s89",
+            "name": "KASTHURI GENTRAL MERCHANT",
+            "address": "34,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "8508423966",
+            "hasGPS": true,
+            "lat": 11.611701,
+            "lng": 79.488976
+          },
+          {
+            "id": "s91",
+            "name": "RANI MARKETING",
+            "address": "10, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9842301841",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s94",
+            "name": "RENI SHOP",
+            "address": "19, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9894671694",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s95",
+            "name": "KIRUBAI METALS",
+            "address": "72,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9865337329",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s98",
+            "name": "ROSHINI CORNER",
+            "address": "20, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9952488716",
+            "hasGPS": true,
+            "lat": 11.61175,
+            "lng": 79.489395
+          },
+          {
+            "id": "s99",
+            "name": "RVS ENTERPRISES",
+            "address": "5/7, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228792",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s103",
+            "name": "KUMAR AGENCIES",
+            "address": "40,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "934556060",
+            "hasGPS": true,
+            "lat": 11.612111,
+            "lng": 79.489166
+          },
+          {
+            "id": "s105",
+            "name": "SAFANA ASSOCIATES",
+            "address": "6, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9751470505",
+            "hasGPS": true,
+            "lat": 11.609179,
+            "lng": 79.490875
+          },
+          {
+            "id": "s107",
+            "name": "SAI ELEC",
+            "address": "8/6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228753",
+            "hasGPS": true,
+            "lat": 11.611983,
+            "lng": 79.489586
+          },
+          {
+            "id": "s110",
+            "name": "SAI ENTERPRISES",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9361741100",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s115",
+            "name": "SAKKUNTHARAMA VESSELS CORPORATION",
+            "address": "1, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228375",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s119",
+            "name": "SARPHIRE TECH INSTITUTE",
+            "address": "8/6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9965948217",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s121",
+            "name": "SARON METAL MART",
+            "address": "43, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9361515253",
+            "hasGPS": true,
+            "lat": 11.611722,
+            "lng": 79.4888
+          },
+          {
+            "id": "s123",
+            "name": "SATHYA ENTERPRISES",
+            "address": "24, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443422640",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s126",
+            "name": "SEKAR FRUIT STALL",
+            "address": "21, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9942928359",
+            "hasGPS": true,
+            "lat": 11.611733,
+            "lng": 79.489395
+          },
+          {
+            "id": "s128",
+            "name": "SELVAM FRUITS",
+            "address": "DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443229388",
+            "hasGPS": true,
+            "lat": 11.614278,
+            "lng": 79.487831
+          },
+          {
+            "id": "s140",
+            "name": "SHRI AJAY AGENCIES",
+            "address": "6/1B MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9655789474",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s142",
+            "name": "SINGAPORE PLAZA",
+            "address": "DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9444857992",
+            "hasGPS": true,
+            "lat": 11.611949,
+            "lng": 79.489372
+          },
+          {
+            "id": "s148",
+            "name": "MAHANAGAR VANIGA CHOLAI",
+            "address": "11,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9600104930",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s152",
+            "name": "MAFATLAL FAMILY SHOP",
+            "address": "3/5,M AIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "327148",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s161",
+            "name": "MAGNET TAIORING",
+            "address": "5/100, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443763733",
+            "hasGPS": true,
+            "lat": 11.611915,
+            "lng": 79.4897
+          },
+          {
+            "id": "s166",
+            "name": "METRO",
+            "address": "6, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "229729",
+            "hasGPS": true,
+            "lat": 11.611881,
+            "lng": 79.489639
+          },
+          {
+            "id": "s170",
+            "name": "MOGAL GARDEN",
+            "address": "17,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443879813",
+            "hasGPS": true,
+            "lat": 11.611718,
+            "lng": 79.489487
+          },
+          {
+            "id": "s172",
+            "name": "MUMMY DADDY",
+            "address": "7,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "229761",
+            "hasGPS": true,
+            "lat": 11.61244,
+            "lng": 79.489273
+          },
+          {
+            "id": "s178",
+            "name": "NILAGRI BUTTON HOUSE",
+            "address": "81,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9655697580",
+            "hasGPS": true,
+            "lat": 11.611965,
+            "lng": 79.489365
+          },
+          {
+            "id": "s181",
+            "name": "NELLAI ARASAN",
+            "address": "6,MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9486145602",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s184",
+            "name": "NEW MINERVA",
+            "address": "11/4, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228305",
+            "hasGPS": true,
+            "lat": 11.611968,
+            "lng": 79.487167
+          },
+          {
+            "id": "s189",
+            "name": "NEW SPENCER PLAZA",
+            "address": "28, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9976992087",
+            "hasGPS": true,
+            "lat": 11.612507,
+            "lng": 79.489395
+          },
+          {
+            "id": "s191",
+            "name": "NEYVELI AGENCIES",
+            "address": "78, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "229200",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s192",
+            "name": "NILA CORNER",
+            "address": "23, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9994073668",
+            "hasGPS": true,
+            "lat": 11.611835,
+            "lng": 79.489586
+          },
+          {
+            "id": "s193",
+            "name": "UMEGA WATCH",
+            "address": "49,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9486757416",
+            "hasGPS": true,
+            "lat": 11.611938,
+            "lng": 79.489754
+          },
+          {
+            "id": "s194",
+            "name": "COLOMBIA SPORTS",
+            "address": "31, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443278306",
+            "hasGPS": true,
+            "lat": 11.612503,
+            "lng": 79.489441
+          },
+          {
+            "id": "s196",
+            "name": "OM SAKTHI HOT POPCORN",
+            "address": "94, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9025352812",
+            "hasGPS": true,
+            "lat": 11.611927,
+            "lng": 79.489441
+          },
+          {
+            "id": "s200",
+            "name": "VILAYA ENTERPRISES",
+            "address": "19,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9865397007",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s203",
+            "name": "VIJAYA GENERAL",
+            "address": "25,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "90955573001",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s206",
+            "name": "VIJI BAH CENTER",
+            "address": "116,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9043786528",
+            "hasGPS": true,
+            "lat": 11.612191,
+            "lng": 79.48851
+          },
+          {
+            "id": "s207",
+            "name": "PAM CRAFT PANAI PORUL",
+            "address": "18, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9345757284",
+            "hasGPS": true,
+            "lat": 11.612542,
+            "lng": 79.4888
+          },
+          {
+            "id": "s208",
+            "name": "PERFUME PARADISE",
+            "address": "2, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443476423",
+            "hasGPS": true,
+            "lat": 11.612017,
+            "lng": 79.489632
+          },
+          {
+            "id": "s209",
+            "name": "PETER FRAME WORKS",
+            "address": "87,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9486082286",
+            "hasGPS": true,
+            "lat": 11.611828,
+            "lng": 79.489365
+          },
+          {
+            "id": "s212",
+            "name": "R.R.ASSOCIATES",
+            "address": "6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9345690665",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s260",
+            "name": "VKR CASHEW",
+            "address": "26,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9788563255",
+            "hasGPS": true,
+            "lat": 11.61179,
+            "lng": 79.489227
+          },
+          {
+            "id": "s406",
+            "name": "AYYA KANNU PATTANI KADAI",
+            "address": "103,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "7502802902",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s408",
+            "name": "BABU FOAMS OF REXINES",
+            "address": "48 DALIY MARKET , Block-19, Neyveli TS",
+            "phone": "9443270674",
+            "hasGPS": true,
+            "lat": 11.612127,
+            "lng": 79.48893
+          },
+          {
+            "id": "s411",
+            "name": "BALAJI and Co.",
+            "address": "4/2, MAIN BAZAAR , Block-19, Neyveli TS",
+            "phone": "9443270838",
+            "hasGPS": true,
+            "lat": 11.61223,
+            "lng": 79.488579
+          },
+          {
+            "id": "s428",
+            "name": "SIVAPRIYA TEX",
+            "address": "82, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9245520357",
+            "hasGPS": true,
+            "lat": 11.611983,
+            "lng": 79.489586
+          },
+          {
+            "id": "s429",
+            "name": "SOW BARANI TEX",
+            "address": "68, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9865069929",
+            "hasGPS": true,
+            "lat": 11.612256,
+            "lng": 79.488976
+          },
+          {
+            "id": "s432",
+            "name": "SPENCER PLAZA",
+            "address": "29, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9159849997",
+            "hasGPS": true,
+            "lat": 11.612503,
+            "lng": 79.489441
+          },
+          {
+            "id": "s440",
+            "name": "SRI INDIRA JEWELLERS",
+            "address": "DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9842039145",
+            "hasGPS": true,
+            "lat": 11.611883,
+            "lng": 79.489464
+          },
+          {
+            "id": "s441",
+            "name": "CHRISTEL WATCH",
+            "address": "35 DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228138",
+            "hasGPS": true,
+            "lat": 11.612202,
+            "lng": 79.489517
+          },
+          {
+            "id": "s443",
+            "name": "SRI JANANI AGENCIES",
+            "address": "37, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443666823",
+            "hasGPS": true,
+            "lat": 11.612198,
+            "lng": 79.489601
+          },
+          {
+            "id": "s452",
+            "name": "SRI LAKSHMI BALAJI",
+            "address": "SS 6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "229606",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s453",
+            "name": "DELUXE WATCH",
+            "address": "SS/7, MAIN BAZZAR, Block-19, Neyveli TS",
+            "phone": "9345227787",
+            "hasGPS": true,
+            "lat": 11.611875,
+            "lng": 79.486679
+          },
+          {
+            "id": "s454",
+            "name": "SRI LAKSHMI GARMENTS",
+            "address": "50, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9976458549",
+            "hasGPS": true,
+            "lat": 11.611788,
+            "lng": 79.488792
+          },
+          {
+            "id": "s456",
+            "name": "SRI MARUTHI REAL ESTATE",
+            "address": "8, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "324249",
+            "hasGPS": true,
+            "lat": 11.612483,
+            "lng": 79.489296
+          },
+          {
+            "id": "s458",
+            "name": "SRI OM SAKTHI ENTERPRISES",
+            "address": "DR. AMBEDKAR RD, Block-19, Neyveli TS",
+            "phone": "229939",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s460",
+            "name": "SRI RAM PET WORLD",
+            "address": "DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443408004",
+            "hasGPS": true,
+            "lat": 11.611883,
+            "lng": 79.489464
+          },
+          {
+            "id": "s462",
+            "name": "SRI SAKTHI SAASTHA",
+            "address": "23, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443306792",
+            "hasGPS": true,
+            "lat": 11.612195,
+            "lng": 79.489128
+          },
+          {
+            "id": "s468",
+            "name": "SRINATH HOME APPLIANCES",
+            "address": "9, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9489462068",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s472",
+            "name": "STAR JEWELLERS",
+            "address": "108, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9994092102",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s474",
+            "name": "SUBHIKSHA SUPER MART",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9245544347",
+            "hasGPS": true,
+            "lat": 11.611923,
+            "lng": 79.489426
+          },
+          {
+            "id": "s501",
+            "name": "FOOTCARE",
+            "address": "12, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9566863792",
+            "hasGPS": true,
+            "lat": 11.611875,
+            "lng": 79.489525
+          },
+          {
+            "id": "s503",
+            "name": "GANESH ENTERPRISES",
+            "address": "1/6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443228738",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s504",
+            "name": "GG ENTERPRISES",
+            "address": "4,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9842333612",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s506",
+            "name": "GOLD HOUSE",
+            "address": "12/4, MAIN BAZAAR , Block-19, Neyveli TS",
+            "phone": "228411",
+            "hasGPS": true,
+            "lat": 11.611883,
+            "lng": 79.488083
+          },
+          {
+            "id": "s507",
+            "name": "GOOD LUCK",
+            "address": "24, DAILY BAZAAR , Block-19, Neyveli TS",
+            "phone": "9943997933",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s508",
+            "name": "GV CELL CARE",
+            "address": "17 DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9500433739",
+            "hasGPS": true,
+            "lat": 11.61185,
+            "lng": 79.489548
+          },
+          {
+            "id": "s512",
+            "name": "THE PEOPLE CHOICE",
+            "address": "21,DAILY MSRKET, Block-19, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s568",
+            "name": "A.A SAMY GLASS TRADERS",
+            "address": "6/6, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9578526535",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s569",
+            "name": "A.R.C RATHINAM CHETTIAR",
+            "address": "3/4 MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228251",
+            "hasGPS": true,
+            "lat": 11.612176,
+            "lng": 79.488518
+          },
+          {
+            "id": "s570",
+            "name": "A.R.C RAJARATHNAM JEWELLERS",
+            "address": "5/6 MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228297",
+            "hasGPS": true,
+            "lat": 11.611938,
+            "lng": 79.48967
+          },
+          {
+            "id": "s572",
+            "name": "AASAI TAAMBI AGENCIES",
+            "address": "50, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9043116601",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s573",
+            "name": "ABOORVA MATCHINGS",
+            "address": "44,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9597473252",
+            "hasGPS": true,
+            "lat": 11.612162,
+            "lng": 79.489624
+          },
+          {
+            "id": "s576",
+            "name": "AMUL ICE CREAM",
+            "address": "5/9 MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9442443173",
+            "hasGPS": true,
+            "lat": 11.611938,
+            "lng": 79.48967
+          },
+          {
+            "id": "s580",
+            "name": "APPU AGENCIES",
+            "address": "45, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9842733081",
+            "hasGPS": true,
+            "lat": 11.611943,
+            "lng": 79.489655
+          },
+          {
+            "id": "s581",
+            "name": "AQUA WORLD",
+            "address": "60,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9364334338",
+            "hasGPS": true,
+            "lat": 11.611982,
+            "lng": 79.489639
+          },
+          {
+            "id": "s583",
+            "name": "ARUNACHALAM VEG",
+            "address": "12,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9047482606",
+            "hasGPS": true,
+            "lat": 11.611749,
+            "lng": 79.489616
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s69",
+            "name": "KAMATCHI MALIGAI",
+            "address": "129,DAILY BASAR, Block-19, Neyveli TS",
+            "phone": "9489021661",
+            "hasGPS": true,
+            "lat": 11.611835,
+            "lng": 79.489479
+          },
+          {
+            "id": "s146",
+            "name": "LUCKY STORES",
+            "address": "5/7,MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228261",
+            "hasGPS": true,
+            "lat": 11.611827,
+            "lng": 79.486839
+          },
+          {
+            "id": "s164",
+            "name": "MAHAA GENERAL STORE",
+            "address": "46/A, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9865411851",
+            "hasGPS": true,
+            "lat": 11.611731,
+            "lng": 79.488663
+          },
+          {
+            "id": "s201",
+            "name": "PANDIYAN MALIGAI",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228633",
+            "hasGPS": true,
+            "lat": 11.611923,
+            "lng": 79.489426
+          },
+          {
+            "id": "s204",
+            "name": "PADMA MALIGAI",
+            "address": "5/4, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228707",
+            "hasGPS": true,
+            "lat": 11.611864,
+            "lng": 79.487144
+          },
+          {
+            "id": "s426",
+            "name": "SIVAMANI STORE",
+            "address": "39, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9952101571",
+            "hasGPS": true,
+            "lat": 11.61167,
+            "lng": 79.488846
+          },
+          {
+            "id": "s449",
+            "name": "SRI KRISHNA STORES",
+            "address": "92, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9442780959",
+            "hasGPS": true,
+            "lat": 11.611969,
+            "lng": 79.489365
+          },
+          {
+            "id": "s459",
+            "name": "SRI RADHA THANGA MALIGAI",
+            "address": "5, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "228747",
+            "hasGPS": true,
+            "lat": 11.612472,
+            "lng": 79.489403
+          },
+          {
+            "id": "s465",
+            "name": "SRI THANALAKSHMI STORES",
+            "address": "83,84, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9791896009",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s511",
+            "name": "THE MADRES STORES",
+            "address": "11/4,MAIN BAZAAR , Block-19, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.611938,
+            "lng": 79.487167
+          },
+          {
+            "id": "s577",
+            "name": "AMUTHAM DEPARTMENTAL STORE",
+            "address": "DAILY BAZAAR , Block-19, Neyveli TS",
+            "phone": "8015337882",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s578",
+            "name": "ANNA RICE STORE",
+            "address": "130,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443876440",
+            "hasGPS": true,
+            "lat": 11.611847,
+            "lng": 79.48951
+          },
+          {
+            "id": "s579",
+            "name": "ANNACHI RICE STORE",
+            "address": "130, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443876440",
+            "hasGPS": true,
+            "lat": 11.611862,
+            "lng": 79.489525
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s93",
+            "name": "RATHIS BEAUTY PARLOUR",
+            "address": "26, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9442980812",
+            "hasGPS": true,
+            "lat": 11.612555,
+            "lng": 79.489212
+          },
+          {
+            "id": "s133",
+            "name": "SHINE BEAUTY CARE",
+            "address": "31, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9488791345",
+            "hasGPS": true,
+            "lat": 11.611737,
+            "lng": 79.48909
+          },
+          {
+            "id": "s139",
+            "name": "LILLY BEAUTY PARLOUR",
+            "address": "49,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9487380671",
+            "hasGPS": true,
+            "lat": 11.61216,
+            "lng": 79.488937
+          },
+          {
+            "id": "s186",
+            "name": "NEW LILLY SALOON",
+            "address": "49, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9487380671",
+            "hasGPS": true,
+            "lat": 11.611957,
+            "lng": 79.489708
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s100",
+            "name": "KRISHNA BAKERY",
+            "address": "12,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9344220808",
+            "hasGPS": true,
+            "lat": 11.612453,
+            "lng": 79.489258
+          },
+          {
+            "id": "s222",
+            "name": "RAJENDIRA SWEETS",
+            "address": "DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "7598338694",
+            "hasGPS": true,
+            "lat": 11.611952,
+            "lng": 79.489471
+          },
+          {
+            "id": "s431",
+            "name": "SOWDAMBIGAA SWEETS",
+            "address": "53, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "8300709001",
+            "hasGPS": true,
+            "lat": 11.612252,
+            "lng": 79.488937
+          },
+          {
+            "id": "s582",
+            "name": "ARASAN BAKERY",
+            "address": "6,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9003404412",
+            "hasGPS": true,
+            "lat": 11.612488,
+            "lng": 79.489265
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s102",
+            "name": "S.M.AUTOMILES",
+            "address": "SS-5, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228666",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s112",
+            "name": "SAKTHI CYCLES TRADERS",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228307",
+            "hasGPS": true,
+            "lat": 11.611902,
+            "lng": 79.489494
+          },
+          {
+            "id": "s438",
+            "name": "SRI BALAJI CYCLE STORE",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "229722",
+            "hasGPS": true,
+            "lat": 11.611923,
+            "lng": 79.489426
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s108",
+            "name": "KUMAR ELECTRICAL",
+            "address": "43,DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443203330",
+            "hasGPS": true,
+            "lat": 11.612179,
+            "lng": 79.489601
+          },
+          {
+            "id": "s174",
+            "name": "MURUGA ELECTRICAL",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9786555388",
+            "hasGPS": true,
+            "lat": 11.611902,
+            "lng": 79.489494
+          },
+          {
+            "id": "s176",
+            "name": "NARMADA ELECTRICAL",
+            "address": "25,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9489101818",
+            "hasGPS": true,
+            "lat": 11.612573,
+            "lng": 79.489204
+          },
+          {
+            "id": "s197",
+            "name": "CASAN ELECTRICALS",
+            "address": "77 DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9487433124",
+            "hasGPS": true,
+            "lat": 11.611952,
+            "lng": 79.489639
+          },
+          {
+            "id": "s218",
+            "name": "RAJAN ELECTRICALS",
+            "address": "125, DAILY BAZAAR, Block-19, Neyveli TS",
+            "phone": "9944009980",
+            "hasGPS": true,
+            "lat": 11.611854,
+            "lng": 79.489189
+          },
+          {
+            "id": "s434",
+            "name": "SREE CHANDRU ELECTRICAL",
+            "address": "MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.611923,
+            "lng": 79.489426
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s135",
+            "name": "LIGNITE BROWSING CENTER",
+            "address": "4/10,MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "228025",
+            "hasGPS": true,
+            "lat": 11.611994,
+            "lng": 79.488213
+          },
+          {
+            "id": "s190",
+            "name": "THE PROFESIONAL COURIER",
+            "address": "MANI BAZAAR, Block-19, Neyveli TS",
+            "phone": "229999",
+            "hasGPS": true,
+            "lat": 11.611923,
+            "lng": 79.489426
+          },
+          {
+            "id": "s195",
+            "name": "UNIVERSAL SYSTEM",
+            "address": "S-31,DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9489417616",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s210",
+            "name": "PREMIER TRAVELS",
+            "address": "20, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9442528295",
+            "hasGPS": true,
+            "lat": 11.612585,
+            "lng": 79.48922
+          },
+          {
+            "id": "s436",
+            "name": "SRI ANNAPOORANI TRAVELS",
+            "address": "106, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "9443229495",
+            "hasGPS": true,
+            "lat": 11.611891,
+            "lng": 79.489479
+          },
+          {
+            "id": "s448",
+            "name": "DEIVAANET BROWSING UNIT",
+            "address": "6/6 MAIN BAZZAR, Block-19, Neyveli TS",
+            "phone": "228070",
+            "hasGPS": true,
+            "lat": 11.61195,
+            "lng": 79.489609
+          },
+          {
+            "id": "s461",
+            "name": "SRI SAI COMPUTERS",
+            "address": "SS8, MAIN BAZAAR, Block-19, Neyveli TS",
+            "phone": "9443306792",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s471",
+            "name": "ST COURIER",
+            "address": "21, DAILY MARKET, Block-19, Neyveli TS",
+            "phone": "8925193880",
+            "hasGPS": true,
+            "lat": 11.611952,
+            "lng": 79.489647
+          }
+        ]
+      }
+    },
+    "Block 21": {
+      "total": 2,
+      "withGPS": 1,
+      "withPhone": 2,
+      "categories": {
+        "Mobile / Electronics": [
+          {
+            "id": "s8",
+            "name": "AMMAN AUTOMOBILES",
+            "address": "-, Block-21, Neyveli TS",
+            "phone": "9443403171",
+            "hasGPS": true,
+            "lat": 11.606325,
+            "lng": 79.482101
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s609",
+            "name": "SREE MCV",
+            "address": "ANNA RD, Block-21, Neyveli TS",
+            "phone": "257779",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    },
+    "Block 27": {
+      "total": 25,
+      "withGPS": 21,
+      "withPhone": 24,
+      "categories": {
+        "Salon / Beauty": [
+          {
+            "id": "s10",
+            "name": "AMMAN SALOON",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9443403171",
+            "hasGPS": true,
+            "lat": 11.606319,
+            "lng": 79.482094
+          },
+          {
+            "id": "s67",
+            "name": "NEW SAKTHI SALOON",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9442805047",
+            "hasGPS": true,
+            "lat": 11.602889,
+            "lng": 79.476738
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s13",
+            "name": "ANNAI MEDICALS",
+            "address": "9,10,SHOPPING COMPLES, Block-27, Neyveli TS",
+            "phone": "9442812326",
+            "hasGPS": true,
+            "lat": 11.603002,
+            "lng": 79.476723
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s18",
+            "name": "ARASAN SWEET STALLS",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9942379393",
+            "hasGPS": true,
+            "lat": 11.602948,
+            "lng": 79.475868
+          },
+          {
+            "id": "s76",
+            "name": "SANGEETHA SWEET STALLS",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9940804522",
+            "hasGPS": true,
+            "lat": 11.602879,
+            "lng": 79.476753
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s33",
+            "name": "JALEEL MALIGAI",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "8012776822",
+            "hasGPS": true,
+            "lat": 11.602966,
+            "lng": 79.478416
+          },
+          {
+            "id": "s42",
+            "name": "MATHINA STORES",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9944340990",
+            "hasGPS": true,
+            "lat": 11.605252,
+            "lng": 79.482155
+          },
+          {
+            "id": "s55",
+            "name": "NATIONAL MALIGAI",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9600632020",
+            "hasGPS": true,
+            "lat": 11.60288,
+            "lng": 79.47673
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s36",
+            "name": "MANIGANDAN BEEDA STALL",
+            "address": "-PUDHUKUPPAM, Block-27, Neyveli TS",
+            "phone": "9489101661",
+            "hasGPS": true,
+            "lat": 11.605645,
+            "lng": 79.482185
+          },
+          {
+            "id": "s43",
+            "name": "MOHAN LINING WORK",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9344727870",
+            "hasGPS": true,
+            "lat": 11.605802,
+            "lng": 79.481987
+          },
+          {
+            "id": "s51",
+            "name": "MOONLIT VOMMERCIAL INSTITUTE",
+            "address": "8,SHAPPING COMPLES, Block-27, Neyveli TS",
+            "phone": "9443482168",
+            "hasGPS": true,
+            "lat": 11.603002,
+            "lng": 79.476723
+          },
+          {
+            "id": "s59",
+            "name": "NELLAI ARASAN",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "948614566",
+            "hasGPS": true,
+            "lat": 11.605284,
+            "lng": 79.482147
+          },
+          {
+            "id": "s71",
+            "name": "RAJESHWARI AGENCICS",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "269326",
+            "hasGPS": true,
+            "lat": 11.605281,
+            "lng": 79.482147
+          },
+          {
+            "id": "s80",
+            "name": "SARASWATHI GRILL WORK",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9944813350",
+            "hasGPS": true,
+            "lat": 11.60575,
+            "lng": 79.482124
+          },
+          {
+            "id": "s416",
+            "name": "AMBI RUBBER STAMP AGENCIES",
+            "address": "- U. V. SAMIN.LYER ST, Block-27, Neyveli TS",
+            "phone": "9344502215",
+            "hasGPS": true,
+            "lat": 11.603017,
+            "lng": 79.478241
+          },
+          {
+            "id": "s420",
+            "name": "MANIGANDEN VILAS",
+            "address": "- PUDHUKUPPAM, Block-27, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s430",
+            "name": "UDIPI KRISHNA RESTAURENT",
+            "address": "- U. V. SAMIN.LYER ST, Block-27, Neyveli TS",
+            "phone": "9443270789",
+            "hasGPS": true,
+            "lat": 11.603028,
+            "lng": 79.478256
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s40",
+            "name": "MATHAN DIGITAL STUDIO",
+            "address": "8,SH.COMPLEX, Block-27, Neyveli TS",
+            "phone": "9443482168",
+            "hasGPS": true,
+            "lat": 11.603003,
+            "lng": 79.476723
+          },
+          {
+            "id": "s86",
+            "name": "SIVAS COMMUNICATIONS",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9443426187",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s46",
+            "name": "MOIDEEN HOTEL",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9487853315",
+            "hasGPS": true,
+            "lat": 11.602915,
+            "lng": 79.478386
+          },
+          {
+            "id": "s425",
+            "name": "SRI  VENKATESWARA HOTEL",
+            "address": "PUDHUKUPPAM, Block-27, Neyveli TS",
+            "phone": "9443876615",
+            "hasGPS": true,
+            "lat": 11.605654,
+            "lng": 79.482185
+          },
+          {
+            "id": "s433",
+            "name": "ULTRA HOTEL",
+            "address": "- U. V. SWAMINATHAN SL, Block-27, Neyveli TS",
+            "phone": "7373257475",
+            "hasGPS": true,
+            "lat": 11.602968,
+            "lng": 79.47747
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s88",
+            "name": "STR JEYAM AUTO WORKS",
+            "address": "-, Block-27, Neyveli TS",
+            "phone": "9344502215",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s423",
+            "name": "SRI RAMAJEYAM AUTO WORKS",
+            "address": "- -, Block-27, Neyveli TS",
+            "phone": "9976660067",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s427",
+            "name": "THE NATIONAL PRINTERS TOURS AND TRAVELS AND OLYMPI",
+            "address": "- DR. AMBEDHKAR RD, Block-27, Neyveli TS",
+            "phone": "269155",
+            "hasGPS": true,
+            "lat": 11.605645,
+            "lng": 79.482185
+          }
+        ]
+      }
+    },
+    "Block 28": {
+      "total": 49,
+      "withGPS": 49,
+      "withPhone": 49,
+      "categories": {
+        "Salon / Beauty": [
+          {
+            "id": "s11",
+            "name": "A1 SALON",
+            "address": "SUPER BAZAR, Block-28, Neyveli TS",
+            "phone": "8883832246",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          },
+          {
+            "id": "s15",
+            "name": "ANANDHA SALOON",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9092096337",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          },
+          {
+            "id": "s70",
+            "name": "HEAVEN BLOSSOM BEAUTY PARLOUR",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9600635980",
+            "hasGPS": true,
+            "lat": 11.603708,
+            "lng": 79.465492
+          },
+          {
+            "id": "s101",
+            "name": "NEW SALOON",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "8925827600",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          },
+          {
+            "id": "s111",
+            "name": "POPULAR SALOON",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "8012849345",
+            "hasGPS": true,
+            "lat": 11.603055,
+            "lng": 79.465508
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s19",
+            "name": "ARUN ELECTRICAL",
+            "address": "SUPER BAZAR, Block-28, Neyveli TS",
+            "phone": "9942370020",
+            "hasGPS": true,
+            "lat": 11.602965,
+            "lng": 79.465424
+          },
+          {
+            "id": "s22",
+            "name": "AVM ELECTRICAL",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9566636385",
+            "hasGPS": true,
+            "lat": 11.60098,
+            "lng": 79.465454
+          },
+          {
+            "id": "s156",
+            "name": "SAKTHI ELECTRICALS",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "6486151988",
+            "hasGPS": true,
+            "lat": 11.602714,
+            "lng": 79.465462
+          },
+          {
+            "id": "s160",
+            "name": "SENTHIL ELECTRICAL",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9443185068",
+            "hasGPS": true,
+            "lat": 11.600501,
+            "lng": 79.468323
+          },
+          {
+            "id": "s179",
+            "name": "SRI IYAPPAN HARDWARE",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "7502976440",
+            "hasGPS": true,
+            "lat": 11.600977,
+            "lng": 79.465454
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s25",
+            "name": "AYYA RESTAURANT",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "8056393935",
+            "hasGPS": true,
+            "lat": 11.602983,
+            "lng": 79.475357
+          },
+          {
+            "id": "s149",
+            "name": "RELAX HOTEL",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9942810197",
+            "hasGPS": true,
+            "lat": 11.602184,
+            "lng": 79.465416
+          },
+          {
+            "id": "s183",
+            "name": "VELS RESTAURANT",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9362164473",
+            "hasGPS": true,
+            "lat": 11.604991,
+            "lng": 79.468147
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s27",
+            "name": "BR BONDU KADAI",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9865956295",
+            "hasGPS": true,
+            "lat": 11.602983,
+            "lng": 79.475357
+          },
+          {
+            "id": "s30",
+            "name": "CHEAP",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9095572109",
+            "hasGPS": true,
+            "lat": 11.604767,
+            "lng": 79.468315
+          },
+          {
+            "id": "s63",
+            "name": "GURU ENGINEERING",
+            "address": "NB, Block-28, Neyveli TS",
+            "phone": "9442562058",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          },
+          {
+            "id": "s72",
+            "name": "HI_FI STICKER",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9994580652",
+            "hasGPS": true,
+            "lat": 11.60344,
+            "lng": 79.465469
+          },
+          {
+            "id": "s73",
+            "name": "HIMALAYA SERVICE CENTER",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9994646116",
+            "hasGPS": true,
+            "lat": 11.60097,
+            "lng": 79.465485
+          },
+          {
+            "id": "s83",
+            "name": "NANDHINI VESSELS RENT",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9443538695",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          },
+          {
+            "id": "s104",
+            "name": "NKR TYLORS",
+            "address": "NEW BAZAR, Block-28, Neyveli TS",
+            "phone": "9578318652",
+            "hasGPS": true,
+            "lat": 11.601693,
+            "lng": 79.465446
+          },
+          {
+            "id": "s109",
+            "name": "OMSAKTHI RICE MILL",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9842362503",
+            "hasGPS": true,
+            "lat": 11.600315,
+            "lng": 79.465408
+          },
+          {
+            "id": "s165",
+            "name": "SIVA ENTERPRISES",
+            "address": "14,SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "257605",
+            "hasGPS": true,
+            "lat": 11.603752,
+            "lng": 79.465446
+          },
+          {
+            "id": "s177",
+            "name": "SRI VINAYAGA TRADERS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9840250746",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          },
+          {
+            "id": "s182",
+            "name": "SUN LINING WORKS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "7373225760",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          }
+        ],
+        "Furniture / Woodwork": [
+          {
+            "id": "s44",
+            "name": "DARVEEN WOOD WORKS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9442897974",
+            "hasGPS": true,
+            "lat": 11.603887,
+            "lng": 79.468124
+          },
+          {
+            "id": "s154",
+            "name": "SAI PRAMOTH WOOD WORKS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9790412602",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s54",
+            "name": "EASURAJA MALIGAI",
+            "address": "271,MAIN ROAD, Block-28, Neyveli TS",
+            "phone": "9842045496",
+            "hasGPS": true,
+            "lat": 11.612261,
+            "lng": 79.488365
+          },
+          {
+            "id": "s75",
+            "name": "IYYANAR MALIGAI",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9345939966",
+            "hasGPS": true,
+            "lat": 11.602603,
+            "lng": 79.465431
+          },
+          {
+            "id": "s81",
+            "name": "MILLAN MALIGAI",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9443749869",
+            "hasGPS": true,
+            "lat": 11.602836,
+            "lng": 79.465469
+          },
+          {
+            "id": "s114",
+            "name": "PHONIX STORES",
+            "address": "19-A,SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9443209124",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          },
+          {
+            "id": "s151",
+            "name": "RPM MALIGAI STORE",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9488856129",
+            "hasGPS": true,
+            "lat": 11.603973,
+            "lng": 79.468102
+          },
+          {
+            "id": "s158",
+            "name": "SANKAR MALIGAI STORE",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9865163540",
+            "hasGPS": true,
+            "lat": 11.600314,
+            "lng": 79.465408
+          },
+          {
+            "id": "s167",
+            "name": "SK SUPER MARKET",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9976991721",
+            "hasGPS": true,
+            "lat": 11.60472,
+            "lng": 79.468307
+          },
+          {
+            "id": "s168",
+            "name": "SRI GOBI MALIGAI STORES",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9443534683",
+            "hasGPS": true,
+            "lat": 11.603968,
+            "lng": 79.4655
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s57",
+            "name": "GOBINATH AUTO WORKS",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9443007425",
+            "hasGPS": true,
+            "lat": 11.602978,
+            "lng": 79.465424
+          },
+          {
+            "id": "s117",
+            "name": "RAJA AUTO WORKS",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9486151988",
+            "hasGPS": true,
+            "lat": 11.602713,
+            "lng": 79.465462
+          },
+          {
+            "id": "s173",
+            "name": "SRI KRISHNA CYCLE SHOP",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9443426175",
+            "hasGPS": true,
+            "lat": 11.603526,
+            "lng": 79.465508
+          },
+          {
+            "id": "s175",
+            "name": "SRI LAKSHMI TWO WHEELER",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9025434747",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          },
+          {
+            "id": "s180",
+            "name": "SUN AUTO SPARES",
+            "address": "20,SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9597882197",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s60",
+            "name": "GUN FIT TAILORS",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9698963061",
+            "hasGPS": true,
+            "lat": 11.602989,
+            "lng": 79.465439
+          },
+          {
+            "id": "s116",
+            "name": "RAFEE TAILORS",
+            "address": "6,SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9486283081",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          },
+          {
+            "id": "s171",
+            "name": "SRI JAYAM TAILORS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9367765015",
+            "hasGPS": true,
+            "lat": 11.603474,
+            "lng": 79.465469
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s77",
+            "name": "KUMAR AUTO MOBILES",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9952535493",
+            "hasGPS": true,
+            "lat": 11.603883,
+            "lng": 79.465477
+          },
+          {
+            "id": "s85",
+            "name": "NEW DINESH MOBILES",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9786047386",
+            "hasGPS": true,
+            "lat": 11.602983,
+            "lng": 79.475357
+          },
+          {
+            "id": "s106",
+            "name": "NS MOBILE CORNER",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9789706168",
+            "hasGPS": true,
+            "lat": 11.602983,
+            "lng": 79.475357
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s79",
+            "name": "LAVANYA SWEETS",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9600485527",
+            "hasGPS": true,
+            "lat": 11.619005,
+            "lng": 79.481766
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s162",
+            "name": "SHRI KASTHURI MEDICALS",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9442236819",
+            "hasGPS": true,
+            "lat": 11.603342,
+            "lng": 79.465454
+          },
+          {
+            "id": "s163",
+            "name": "SIVA CLINIC",
+            "address": "NEW BAZAR , Block-28, Neyveli TS",
+            "phone": "9362164473",
+            "hasGPS": true,
+            "lat": 11.60429,
+            "lng": 79.468056
+          }
+        ],
+        "Jewellery / Fashion / Footwear": [
+          {
+            "id": "s185",
+            "name": "RAJESHWARI JEWELLERY",
+            "address": "SUPER BAZAR , Block-28, Neyveli TS",
+            "phone": "9488927909",
+            "hasGPS": true,
+            "lat": 11.602989,
+            "lng": 79.465439
+          }
+        ]
+      }
+    },
+    "Block 8": {
+      "total": 23,
+      "withGPS": 22,
+      "withPhone": 17,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s29",
+            "name": "AANIVER",
+            "address": "11,NEW SHOP COM.OPP.NEHRU PARK,BL-8, Block-8, Neyveli TS",
+            "phone": "944268",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s237",
+            "name": "BALU BEEDA STALL",
+            "address": "T.P.RD,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s256",
+            "name": "LAKSHMI BEEDA STALL",
+            "address": "THANTHAI PERIYAR  SL,BL-8, NEY-1., Block-8, Neyveli TS",
+            "phone": "737323",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s261",
+            "name": "MALATHI TELECOM",
+            "address": "THANTHAI PERIYAR  SL,BL-8,NEY-1, Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s273",
+            "name": "NEYVELI SPORTS",
+            "address": "6,NEW SHOP COM.OPP.NEHRU PARK,BL-8,NEY-1, Block-8, Neyveli TS",
+            "phone": "960063",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s277",
+            "name": "RAJESHWARI AGENCIES",
+            "address": "DR.RATHAKRISHNAN SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s280",
+            "name": "SARAVANA GENERAL MERCHANT",
+            "address": "DR.RATHAKRISHNAN  SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s282",
+            "name": "SHREE BHAGAVATHY CONSTRUCTION",
+            "address": "OPP.NEHRU PARK ,BL-8,NEY-1, Block-8, Neyveli TS",
+            "phone": "252558",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s284",
+            "name": "SRI MUTHU CIFFER WORKS",
+            "address": "PARK OPP.BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "944353",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s288",
+            "name": "VAINTHATHU XEROX",
+            "address": "T.P RD,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "9367575757",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s235",
+            "name": "AMBIGA CYCLE WORKS",
+            "address": "T.P.RD,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "984264",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s242",
+            "name": "CR PREMKUMAR MALIGAI",
+            "address": "DR.RATHAKRISHNAN SI,BL-8 NEY-1., Block-8, Neyveli TS",
+            "phone": "984225",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s248",
+            "name": "FOOD SUPER MARKET",
+            "address": "1 NEW SHOP COM.OPP.NEHRU PARK,BL-8 NEY-1., Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s283",
+            "name": "SRI BALAJI STORE",
+            "address": "DR.RATHAKRISHNAN  SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s289",
+            "name": "ARASAN MALIGAI",
+            "address": "NEAR WATER TANK,BL-9,NEY-1., Block-8, Neyveli TS",
+            "phone": "94423112",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s245",
+            "name": "ELEGANT TAILORING BOUTIQUE",
+            "address": "OPP.NEHRU PARK,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "975149",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s286",
+            "name": "SUN TAILOR",
+            "address": "DR.RATHAKRISHNAN SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "944387",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s287",
+            "name": "SURYA TAILOR",
+            "address": "4,NEW SHOP COM. OPP.NEHRU PARK,BL-8,NEY-1, Block-8, Neyveli TS",
+            "phone": "944388",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s252",
+            "name": "KIRUBA ELECTRICAL",
+            "address": "T.P RD BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "936020",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s266",
+            "name": "NAVEEN SALOON",
+            "address": "THANTHAI PERIYAR SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "919443",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s278",
+            "name": "ROYAL DIGITAL STUDIO",
+            "address": "T.P.RD, BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "994229",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s279",
+            "name": "S BIKE AUTO MOBILES",
+            "address": "T.P.RD, BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "997645",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Furniture / Woodwork": [
+          {
+            "id": "s285",
+            "name": "SRI VILLUDAIYAN FURNITURE",
+            "address": "DR.RATHAKRISHNAN SL,BL-8,NEY-1., Block-8, Neyveli TS",
+            "phone": "965522",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ]
+      }
+    },
+    "Block 24": {
+      "total": 28,
+      "withGPS": 27,
+      "withPhone": 28,
+      "categories": {
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s52",
+            "name": "ANANDHA SWEETS",
+            "address": "CBS ,NEY-1., Block-24, Neyveli TS",
+            "phone": "9443214144",
+            "hasGPS": true,
+            "lat": 11.60513,
+            "lng": 79.507286
+          },
+          {
+            "id": "s82",
+            "name": "ANITHA HOTEL SWEETS",
+            "address": "CENTRAL BUS STAND, Block-24, Neyveli TS",
+            "phone": "9659318238",
+            "hasGPS": true,
+            "lat": 11.605147,
+            "lng": 79.507385
+          },
+          {
+            "id": "s375",
+            "name": "SRI KRISHNA SWEET STALLS",
+            "address": "CBS,NEY-1., Block-24, Neyveli TS",
+            "phone": "9976561012",
+            "hasGPS": true,
+            "lat": 11.605114,
+            "lng": 79.507149
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s145",
+            "name": "BABU JACOB STICKER",
+            "address": "_ , Block-24, Neyveli TS",
+            "phone": "9443354633",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s325",
+            "name": "KOSMOS TOURS",
+            "address": "CBS, NEY-1, Block-24, Neyveli TS",
+            "phone": "9443208748",
+            "hasGPS": true,
+            "lat": 11.604088,
+            "lng": 79.509155
+          },
+          {
+            "id": "s327",
+            "name": "KR VESSEL RENT",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9442981026",
+            "hasGPS": true,
+            "lat": 11.605226,
+            "lng": 79.507362
+          },
+          {
+            "id": "s330",
+            "name": "NAGARAJAN BEEDA STALL",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9750149348",
+            "hasGPS": true,
+            "lat": 11.60512,
+            "lng": 79.507271
+          },
+          {
+            "id": "s331",
+            "name": "NAGARAJAN FRUIT",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9486894848",
+            "hasGPS": true,
+            "lat": 11.605125,
+            "lng": 79.507271
+          },
+          {
+            "id": "s373",
+            "name": "SPD SHANMUGAM LODGE",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "252499",
+            "hasGPS": true,
+            "lat": 11.605118,
+            "lng": 79.507416
+          },
+          {
+            "id": "s376",
+            "name": "SRI GOWRI BATTERY SERVICES",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "252780",
+            "hasGPS": true,
+            "lat": 11.605863,
+            "lng": 79.508308
+          },
+          {
+            "id": "s379",
+            "name": "SUMITHRA BEEDA STALL",
+            "address": "JM SI, NEY-1., Block-24, Neyveli TS",
+            "phone": "9486675083",
+            "hasGPS": true,
+            "lat": 11.602714,
+            "lng": 79.501862
+          },
+          {
+            "id": "s381",
+            "name": "VALLALAR GIFT",
+            "address": "CBS,NEY-1., Block-24, Neyveli TS",
+            "phone": "8760028479",
+            "hasGPS": true,
+            "lat": 11.605856,
+            "lng": 79.508301
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s323",
+            "name": "DHURAI HOTEL",
+            "address": "JM SI, NEY-1., Block-24, Neyveli TS",
+            "phone": "9943452355",
+            "hasGPS": true,
+            "lat": 11.6027,
+            "lng": 79.501923
+          },
+          {
+            "id": "s324",
+            "name": "GANESH TEA STALL",
+            "address": "JM SI, NEY-1, Block-24, Neyveli TS",
+            "phone": "9788217204",
+            "hasGPS": true,
+            "lat": 11.602712,
+            "lng": 79.501907
+          },
+          {
+            "id": "s332",
+            "name": "NEW SWARNA BHAVAN HOTEL",
+            "address": "CBS,NEY-1., Block-24, Neyveli TS",
+            "phone": "255300",
+            "hasGPS": true,
+            "lat": 11.605066,
+            "lng": 79.507332
+          },
+          {
+            "id": "s371",
+            "name": "RAJA TEA STALL",
+            "address": "JM,NEY-1., Block-24, Neyveli TS",
+            "phone": "9367789629",
+            "hasGPS": true,
+            "lat": 11.602711,
+            "lng": 79.501945
+          },
+          {
+            "id": "s377",
+            "name": "SVM TEA STALL",
+            "address": "CBS,NEY-1., Block-24, Neyveli TS",
+            "phone": "8098130348",
+            "hasGPS": true,
+            "lat": 11.60519,
+            "lng": 79.507385
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s326",
+            "name": "KPN TRAVELS INDIA LTD",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9442784848",
+            "hasGPS": true,
+            "lat": 11.605853,
+            "lng": 79.508339
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s328",
+            "name": "MK AUTO AGENCIES",
+            "address": "EIGHT RD, NEY-1., Block-24, Neyveli TS",
+            "phone": "9003409844",
+            "hasGPS": true,
+            "lat": 11.606135,
+            "lng": 79.49971
+          },
+          {
+            "id": "s372",
+            "name": "SELVARAJ TWO WHEELER SERVICES",
+            "address": "JM SI, Block-24, Neyveli TS",
+            "phone": "9600620441",
+            "hasGPS": true,
+            "lat": 11.602705,
+            "lng": 79.50193
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s329",
+            "name": "MURUGAN SALOON",
+            "address": "JM SI RD, NEY-1., Block-24, Neyveli TS",
+            "phone": "9677605204",
+            "hasGPS": true,
+            "lat": 11.602717,
+            "lng": 79.501892
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s333",
+            "name": "NEYVELI AUTO MOBILE ASSO",
+            "address": "(PETROL BUNK), NEY-1., Block-24, Neyveli TS",
+            "phone": "252482",
+            "hasGPS": true,
+            "lat": 11.604038,
+            "lng": 79.509148
+          },
+          {
+            "id": "s382",
+            "name": "VISHAL AUTO MOBILES",
+            "address": "EIGHT RD, NEY-1., Block-24, Neyveli TS",
+            "phone": "9443616446",
+            "hasGPS": true,
+            "lat": 11.60609,
+            "lng": 79.499702
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s370",
+            "name": "PRASATH BOOK STALL",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9443289662",
+            "hasGPS": true,
+            "lat": 11.605371,
+            "lng": 79.506729
+          },
+          {
+            "id": "s383",
+            "name": "VENKATESWARA BOOK STALL",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9994070658",
+            "hasGPS": true,
+            "lat": 11.605128,
+            "lng": 79.50737
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s374",
+            "name": "SR MALIGAI STORE",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9476561012",
+            "hasGPS": true,
+            "lat": 11.605858,
+            "lng": 79.508301
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s378",
+            "name": "SVM TAILORING",
+            "address": "CBS, NEY-1., Block-24, Neyveli TS",
+            "phone": "9788942498",
+            "hasGPS": true,
+            "lat": 11.605878,
+            "lng": 79.50827
+          },
+          {
+            "id": "s380",
+            "name": "T.M TEXTILE",
+            "address": "JM SI, NEY-1., Block-24, Neyveli TS",
+            "phone": "9787145436",
+            "hasGPS": true,
+            "lat": 11.60271,
+            "lng": 79.501907
+          }
+        ]
+      }
+    },
+    "Block 2": {
+      "total": 15,
+      "withGPS": 14,
+      "withPhone": 15,
+      "categories": {
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s66",
+            "name": "BARATHI HOTEL",
+            "address": "T.P.SALAI, Block-2, Neyveli TS",
+            "phone": "9715808616",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s122",
+            "name": "KIRUBA ELECTRICAL",
+            "address": "STORE ROAD, Block-2, Neyveli TS",
+            "phone": "9443425149",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s138",
+            "name": "POWER ELECTRICAL",
+            "address": "ST RD, Block-2, Neyveli TS",
+            "phone": "9750027430",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s125",
+            "name": "JANA ELECTRONICS",
+            "address": "STORE ROAD, Block-2, Neyveli TS",
+            "phone": "254692",
+            "hasGPS": true,
+            "lat": 11.619421,
+            "lng": 79.516068
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s129",
+            "name": "NASAR BEEDA STALL",
+            "address": "T.P. SALAI, Block-2, Neyveli TS",
+            "phone": "9443074504",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s144",
+            "name": "SHIMLA SERVICE CENTER",
+            "address": "STORE RD, Block-2, Neyveli TS",
+            "phone": "9443539239",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s157",
+            "name": "SRI IYYAPPAN",
+            "address": "T.P RD, Block-2, Neyveli TS",
+            "phone": "281252",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s159",
+            "name": "VINAYAGA BEEDA STALL",
+            "address": "T.P RD, Block-2, Neyveli TS",
+            "phone": "9865845261",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Furniture / Woodwork": [
+          {
+            "id": "s134",
+            "name": "PARVATHI FURNITURE",
+            "address": "PUGAZHENDI SALAI, Block-2, Neyveli TS",
+            "phone": "9442657614",
+            "hasGPS": true,
+            "lat": 11.619494,
+            "lng": 79.516037
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s136",
+            "name": "PHENIX STORE",
+            "address": "STORE RD, Block-2, Neyveli TS",
+            "phone": "9360043999",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s147",
+            "name": "SAI MALIGAI",
+            "address": "TUNGABATRA SL, Block-2, Neyveli TS",
+            "phone": "9443497490",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s150",
+            "name": "SRI BALAMURUGAN MALIGAI",
+            "address": "PUGAZHENDHI SL, Block-2, Neyveli TS",
+            "phone": "9976971916",
+            "hasGPS": true,
+            "lat": 11.6195,
+            "lng": 79.516098
+          },
+          {
+            "id": "s153",
+            "name": "TIRUPATHI MALIGAI",
+            "address": "PUGAZHENDHI SL, Block-2, Neyveli TS",
+            "phone": "9486876782",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s155",
+            "name": "SRI BALAMURUGAN MALIGAI",
+            "address": "PUGAZHENDHI SL, Block-2, Neyveli TS",
+            "phone": "9442780964",
+            "hasGPS": true,
+            "lat": 11.619495,
+            "lng": 79.516045
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s141",
+            "name": "REEGN TAILOR",
+            "address": "PUGAZHENDHI SL, Block-2, Neyveli TS",
+            "phone": "9486217632",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ]
+      }
+    },
+    "Block 12": {
+      "total": 69,
+      "withGPS": 69,
+      "withPhone": 55,
+      "categories": {
+        "Jewellery / Fashion / Footwear": [
+          {
+            "id": "s214",
+            "name": "SRI AUM JEWELLERY",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9787501499",
+            "hasGPS": true,
+            "lat": 11.613408,
+            "lng": 79.486153
+          },
+          {
+            "id": "s241",
+            "name": "BLUE DIAMOND JEWELLERY",
+            "address": "1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "252760",
+            "hasGPS": true,
+            "lat": 11.613434,
+            "lng": 79.486244
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s215",
+            "name": "SRI BABU AUTOMOBILES",
+            "address": "4,THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "252588",
+            "hasGPS": true,
+            "lat": 11.616799,
+            "lng": 79.490608
+          },
+          {
+            "id": "s232",
+            "name": "THE MOBILE SHOP",
+            "address": "10/3, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9626181616",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s349",
+            "name": "LEO DIGITAL STUDIO",
+            "address": "10,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "252365",
+            "hasGPS": true,
+            "lat": 11.613436,
+            "lng": 79.486824
+          },
+          {
+            "id": "s589",
+            "name": "AJS COMMUNICATION",
+            "address": "GH BUS STAND, Block-12, Neyveli TS",
+            "phone": "9487916926",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s219",
+            "name": "SRI KUMARAN NESE SAIVA HOTEL",
+            "address": "DR.AMBEDKAR SI, Block-12, Neyveli TS",
+            "phone": "8903429397",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s363",
+            "name": "SNEHA AMRUTH HOTEL",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s594",
+            "name": "ARATHANA HOTEL",
+            "address": "T.P RD , Block-12, Neyveli TS",
+            "phone": "9442981027",
+            "hasGPS": true,
+            "lat": 11.616799,
+            "lng": 79.490608
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s221",
+            "name": "SRI LAKSHMI STORE",
+            "address": "DR.AMBEDKAR SI, Block-12, Neyveli TS",
+            "phone": "252527",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s227",
+            "name": "SRI THANGA MALIGAI",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9488794222",
+            "hasGPS": true,
+            "lat": 11.61343,
+            "lng": 79.485855
+          },
+          {
+            "id": "s337",
+            "name": "HAMEEDHIA STORES",
+            "address": "3/11-A, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "252786",
+            "hasGPS": true,
+            "lat": 11.613034,
+            "lng": 79.488495
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s223",
+            "name": "SRI MEENAKSHI HARDWARE",
+            "address": "SS-2, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443073327",
+            "hasGPS": true,
+            "lat": 11.613424,
+            "lng": 79.486694
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s225",
+            "name": "SRI RAM TEXTILES",
+            "address": "5/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "254841",
+            "hasGPS": true,
+            "lat": 11.613253,
+            "lng": 79.488358
+          },
+          {
+            "id": "s226",
+            "name": "SRI THARAN TEXTILES",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "252731",
+            "hasGPS": true,
+            "lat": 11.613295,
+            "lng": 79.488167
+          },
+          {
+            "id": "s229",
+            "name": "SUGANTHI TEXTILE",
+            "address": "6/2, Block-12, Neyveli TS",
+            "phone": "280924",
+            "hasGPS": true,
+            "lat": 11.613455,
+            "lng": 79.487106
+          },
+          {
+            "id": "s230",
+            "name": "SULEKHA TAILORING",
+            "address": "4/2,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443270829",
+            "hasGPS": true,
+            "lat": 11.613369,
+            "lng": 79.486877
+          },
+          {
+            "id": "s231",
+            "name": "SUPER TAILORS",
+            "address": "1/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443878084",
+            "hasGPS": true,
+            "lat": 11.613353,
+            "lng": 79.488113
+          },
+          {
+            "id": "s234",
+            "name": "YOKESH TEXTILES",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9894284359",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s240",
+            "name": "BOMBAY TAILORING",
+            "address": "SAROJINI NAIDU SI, Block-12, Neyveli TS",
+            "phone": "9791968588",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s347",
+            "name": "L.S. TAILORS",
+            "address": "16,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94428",
+            "hasGPS": true,
+            "lat": 11.613395,
+            "lng": 79.487038
+          },
+          {
+            "id": "s351",
+            "name": "NATIONAL TEXTILE CORPORATION",
+            "address": "3/1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94439",
+            "hasGPS": true,
+            "lat": 11.613452,
+            "lng": 79.485992
+          },
+          {
+            "id": "s357",
+            "name": "REX TAILORS",
+            "address": "2/1-B, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613362,
+            "lng": 79.486847
+          },
+          {
+            "id": "s365",
+            "name": "SONIA SILKS",
+            "address": "9/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s228",
+            "name": "SUDHA MILK AGENCY",
+            "address": "THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "9976671404",
+            "hasGPS": true,
+            "lat": 11.6167,
+            "lng": 79.482391
+          },
+          {
+            "id": "s233",
+            "name": "VASANTHAM MILK AGENCIES",
+            "address": "THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "9500712088",
+            "hasGPS": true,
+            "lat": 11.616799,
+            "lng": 79.490608
+          },
+          {
+            "id": "s348",
+            "name": "LAKSHMI BAKERY",
+            "address": "8/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s591",
+            "name": "ANNAM SWEET STALL",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443231947",
+            "hasGPS": true,
+            "lat": 11.61337,
+            "lng": 79.488083
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s236",
+            "name": "AROKIA FOOTWARE",
+            "address": "3/9,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9952223124",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s238",
+            "name": "BABU COFFEE WORKS",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9245043890",
+            "hasGPS": true,
+            "lat": 11.614057,
+            "lng": 79.487862
+          },
+          {
+            "id": "s239",
+            "name": "BATA INDIA LIMITED",
+            "address": "4/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "250435",
+            "hasGPS": true,
+            "lat": 11.613269,
+            "lng": 79.48822
+          },
+          {
+            "id": "s318",
+            "name": "COLLEGE DRY CLEANERS",
+            "address": "9/1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "254303",
+            "hasGPS": true,
+            "lat": 11.613414,
+            "lng": 79.48642
+          },
+          {
+            "id": "s319",
+            "name": "CO OPTEX SHOW ROOM",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "280522",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s321",
+            "name": "DHANALAKSHMI NEL",
+            "address": "KN SUBURAMAN SI, Block-12, Neyveli TS",
+            "phone": "9488782066",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s322",
+            "name": "DHANALAKSHMI DIAGNOSTIC CENTER",
+            "address": "DR.AMBEDHKAR RD, Block-12, Neyveli TS",
+            "phone": "9965775448",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          },
+          {
+            "id": "s334",
+            "name": "ELAKKIYA XEROX",
+            "address": "SS-1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "256254",
+            "hasGPS": true,
+            "lat": 11.613433,
+            "lng": 79.486557
+          },
+          {
+            "id": "s335",
+            "name": "ELANGO DRIVING SCHOOL",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443265251",
+            "hasGPS": true,
+            "lat": 11.616799,
+            "lng": 79.490608
+          },
+          {
+            "id": "s336",
+            "name": "EZABELL SERVICE",
+            "address": "DR.AMBEDHKAR RD, Block-12, Neyveli TS",
+            "phone": "9791508780",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s338",
+            "name": "IDHAYAM SUPER MART",
+            "address": "1,THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "255172",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s339",
+            "name": "INDIA INFOLINE LTD",
+            "address": "THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.616799,
+            "lng": 79.490608
+          },
+          {
+            "id": "s340",
+            "name": "INDIA COFFEE HOUSE",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "251355",
+            "hasGPS": true,
+            "lat": 11.613494,
+            "lng": 79.487282
+          },
+          {
+            "id": "s344",
+            "name": "KHADI KRAFT",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94422",
+            "hasGPS": true,
+            "lat": 11.61344,
+            "lng": 79.487106
+          },
+          {
+            "id": "s345",
+            "name": "KOLAK SECURE",
+            "address": "THANTHAI PERIYAR RD, Block-12, Neyveli TS",
+            "phone": "28033",
+            "hasGPS": true,
+            "lat": 11.6167,
+            "lng": 79.482391
+          },
+          {
+            "id": "s350",
+            "name": "NALINI OPTICAL",
+            "address": "SS-1,MAIN BAZAAR , Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613486,
+            "lng": 79.486572
+          },
+          {
+            "id": "s353",
+            "name": "PONTEX SHOW ROOM",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613456,
+            "lng": 79.487656
+          },
+          {
+            "id": "s355",
+            "name": "RAJ ENTERPRISES",
+            "address": "6/1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61344,
+            "lng": 79.486191
+          },
+          {
+            "id": "s356",
+            "name": "RAJESH ELEC",
+            "address": "DR.AMBEDKAR SI, Block-12, Neyveli TS",
+            "phone": "9443674657",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          },
+          {
+            "id": "s358",
+            "name": "RSR BEEDA STALL",
+            "address": "SAROJINI NAIDU SALAI, Block-12, Neyveli TS",
+            "phone": "96006",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s359",
+            "name": "RUKKU RUKKU",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613279,
+            "lng": 79.488274
+          },
+          {
+            "id": "s360",
+            "name": "RVS ENTERPRISES",
+            "address": "5/7,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s362",
+            "name": "SELVAS ENTERPRISES",
+            "address": "KN SUBURAMAN SI MD, Block-12, Neyveli TS",
+            "phone": "93451",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s364",
+            "name": "SNEHA POUSTIKA GARDEN CAFETERIA",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s366",
+            "name": "SPD SHANMUGAM JEWELLERS",
+            "address": "4/1, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94876",
+            "hasGPS": true,
+            "lat": 11.61344,
+            "lng": 79.486061
+          },
+          {
+            "id": "s367",
+            "name": "SRI RANGA JEWELLERS",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613439,
+            "lng": 79.486298
+          },
+          {
+            "id": "s369",
+            "name": "BONE VOYAGE DAS IST PHYSIO CARE",
+            "address": "1,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "255888",
+            "hasGPS": true,
+            "lat": 11.613445,
+            "lng": 79.485558
+          },
+          {
+            "id": "s417",
+            "name": "BRIGHT WHITE",
+            "address": "5/10 MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "229978",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s590",
+            "name": "ALPHA",
+            "address": "SS-2, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "9443416133",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s662",
+            "name": "Drunk N Monkey",
+            "address": "T.T.K SALAI, Block-12, Neyveli TS",
+            "phone": "9566815492",
+            "hasGPS": true,
+            "lat": 11.614377,
+            "lng": 79.487823
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s320",
+            "name": "DEEPA COMPUTER XEROX",
+            "address": "2/2,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "253308",
+            "hasGPS": true,
+            "lat": 11.613361,
+            "lng": 79.486847
+          },
+          {
+            "id": "s352",
+            "name": "PARI BROWSING CENTER",
+            "address": "2/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94434",
+            "hasGPS": true,
+            "lat": 11.613297,
+            "lng": 79.488144
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s341",
+            "name": "JAYA MEDICAL STORES",
+            "address": "6/3,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.613262,
+            "lng": 79.48835
+          },
+          {
+            "id": "s343",
+            "name": "KEMBU DIGITAL COLOR LAB",
+            "address": "3/2,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "99445",
+            "hasGPS": true,
+            "lat": 11.613368,
+            "lng": 79.486877
+          },
+          {
+            "id": "s368",
+            "name": "THIRUMAGAL MEDICALS",
+            "address": "DR.AMBEDKAR SI, Block-12, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s592",
+            "name": "APOLLO PHARMACY",
+            "address": "T2,MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "256244",
+            "hasGPS": true,
+            "lat": 11.613417,
+            "lng": 79.485565
+          },
+          {
+            "id": "s593",
+            "name": "ARASU MEDICALS",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "253379",
+            "hasGPS": true,
+            "lat": 11.613297,
+            "lng": 79.488167
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s342",
+            "name": "JAYASUBAM SALOON",
+            "address": "SAROJINI NAIDU SI, Block-12, Neyveli TS",
+            "phone": "94428",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s346",
+            "name": "KPM STATIONERY",
+            "address": "2/2-A, MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94891",
+            "hasGPS": true,
+            "lat": 11.613361,
+            "lng": 79.486847
+          },
+          {
+            "id": "s361",
+            "name": "SARADHA BOOK HOUSE",
+            "address": "MAIN BAZAAR , Block-12, Neyveli TS",
+            "phone": "94427",
+            "hasGPS": true,
+            "lat": 11.61253,
+            "lng": 79.488503
+          }
+        ],
+        "Furniture / Woodwork": [
+          {
+            "id": "s354",
+            "name": "R.R. FURNITURE",
+            "address": "MAIN BAZAAR, Block-12, Neyveli TS",
+            "phone": "94895",
+            "hasGPS": true,
+            "lat": 11.613438,
+            "lng": 79.486053
+          }
+        ]
+      }
+    },
+    "Block 16": {
+      "total": 36,
+      "withGPS": 35,
+      "withPhone": 31,
+      "categories": {
+        "Medical": [
+          {
+            "id": "s243",
+            "name": "BEST MED FAMILY CLINIC",
+            "address": "27,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "280121",
+            "hasGPS": true,
+            "lat": 11.606247,
+            "lng": 79.507973
+          },
+          {
+            "id": "s247",
+            "name": "DENTAL CLINIC",
+            "address": "AM,COMPLEX, Block-16, Neyveli TS",
+            "phone": "9976884244",
+            "hasGPS": true,
+            "lat": 11.606372,
+            "lng": 79.507957
+          },
+          {
+            "id": "s254",
+            "name": "JAIN MEDICAL",
+            "address": "38,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "282799",
+            "hasGPS": true,
+            "lat": 11.606898,
+            "lng": 79.507729
+          },
+          {
+            "id": "s257",
+            "name": "KINGS CLINICAL LAB",
+            "address": "31,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9788809747",
+            "hasGPS": true,
+            "lat": 11.606407,
+            "lng": 79.507896
+          },
+          {
+            "id": "s268",
+            "name": "SAKUNTHALA DENTAL CLINIC",
+            "address": "3,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443988702",
+            "hasGPS": true,
+            "lat": 11.605617,
+            "lng": 79.508331
+          },
+          {
+            "id": "s410",
+            "name": "THE DENTAL CLINIC",
+            "address": "32,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s412",
+            "name": "VASANTHAM SKIN CLINIC",
+            "address": "48, A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606797,
+            "lng": 79.508041
+          },
+          {
+            "id": "s587",
+            "name": "APOLLO PHARMACY",
+            "address": "14,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "256233",
+            "hasGPS": true,
+            "lat": 11.605918,
+            "lng": 79.508141
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s244",
+            "name": "BABU JACOB SPARES",
+            "address": "13,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "281009",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          },
+          {
+            "id": "s588",
+            "name": "BALA MARUTI SPARES",
+            "address": "15,TELE PH.EX RD, Block-16, Neyveli TS",
+            "phone": "9362828223",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s246",
+            "name": "CITY MOBILES",
+            "address": "12,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9360299668",
+            "hasGPS": true,
+            "lat": 11.605918,
+            "lng": 79.508141
+          },
+          {
+            "id": "s255",
+            "name": "K.K AUTOMOBILES",
+            "address": "23,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443403296",
+            "hasGPS": true,
+            "lat": 11.606032,
+            "lng": 79.50808
+          },
+          {
+            "id": "s275",
+            "name": "SRI MARUTHI AUTOMOBILES",
+            "address": "17-A,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443417325",
+            "hasGPS": true,
+            "lat": 11.605948,
+            "lng": 79.508102
+          },
+          {
+            "id": "s586",
+            "name": "ANNAI DIGITAL XEROX",
+            "address": "29,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9942833253",
+            "hasGPS": true,
+            "lat": 11.606333,
+            "lng": 79.507919
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s249",
+            "name": "ESSKAY SYSTEM PRODUCTS",
+            "address": "18,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443480058",
+            "hasGPS": true,
+            "lat": 11.605968,
+            "lng": 79.508102
+          },
+          {
+            "id": "s271",
+            "name": "SIMSOFT INFO SYSTEMS",
+            "address": "39,AMARAVATHI COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443256236",
+            "hasGPS": true,
+            "lat": 11.606828,
+            "lng": 79.507736
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s250",
+            "name": "FIVE STAR AGENCIES",
+            "address": "49,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "8903622931",
+            "hasGPS": true,
+            "lat": 11.605997,
+            "lng": 79.508347
+          },
+          {
+            "id": "s251",
+            "name": "G.STUDIO",
+            "address": "A.M,COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443256273",
+            "hasGPS": true,
+            "lat": 11.606787,
+            "lng": 79.507919
+          },
+          {
+            "id": "s259",
+            "name": "MOONLIT COMMERCIAL INSTITUTE",
+            "address": "40,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "251513",
+            "hasGPS": true,
+            "lat": 11.606753,
+            "lng": 79.507889
+          },
+          {
+            "id": "s263",
+            "name": "R.R ENTERPRISES",
+            "address": "34,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9842099468",
+            "hasGPS": true,
+            "lat": 11.606462,
+            "lng": 79.507881
+          },
+          {
+            "id": "s265",
+            "name": "RAJA ENGINEERING WORKS",
+            "address": "TEACHER RD, Block-16, Neyveli TS",
+            "phone": "9444693954",
+            "hasGPS": true,
+            "lat": 11.609863,
+            "lng": 79.509003
+          },
+          {
+            "id": "s267",
+            "name": "ROYAL RISE MERCHANTS",
+            "address": "23,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9751848396",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          },
+          {
+            "id": "s269",
+            "name": "SANGAR PHYSIO CARE",
+            "address": "A.M COMPLEXS, Block-16, Neyveli TS",
+            "phone": "9443275249",
+            "hasGPS": true,
+            "lat": 11.605978,
+            "lng": 79.507957
+          },
+          {
+            "id": "s270",
+            "name": "SHAAKAR FOOT WARE",
+            "address": "AMARAVATHI COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443285309",
+            "hasGPS": true,
+            "lat": 11.606257,
+            "lng": 79.50798
+          },
+          {
+            "id": "s272",
+            "name": "SIPPY APPARALS",
+            "address": "33,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "281287",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          },
+          {
+            "id": "s276",
+            "name": "UMA GAS",
+            "address": "KAMARAJAR  SL, Block-16, Neyveli TS",
+            "phone": "252304",
+            "hasGPS": true,
+            "lat": 11.609863,
+            "lng": 79.509003
+          },
+          {
+            "id": "s405",
+            "name": "NUMBER ONE STUDIO",
+            "address": "5,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.605869,
+            "lng": 79.50827
+          },
+          {
+            "id": "s407",
+            "name": "SR MOTORS",
+            "address": "32-A ,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          },
+          {
+            "id": "s415",
+            "name": "WELCOME COMMERCIAL",
+            "address": "TEACHER RD, Block-16, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.609863,
+            "lng": 79.509003
+          },
+          {
+            "id": "s584",
+            "name": "AMEER PRINTERS",
+            "address": "21, A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9597494318",
+            "hasGPS": true,
+            "lat": 11.60603,
+            "lng": 79.508057
+          },
+          {
+            "id": "s585",
+            "name": "AMEER ENTERPRISES",
+            "address": "22,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9360349928",
+            "hasGPS": true,
+            "lat": 11.606038,
+            "lng": 79.50808
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s253",
+            "name": "G.TEX TAILORS",
+            "address": "CO- OPERATIVE BANK RD, Block-16, Neyveli TS",
+            "phone": "9443876686",
+            "hasGPS": true,
+            "lat": 11.610038,
+            "lng": 79.51046
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s258",
+            "name": "LAKSHMI MALIGAI",
+            "address": "47,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443958282",
+            "hasGPS": true,
+            "lat": 11.605871,
+            "lng": 79.508331
+          },
+          {
+            "id": "s262",
+            "name": "PR MALIGAI",
+            "address": "A.M COMPLEX , Block-16, Neyveli TS",
+            "phone": "251936",
+            "hasGPS": true,
+            "lat": 11.605909,
+            "lng": 79.508263
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s264",
+            "name": "RADHA HOTEL",
+            "address": "CBS, Block-16, Neyveli TS",
+            "phone": "255654",
+            "hasGPS": true,
+            "lat": 11.603522,
+            "lng": 79.509598
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s274",
+            "name": "SRI BALA MURUGAN MILK AGENCIES",
+            "address": "35,A.M COMPLEX, Block-16, Neyveli TS",
+            "phone": "9443334351",
+            "hasGPS": true,
+            "lat": 11.606492,
+            "lng": 79.507889
+          }
+        ]
+      }
+    },
+    "Block 9": {
+      "total": 27,
+      "withGPS": 24,
+      "withPhone": 26,
+      "categories": {
+        "Tailoring / Garments": [
+          {
+            "id": "s290",
+            "name": "BHARATH TAILORS",
+            "address": "NEAR WATER TANK,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "9442696",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s303",
+            "name": "NEW TAILORS",
+            "address": "BHARATHIDASAN SL,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "948659",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s291",
+            "name": "CHANDRA AMMAL ARIAL MANDI",
+            "address": "WATER TANK,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "251345",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s293",
+            "name": "G.K.S.GIFT CENTRE",
+            "address": "NEAR WATER TANK, BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "94433065",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s295",
+            "name": "GOWTHAM GRAPHICS",
+            "address": "WATER TANK , BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "9443497",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s298",
+            "name": "LAKSHMI XEROX",
+            "address": "T.P.ROAD ,BL-9 NEY-2., Block-9, Neyveli TS",
+            "phone": "94427808",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s299",
+            "name": "MARIA INTERNET CAFE",
+            "address": "WATER TANK,BL-9, NEY-1., Block-9, Neyveli TS",
+            "phone": "9488305",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s300",
+            "name": "MARIA PRAKASAM",
+            "address": "NEAR WATER TANK , BL-9 NEY -1., Block-9, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s302",
+            "name": "NEYVELI HEALTH SERVICE",
+            "address": "BHARATHIDASAN SL,BL-9,NEY -1., Block-9, Neyveli TS",
+            "phone": "8903592",
+            "hasGPS": true,
+            "lat": 11.615641,
+            "lng": 79.512413
+          },
+          {
+            "id": "s305",
+            "name": "RM BEEDA STALL",
+            "address": "159, Z.H.RD.BL-9,NEY-3, Block-9, Neyveli TS",
+            "phone": "9443088",
+            "hasGPS": true,
+            "lat": 11.617829,
+            "lng": 79.507545
+          },
+          {
+            "id": "s308",
+            "name": "SM PATHANJALI STALL",
+            "address": "ZAHIR HUSSAIN RD ,BL-9,NEY1., Block-9, Neyveli TS",
+            "phone": "948800",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s310",
+            "name": "SHREE SURIYA ENTERPRISES",
+            "address": "171,ZAHIR HUSSAIN RD, BL-9,NEY1., Block-9, Neyveli TS",
+            "phone": "9047636",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s311",
+            "name": "SHREE SURIYA ENTERPRISES",
+            "address": "171,ZAHIR HUSSAIN RD, BL-9,NEY1., Block-9, Neyveli TS",
+            "phone": "9047636",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s312",
+            "name": "SRI BALAJI VESSELS",
+            "address": "Z.H. RD,BL-9 , NEY-3, Block-9, Neyveli TS",
+            "phone": "8973971",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          },
+          {
+            "id": "s316",
+            "name": "V.M.S.SANKARAN",
+            "address": "WATER TANK,BL-9, NEY-1., Block-9, Neyveli TS",
+            "phone": "9443116",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s317",
+            "name": "VASANTHI PRINTERS",
+            "address": "ACCOUNTANT ST, BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "9443306",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s292",
+            "name": "DEVI MALIGAI STORE",
+            "address": "ACCOUNTANT ST,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "9486986252",
+            "hasGPS": true,
+            "lat": 11.617633,
+            "lng": 79.511086
+          },
+          {
+            "id": "s294",
+            "name": "GANESH MALIGAI",
+            "address": "NEAR WATER TANK , BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "9655074",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s315",
+            "name": "H.KRISHNASAMY  CHETTIYAR RISE STORE",
+            "address": "WATER TANK ,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "251301",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s296",
+            "name": "HUNDAI AUTO WORKS",
+            "address": "NEAR WATER TANK ,BL-9,NEY-1, Block-9, Neyveli TS",
+            "phone": "94432088",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s314",
+            "name": "SRI VIJAYALAKSHMI CYCLE MART",
+            "address": "Z.H.RD,BL-9,NEY-3, Block-9, Neyveli TS",
+            "phone": "9443207",
+            "hasGPS": true,
+            "lat": 11.617829,
+            "lng": 79.507622
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s297",
+            "name": "HI-TECH COMPUTER",
+            "address": "NEAR WATER TANK ,BL-9,NEY-1., Block-9, Neyveli TS",
+            "phone": "99942478",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s304",
+            "name": "RAJA TEA STALL",
+            "address": "Z.H.RD,BL-9,NEY-3, Block-9, Neyveli TS",
+            "phone": "9965411",
+            "hasGPS": true,
+            "lat": 11.617828,
+            "lng": 79.507545
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s306",
+            "name": "SAI MEDICAL",
+            "address": "SAI MEDICAL, Block-9, Neyveli TS",
+            "phone": "9843238",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          },
+          {
+            "id": "s307",
+            "name": "SAO MEDICAL",
+            "address": "ZAHIR HUSSAIN RD,BL-NEY-1, Block-9, Neyveli TS",
+            "phone": "98432338",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s309",
+            "name": "SIVARAM STATIONERY",
+            "address": "ZAHIR HUSSAIN  RD ,BL-9,NEY1, Block-9, Neyveli TS",
+            "phone": "9952796",
+            "hasGPS": true,
+            "lat": 11.617895,
+            "lng": 79.507629
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s313",
+            "name": "SRI KANNAN AUTO MOBILES",
+            "address": "3,KAMARASAR RD, BL-9,NEY-1, Block-9, Neyveli TS",
+            "phone": "9443469",
+            "hasGPS": true,
+            "lat": 11.61564,
+            "lng": 79.512413
+          }
+        ]
+      }
+    },
+    "Block 13": {
+      "total": 22,
+      "withGPS": 21,
+      "withPhone": 4,
+      "categories": {
+        "Furniture / Woodwork": [
+          {
+            "id": "s384",
+            "name": "A.S.R ROYAL FURNITURE",
+            "address": "176,AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "9626120473",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s385",
+            "name": "ANNAI AGENCIES",
+            "address": "176,AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          },
+          {
+            "id": "s386",
+            "name": "D.LOGANATHAN SOFA WORKS",
+            "address": "AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          },
+          {
+            "id": "s388",
+            "name": "DHANUPRIYA STUDIO",
+            "address": "DR.AMBEDHKAR RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s389",
+            "name": "DURGA BEEDA STALL",
+            "address": "GH OPP, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618964,
+            "lng": 79.481834
+          },
+          {
+            "id": "s393",
+            "name": "MARUDHU PANDIAR",
+            "address": "RABINDRANATH TAGORE RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618443,
+            "lng": 79.479858
+          },
+          {
+            "id": "s395",
+            "name": "N.T.S. CHICKEN",
+            "address": "KAMARAJ RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.619029,
+            "lng": 79.48175
+          },
+          {
+            "id": "s397",
+            "name": "QUALITY STUDIO",
+            "address": "97,AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          },
+          {
+            "id": "s400",
+            "name": "SUSEEL SUPPORT SERVICES",
+            "address": "DR.AMBEDHKAR RD, Block-13, Neyveli TS",
+            "phone": "269379",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s401",
+            "name": "SWAMY AGENCIES",
+            "address": "DR.AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "269388",
+            "hasGPS": true,
+            "lat": 11.614921,
+            "lng": 79.482155
+          },
+          {
+            "id": "s402",
+            "name": "V BABU BEETA STALL",
+            "address": "GH OPP, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.619031,
+            "lng": 79.481743
+          },
+          {
+            "id": "s403",
+            "name": "VALARBIRAI RICE MILL",
+            "address": "RABINDRANATH TAGORE SL, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.6167,
+            "lng": 79.482391
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s387",
+            "name": "DHANALAKSHMI RICE STORE",
+            "address": "GH, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618996,
+            "lng": 79.481758
+          },
+          {
+            "id": "s390",
+            "name": "KANNIKA PARAMESHWARI MALIGAI",
+            "address": "RABINDRANATH TAGORE RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.6167,
+            "lng": 79.482391
+          },
+          {
+            "id": "s392",
+            "name": "MANI MALIGAI",
+            "address": "GH OPP, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618952,
+            "lng": 79.481827
+          },
+          {
+            "id": "s399",
+            "name": "SRI MANI MALIGAI",
+            "address": "RABINDRANATH TAGORE RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618443,
+            "lng": 79.479858
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s391",
+            "name": "LAVANYA SWEETS",
+            "address": "GH , Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s394",
+            "name": "MUTHU SALOON",
+            "address": "DR.AMBEDHKAR RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s404",
+            "name": "VRM SALOON",
+            "address": "DR.AMBEDHKAR SL, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.61495,
+            "lng": 79.482132
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s396",
+            "name": "NEW NEYVELI MEDICALS",
+            "address": "DR.AMBEDHKAR RD, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618933,
+            "lng": 79.481834
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s398",
+            "name": "SRI DURGA CYCLE WORKS",
+            "address": "GH OPP, Block-13, Neyveli TS",
+            "phone": "",
+            "hasGPS": true,
+            "lat": 11.618933,
+            "lng": 79.481834
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s520",
+            "name": "X BASE COMPUTERS",
+            "address": "THANDHAI PERIYAR ROAD, Block-13, Neyveli TS",
+            "phone": "265169",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          }
+        ]
+      }
+    },
+    "Block 25": {
+      "total": 37,
+      "withGPS": 34,
+      "withPhone": 37,
+      "categories": {
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s414",
+            "name": "APSARA HOTEL",
+            "address": "EIGHT ROAD,NEY-3., Block-25, Neyveli TS",
+            "phone": "9443880034",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s482",
+            "name": "PREMA HOTEL",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9486381665",
+            "hasGPS": true,
+            "lat": 11.602759,
+            "lng": 79.497765
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s418",
+            "name": "BARTH MANI AUTO WORK",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9965435381",
+            "hasGPS": true,
+            "lat": 11.60255,
+            "lng": 79.497971
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s419",
+            "name": "CSC COMPUTER EDUCATION",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "252703",
+            "hasGPS": true,
+            "lat": 11.602609,
+            "lng": 79.496681
+          },
+          {
+            "id": "s421",
+            "name": "COMPUTER EDUCATION TRAINING",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443442782",
+            "hasGPS": true,
+            "lat": 11.60259,
+            "lng": 79.496674
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s424",
+            "name": "DAYAL COFFEE WORKS",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443442782",
+            "hasGPS": true,
+            "lat": 11.602746,
+            "lng": 79.497795
+          },
+          {
+            "id": "s451",
+            "name": "GOLDEN BEEDA STALL",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "252758",
+            "hasGPS": true,
+            "lat": 11.605323,
+            "lng": 79.498367
+          },
+          {
+            "id": "s455",
+            "name": "HANUMAN SERVICE",
+            "address": "48,MIDDLE SCHOOL ST, NEY-3., Block-25, Neyveli TS",
+            "phone": "9952794424",
+            "hasGPS": true,
+            "lat": 11.602205,
+            "lng": 79.498039
+          },
+          {
+            "id": "s475",
+            "name": "KAMAL BOY MUTTON STALL",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443539286",
+            "hasGPS": true,
+            "lat": 11.602813,
+            "lng": 79.49778
+          },
+          {
+            "id": "s479",
+            "name": "LAKSHMI BEEDA STALL",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9487630963",
+            "hasGPS": true,
+            "lat": 11.602636,
+            "lng": 79.497765
+          },
+          {
+            "id": "s485",
+            "name": "RJV BROILERS CENTRE",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9597090852",
+            "hasGPS": true,
+            "lat": 11.605231,
+            "lng": 79.498383
+          },
+          {
+            "id": "s486",
+            "name": "SARAVANA VILAS",
+            "address": "OPP.NLC SCHOOL, NEY-3., Block-25, Neyveli TS",
+            "phone": "9442470485",
+            "hasGPS": true,
+            "lat": 11.60176,
+            "lng": 79.494339
+          },
+          {
+            "id": "s490",
+            "name": "SS EDUCATIONAL ACADEMY",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9488802444",
+            "hasGPS": true,
+            "lat": 11.602607,
+            "lng": 79.49675
+          },
+          {
+            "id": "s493",
+            "name": "SRI SAIRAM MILL",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9698320550",
+            "hasGPS": true,
+            "lat": 11.602235,
+            "lng": 79.498154
+          },
+          {
+            "id": "s494",
+            "name": "SRI VENKATESWARA TRADERS",
+            "address": "NEAR.CLUNY SCHOOL,NEY-3., Block-25, Neyveli TS",
+            "phone": "252153",
+            "hasGPS": true,
+            "lat": 11.602748,
+            "lng": 79.497841
+          },
+          {
+            "id": "s495",
+            "name": "UMA A TO Z FRUITS",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443285868",
+            "hasGPS": true,
+            "lat": 11.605405,
+            "lng": 79.498451
+          },
+          {
+            "id": "s496",
+            "name": "UMA DEVI BROILERS",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "8344555535",
+            "hasGPS": true,
+            "lat": 11.605513,
+            "lng": 79.498528
+          },
+          {
+            "id": "s497",
+            "name": "V.M.S.MAYI CHICKEN CENTRE",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9788254872",
+            "hasGPS": true,
+            "lat": 11.605341,
+            "lng": 79.498413
+          },
+          {
+            "id": "s498",
+            "name": "VASAVI AGENCY",
+            "address": "3,SHOPPING COMPLEX, NEY-3., Block-25, Neyveli TS",
+            "phone": "9842564728",
+            "hasGPS": true,
+            "lat": 11.602628,
+            "lng": 79.497871
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s442",
+            "name": "DEVAN ELECTRICAL DECORATES",
+            "address": "OPP.NLC SC.,NEY-3., Block-25, Neyveli TS",
+            "phone": "9443408161",
+            "hasGPS": true,
+            "lat": 11.60176,
+            "lng": 79.494339
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s444",
+            "name": "ESHA TAILORING",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9054675166",
+            "hasGPS": true,
+            "lat": 11.602333,
+            "lng": 79.497772
+          },
+          {
+            "id": "s480",
+            "name": "M.R.C. TAILOR",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "8675826502",
+            "hasGPS": true,
+            "lat": 11.602765,
+            "lng": 79.497765
+          },
+          {
+            "id": "s483",
+            "name": "POMMI TAILOR",
+            "address": "MG RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443426531",
+            "hasGPS": true,
+            "lat": 11.602306,
+            "lng": 79.497688
+          },
+          {
+            "id": "s487",
+            "name": "STYLO TAILOR",
+            "address": "MIDDLE ST, NEY-3., Block-25, Neyveli TS",
+            "phone": "255224",
+            "hasGPS": true,
+            "lat": 11.601712,
+            "lng": 79.494392
+          },
+          {
+            "id": "s488",
+            "name": "SMA TAILOR",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "8012653671",
+            "hasGPS": true,
+            "lat": 11.602629,
+            "lng": 79.497749
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s447",
+            "name": "G.R.DIGITAL STUDIO",
+            "address": "EIGHT RD,NEY-3., Block-25, Neyveli TS",
+            "phone": "9443183013",
+            "hasGPS": true,
+            "lat": 11.605648,
+            "lng": 79.498756
+          },
+          {
+            "id": "s484",
+            "name": "RAJU ELECTRONICS",
+            "address": "MIDDLE ST, NEY-3., Block-25, Neyveli TS",
+            "phone": "9715836207",
+            "hasGPS": true,
+            "lat": 11.601733,
+            "lng": 79.494392
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s457",
+            "name": "KANNIKA PARAMESWARI MALIGAI STORE",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "254984",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s476",
+            "name": "KASTHURI MALIGAI STORE",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9443442782",
+            "hasGPS": true,
+            "lat": 11.602771,
+            "lng": 79.49778
+          },
+          {
+            "id": "s478",
+            "name": "KURESHA MALIGAI STORE",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9486835050",
+            "hasGPS": true,
+            "lat": 11.605571,
+            "lng": 79.498634
+          },
+          {
+            "id": "s481",
+            "name": "NAVEEN MALIGAI STORE",
+            "address": "EIGHT RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9487630963",
+            "hasGPS": true,
+            "lat": 11.605332,
+            "lng": 79.49839
+          },
+          {
+            "id": "s489",
+            "name": "SINU MALIGAI",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "251302",
+            "hasGPS": true,
+            "lat": 11.602636,
+            "lng": 79.497742
+          },
+          {
+            "id": "s491",
+            "name": "SRI MAHALAKSHMI RICE STORE",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9788569763",
+            "hasGPS": true,
+            "lat": 11.602797,
+            "lng": 79.497787
+          },
+          {
+            "id": "s499",
+            "name": "VASAVI STORES",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9363393233",
+            "hasGPS": true,
+            "lat": 11.602612,
+            "lng": 79.497864
+          },
+          {
+            "id": "s500",
+            "name": "VRM RICE STORE",
+            "address": "J.M RD, NEY-3., Block-25, Neyveli TS",
+            "phone": "9600656887",
+            "hasGPS": true,
+            "lat": 11.602797,
+            "lng": 79.497787
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s477",
+            "name": "KASTHURI MEDICALS",
+            "address": "J.M RD,NEY-3., Block-25, Neyveli TS",
+            "phone": "9486457711",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Jewellery / Fashion / Footwear": [
+          {
+            "id": "s492",
+            "name": "SRI LAKSHMI JEWELLERY",
+            "address": "27,OPP.CLUNY SCHOOL, NEY-3., Block-25, Neyveli TS",
+            "phone": "281400",
+            "hasGPS": true,
+            "lat": 11.602722,
+            "lng": 79.497406
+          }
+        ]
+      }
+    },
+    "Block 3": {
+      "total": 7,
+      "withGPS": 0,
+      "withPhone": 5,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s513",
+            "name": "ADROIT CAMP CENTER",
+            "address": "S.V.SALAI, Block-3, Neyveli TS",
+            "phone": "992489902",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s516",
+            "name": "GANGA TYPE WRITING INSTITUTE",
+            "address": "1 A,SHOPPING COMPLEX, Block-3, Neyveli TS",
+            "phone": "252795",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s517",
+            "name": "PRIYA AGENCIES",
+            "address": "SRI VENGATESWERA MEDICAL, Block-3, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s514",
+            "name": "ANANDAN TAILORS",
+            "address": "S.V.SALALI, Block-3, Neyveli TS",
+            "phone": "250723",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s515",
+            "name": "AMBIGA STORE",
+            "address": "S.V.SALAI, Block-3, Neyveli TS",
+            "phone": "253343",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s518",
+            "name": "SUN COMPUTERS",
+            "address": "T.P ROAD, Block-3, Neyveli TS",
+            "phone": "9442969432",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s519",
+            "name": "SRI VENGATESWERA MEDICAL",
+            "address": "2 B,SHOPPING, Block-3, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    },
+    "Block 5": {
+      "total": 15,
+      "withGPS": 0,
+      "withPhone": 15,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s521",
+            "name": "ANNAI THERESA RICE",
+            "address": ", Block-5, Neyveli TS",
+            "phone": "9443988518",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s523",
+            "name": "CNN",
+            "address": "5,S.W ST, Block-5, Neyveli TS",
+            "phone": "250266",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s527",
+            "name": "MDN FOOD FOOD PARK A/C",
+            "address": ", Block-5, Neyveli TS",
+            "phone": "9487327198",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s522",
+            "name": "BLUE STAR SALOON A/C",
+            "address": ", Block-5, Neyveli TS",
+            "phone": "9600296741",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s524",
+            "name": "DHARSHINI TAILORING",
+            "address": "4/2, 2ND COMPLEX, Block-5, Neyveli TS",
+            "phone": "9965176600",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s534",
+            "name": "THECO SILKS",
+            "address": "4,SHOPPING COMPLEX , Block-5, Neyveli TS",
+            "phone": "9443482136",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s525",
+            "name": "K.KOVINTHA VALLI MILK STORE",
+            "address": "22,2ND COMPLEX, Block-5, Neyveli TS",
+            "phone": "9442237319",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s526",
+            "name": "MARUTHI HOME CLINIC",
+            "address": "1,2,S.C, Block-5, Neyveli TS",
+            "phone": "9442087496",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s532",
+            "name": "SRI MALAR MEDICALS",
+            "address": "4,SHOPPING COMPLEX, Block-5, Neyveli TS",
+            "phone": "9442823128",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s528",
+            "name": "NEYVELI MALIGAI STORE",
+            "address": "4,SHOPPING COMPLEX, Block-5, Neyveli TS",
+            "phone": "9786277020",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s530",
+            "name": "RAJA STORE",
+            "address": "3,VAIGA VALAGAM, Block-5, Neyveli TS",
+            "phone": "7598757448",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s531",
+            "name": "SELVA VINYAGAR STORE",
+            "address": "SHOPPING COMPLEX, Block-5, Neyveli TS",
+            "phone": "9486777774",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s533",
+            "name": "SRI RAJESWARI STORE",
+            "address": "4,SHOPPING COMPLEX, Block-5, Neyveli TS",
+            "phone": "256596",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s529",
+            "name": "NEW AYYA RESTAURANT",
+            "address": ", Block-5, Neyveli TS",
+            "phone": "25040",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s535",
+            "name": "VIJAYA DIGITAL STUDIO",
+            "address": "T.P.RD, Block-5, Neyveli TS",
+            "phone": "253008",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    },
+    "Block 18": {
+      "total": 17,
+      "withGPS": 17,
+      "withPhone": 17,
+      "categories": {
+        "Mobile / Electronics": [
+          {
+            "id": "s537",
+            "name": "ABIRAMI MOBILES",
+            "address": "KAMARAJAR SL, Block-18, Neyveli TS",
+            "phone": "250909",
+            "hasGPS": true,
+            "lat": 11.612584,
+            "lng": 79.491379
+          },
+          {
+            "id": "s538",
+            "name": "ANNAI AUTOMOBILES",
+            "address": "MAIN BAZAAR, Block-18, Neyveli TS",
+            "phone": "9443186312",
+            "hasGPS": true,
+            "lat": 11.612159,
+            "lng": 79.490723
+          },
+          {
+            "id": "s546",
+            "name": "PATHU AUTOMOBILE",
+            "address": "EIGHT RD, Block-18, Neyveli TS",
+            "phone": "9442673769",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          },
+          {
+            "id": "s550",
+            "name": "SARASWATHI ELECTRONICS",
+            "address": "M.G RD, Block-18, Neyveli TS",
+            "phone": "9443043566",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s539",
+            "name": "BALAGANAPATHY ENTERPRISES",
+            "address": "ANNA RD, Block-18, Neyveli TS",
+            "phone": "252594",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          },
+          {
+            "id": "s543",
+            "name": "KARAN PRINTING",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "9443960554",
+            "hasGPS": true,
+            "lat": 11.61254,
+            "lng": 79.491096
+          },
+          {
+            "id": "s544",
+            "name": "KBC KARIMS BROASTED CHICKEN",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "253357",
+            "hasGPS": true,
+            "lat": 11.612541,
+            "lng": 79.491096
+          },
+          {
+            "id": "s547",
+            "name": "PATHU LINING WORKS",
+            "address": "EIGHT RD, Block-18, Neyveli TS",
+            "phone": "9443293288",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          },
+          {
+            "id": "s549",
+            "name": "SABARI STUDIO",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "9443286152",
+            "hasGPS": true,
+            "lat": 11.612582,
+            "lng": 79.491371
+          },
+          {
+            "id": "s551",
+            "name": "SARASWATHI STUDIO",
+            "address": "M.G RD, Block-18, Neyveli TS",
+            "phone": "9600653977",
+            "hasGPS": true,
+            "lat": 11.612621,
+            "lng": 79.491142
+          },
+          {
+            "id": "s552",
+            "name": "SRI JAYAM 2 WHEELER SERVICE",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "9443469568",
+            "hasGPS": true,
+            "lat": 11.612641,
+            "lng": 79.491119
+          },
+          {
+            "id": "s553",
+            "name": "SRI BALAJI TVS",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "253002",
+            "hasGPS": true,
+            "lat": 11.612115,
+            "lng": 79.490784
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s540",
+            "name": "BABU MEDICALS",
+            "address": "ANNA RD, Block-18, Neyveli TS",
+            "phone": "252565",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s541",
+            "name": "BALAN BOOK STALL",
+            "address": "ANNA RD, Block-18, Neyveli TS",
+            "phone": "253709",
+            "hasGPS": true,
+            "lat": 11.612583,
+            "lng": 79.491371
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s542",
+            "name": "FRIENDS TAILOR",
+            "address": "CARPENTERS RD, Block-18, Neyveli TS",
+            "phone": "9489227942",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s545",
+            "name": "MOIDEEN HOTEL",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "9600664412",
+            "hasGPS": true,
+            "lat": 11.612625,
+            "lng": 79.491096
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s548",
+            "name": "PROPESSIONAL COMPUTER",
+            "address": "KAMARAJ SL, Block-18, Neyveli TS",
+            "phone": "9362181366",
+            "hasGPS": true,
+            "lat": 11.612551,
+            "lng": 79.491173
+          }
+        ]
+      }
+    },
+    "Block 17": {
+      "total": 14,
+      "withGPS": 13,
+      "withPhone": 14,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s554",
+            "name": "AJAY SERVICE CENTRE",
+            "address": "91,ZH RD, Block-17, Neyveli TS",
+            "phone": "9443239991",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s558",
+            "name": "K.MANI VESSEL RENT",
+            "address": "91,ZH RD, Block-17, Neyveli TS",
+            "phone": "9443185053",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s562",
+            "name": "RAJ MARUTI SERVICE POINT",
+            "address": "ZH RD, Block-17, Neyveli TS",
+            "phone": "9976666588",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s563",
+            "name": "SINTHU LINING WORKS",
+            "address": "EIGHT ROAD, Block-17, Neyveli TS",
+            "phone": "9487236600",
+            "hasGPS": true,
+            "lat": 11.612621,
+            "lng": 79.491142
+          },
+          {
+            "id": "s566",
+            "name": "VICTORY SPORTS",
+            "address": "EIGHT RD, Block-17, Neyveli TS",
+            "phone": "9382683826",
+            "hasGPS": true,
+            "lat": 11.606069,
+            "lng": 79.49939
+          },
+          {
+            "id": "s567",
+            "name": "V.S.R ENTERPRISES",
+            "address": "EIGHT RD, Block-17, Neyveli TS",
+            "phone": "9976971288",
+            "hasGPS": true,
+            "lat": 11.606062,
+            "lng": 79.499359
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s555",
+            "name": "ARUN AUTOMOBILES",
+            "address": "ANNA RD, Block-17, Neyveli TS",
+            "phone": "9443808816",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          },
+          {
+            "id": "s557",
+            "name": "SANJAI AUTOMOBILES",
+            "address": "ANNA RD, Block-17, Neyveli TS",
+            "phone": "9443616446",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          },
+          {
+            "id": "s561",
+            "name": "NEYVELI AUTOMOBILES",
+            "address": "EIGHT RD , Block-17, Neyveli TS",
+            "phone": "9789609984",
+            "hasGPS": true,
+            "lat": 11.606056,
+            "lng": 79.499367
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s556",
+            "name": "FLASH FASHION TAILOR",
+            "address": "TOWN CLUB RD, Block-17, Neyveli TS",
+            "phone": "9486682055",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s559",
+            "name": "OD KAND A/C SALOON",
+            "address": "ZH RD , Block-17, Neyveli TS",
+            "phone": "9444344210",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          }
+        ],
+        "Electrical / Hardware": [
+          {
+            "id": "s560",
+            "name": "NEW STAR ELECTRICAL",
+            "address": "ZH RD, Block-17, Neyveli TS",
+            "phone": "9003458881",
+            "hasGPS": true,
+            "lat": 11.618981,
+            "lng": 79.487869
+          }
+        ],
+        "Automobile / Workshop": [
+          {
+            "id": "s564",
+            "name": "RAJA AUTO ACCESSORIES",
+            "address": "EIGHT RD , Block-17, Neyveli TS",
+            "phone": "9442219678",
+            "hasGPS": true,
+            "lat": 11.606062,
+            "lng": 79.499359
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s565",
+            "name": "SENTHIL MEDICAL",
+            "address": "ANNA RD, Block-17, Neyveli TS",
+            "phone": "250382",
+            "hasGPS": true,
+            "lat": 11.609627,
+            "lng": 79.49073
+          }
+        ]
+      }
+    },
+    "Block 93": {
+      "total": 1,
+      "withGPS": 1,
+      "withPhone": 1,
+      "categories": {
+        "Jewellery / Fashion / Footwear": [
+          {
+            "id": "s571",
+            "name": "A.R SHOE MART",
+            "address": "5, DAILY MARKET , Block-93, Neyveli TS",
+            "phone": "9965034661",
+            "hasGPS": true,
+            "lat": 11.611991,
+            "lng": 79.489372
+          }
+        ]
+      }
+    },
+    "Block 20": {
+      "total": 14,
+      "withGPS": 7,
+      "withPhone": 14,
+      "categories": {
+        "Tailoring / Garments": [
+          {
+            "id": "s595",
+            "name": "DESIGNS TAILORS",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "8438539999",
+            "hasGPS": true,
+            "lat": 11.606412,
+            "lng": 79.482018
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s596",
+            "name": "EMPEROR ENTERPRISES",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "228498",
+            "hasGPS": true,
+            "lat": 11.606484,
+            "lng": 79.481834
+          },
+          {
+            "id": "s598",
+            "name": "JAI MESS",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "9443405565",
+            "hasGPS": true,
+            "lat": 11.606478,
+            "lng": 79.482147
+          },
+          {
+            "id": "s599",
+            "name": "PEACOCK ENGINEERING",
+            "address": "EX.HOSTEL, Block-20, Neyveli TS",
+            "phone": "229469",
+            "hasGPS": true,
+            "lat": 11.612197,
+            "lng": 79.474983
+          },
+          {
+            "id": "s601",
+            "name": "K.MOHAMED RAFIK B.S.N.L FRANCHI",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "229500",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s603",
+            "name": "SRI SARAVANA VESSELS",
+            "address": ", Block-20, Neyveli TS",
+            "phone": "9345957440",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s604",
+            "name": "SRI SARAVANA VESSELS FOR RENT",
+            "address": "8, NEW BAZAAR, Block-20, Neyveli TS",
+            "phone": "9345957440",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s597",
+            "name": "IDEAL ENTERPRISES MOBILES",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "9443426187",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s600",
+            "name": "SRI RAM COMMUNICATION",
+            "address": "MAIN BAZAAR, Block-20, Neyveli TS",
+            "phone": "229655",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s602",
+            "name": "SRI RAM COMMUNICATION STD",
+            "address": ", Block-20, Neyveli TS",
+            "phone": "229655",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s606",
+            "name": "SIVA COMMUNICATION",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "9976971288",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s607",
+            "name": "TVC ELECTRONICS",
+            "address": "108,PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "229261",
+            "hasGPS": true,
+            "lat": 11.606479,
+            "lng": 79.482063
+          }
+        ],
+        "Hotel / Restaurant / Tea Stall": [
+          {
+            "id": "s605",
+            "name": "SRI VIGNESWARA HOTEL",
+            "address": "PUDHUKUPPAM, Block-20, Neyveli TS",
+            "phone": "229817",
+            "hasGPS": true,
+            "lat": 11.606465,
+            "lng": 79.482101
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s608",
+            "name": "VALLALAR MALIGAI",
+            "address": "EXE,HOSTEL , Block-20, Neyveli TS",
+            "phone": "9842986526",
+            "hasGPS": true,
+            "lat": 11.612177,
+            "lng": 79.474983
+          }
+        ]
+      }
+    },
+    "Block 22": {
+      "total": 3,
+      "withGPS": 3,
+      "withPhone": 3,
+      "categories": {
+        "Automobile / Workshop": [
+          {
+            "id": "s610",
+            "name": "S.M AUTO SPARES",
+            "address": "3,SHOPPING COMPLES, Block-22, Neyveli TS",
+            "phone": "9486934885",
+            "hasGPS": true,
+            "lat": 11.60601,
+            "lng": 79.465469
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s611",
+            "name": "SRI DHANALAKSHMI STORES",
+            "address": "1,SHOPPING COMPLES, Block-22, Neyveli TS",
+            "phone": "9865303931",
+            "hasGPS": true,
+            "lat": 11.611917,
+            "lng": 79.489395
+          },
+          {
+            "id": "s612",
+            "name": "SURIYA MALIGAI",
+            "address": "6,SHOPPING COMPLES, Block-22, Neyveli TS",
+            "phone": "9486793048",
+            "hasGPS": true,
+            "lat": 11.605999,
+            "lng": 79.465477
+          }
+        ]
+      }
+    },
+    "Block 26": {
+      "total": 10,
+      "withGPS": 10,
+      "withPhone": 10,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s613",
+            "name": "ANANDHA SERVICE POINT",
+            "address": "433.ANNA RD, Block-26, Neyveli TS",
+            "phone": "9345723620",
+            "hasGPS": true,
+            "lat": 11.605932,
+            "lng": 79.487762
+          },
+          {
+            "id": "s615",
+            "name": "FEEDEX EXPRESS INDIA (P) LTD",
+            "address": "BROADWAY RD, Block-26, Neyveli TS",
+            "phone": "9942535065",
+            "hasGPS": true,
+            "lat": 11.605819,
+            "lng": 79.487617
+          },
+          {
+            "id": "s618",
+            "name": "PONNI GANAPATHY TRADERS",
+            "address": "431 ANNA RD, Block-26, Neyveli TS",
+            "phone": "9245255219",
+            "hasGPS": true,
+            "lat": 11.605939,
+            "lng": 79.487755
+          },
+          {
+            "id": "s622",
+            "name": "ANANDHA SERVICE POINT",
+            "address": "ANNA RD, Block-26, Neyveli TS",
+            "phone": "8939000052",
+            "hasGPS": true,
+            "lat": 11.605973,
+            "lng": 79.487778
+          }
+        ],
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s614",
+            "name": "DEEPIKA STORES",
+            "address": "TABAN SALAI, Block-26, Neyveli TS",
+            "phone": "9486539514",
+            "hasGPS": true,
+            "lat": 11.602883,
+            "lng": 79.489784
+          },
+          {
+            "id": "s617",
+            "name": "MINERVA STORES",
+            "address": "SUNDARAR SALAI , Block-26, Neyveli TS",
+            "phone": "9443185034",
+            "hasGPS": true,
+            "lat": 11.602933,
+            "lng": 79.485435
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s616",
+            "name": "LIONS TAILOR",
+            "address": "BROADWAY RD, Block-26, Neyveli TS",
+            "phone": "9443398121",
+            "hasGPS": true,
+            "lat": 11.602907,
+            "lng": 79.485451
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s619",
+            "name": "MARAN HOMEO HEALTH CLINIC",
+            "address": "228, PUDHUKUPPAM, Block-26, Neyveli TS",
+            "phone": "9942535065",
+            "hasGPS": true,
+            "lat": 11.605552,
+            "lng": 79.482262
+          },
+          {
+            "id": "s620",
+            "name": "SHANMUGA MEDICALS",
+            "address": "PUTHUKUPPAM, Block-26, Neyveli TS",
+            "phone": "9345253242",
+            "hasGPS": true,
+            "lat": 11.605526,
+            "lng": 79.482353
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s621",
+            "name": "TRACKON COURIERS (P) LTD",
+            "address": "BROADWAY RD, Block-26, Neyveli TS",
+            "phone": "93654116678",
+            "hasGPS": true,
+            "lat": 11.60588,
+            "lng": 79.487556
+          }
+        ]
+      }
+    },
+    "Block 29": {
+      "total": 9,
+      "withGPS": 9,
+      "withPhone": 9,
+      "categories": {
+        "Tailoring / Garments": [
+          {
+            "id": "s623",
+            "name": "J PRIYA TAILORS",
+            "address": "6,SUPER BAZAAR, Block-29, Neyveli TS",
+            "phone": "269720",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          },
+          {
+            "id": "s626",
+            "name": "SUDHARSAN TAILORS",
+            "address": "SUPER BAZAAR, Block-29, Neyveli TS",
+            "phone": "9489370858",
+            "hasGPS": true,
+            "lat": 11.603648,
+            "lng": 79.465286
+          },
+          {
+            "id": "s630",
+            "name": "STAR TAILOR",
+            "address": "NEW BAZAAR, Block-29, Neyveli TS",
+            "phone": "9965568641",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s624",
+            "name": "INDIAN BOOK SHOP",
+            "address": "SUPER BAZAAR, Block-29, Neyveli TS",
+            "phone": "959786164",
+            "hasGPS": true,
+            "lat": 11.603976,
+            "lng": 79.468102
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s625",
+            "name": "PRINCE DIGITAL STUDIO",
+            "address": "SUPER BAZAAR, Block-29, Neyveli TS",
+            "phone": "9488584517",
+            "hasGPS": true,
+            "lat": 11.603647,
+            "lng": 79.465271
+          },
+          {
+            "id": "s631",
+            "name": "SUDHESH MOBILES",
+            "address": "NEW BAZAAR, Block-29, Neyveli TS",
+            "phone": "8903236530",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s627",
+            "name": "TCDS COMPUTER EDUCATION",
+            "address": "1,SHOP COMPLEX, Block-29, Neyveli TS",
+            "phone": "952533797",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          }
+        ],
+        "Dairy / Milk / Bakery / Sweets": [
+          {
+            "id": "s628",
+            "name": "NIVETHA SWEETS",
+            "address": "SUPER BAZAAR , Block-29, Neyveli TS",
+            "phone": "9443666850",
+            "hasGPS": true,
+            "lat": 11.604006,
+            "lng": 79.465492
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s629",
+            "name": "SHANTHI GARMENTS",
+            "address": "NEW BAZAAR, Block-29, Neyveli TS",
+            "phone": "9842818351",
+            "hasGPS": true,
+            "lat": 11.600767,
+            "lng": 79.465378
+          }
+        ]
+      }
+    },
+    "Block 11": {
+      "total": 7,
+      "withGPS": 7,
+      "withPhone": 7,
+      "categories": {
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s632",
+            "name": "ANBU MALIGAI STORE",
+            "address": "RADHAKRISHNAN SL, Block-11, Neyveli TS",
+            "phone": "9443278255",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s633",
+            "name": "KALPANA STORE",
+            "address": "12,RADHAKRISHNAN SL, Block-11, Neyveli TS",
+            "phone": "252775",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          }
+        ],
+        "Stationery / Books": [
+          {
+            "id": "s634",
+            "name": "LOGU BOOK BINDING",
+            "address": "RADHAKRISHNAN SL, Block-11, Neyveli TS",
+            "phone": "9486344949",
+            "hasGPS": true,
+            "lat": 11.614666,
+            "lng": 79.49556
+          }
+        ],
+        "Tailoring / Garments": [
+          {
+            "id": "s635",
+            "name": "MODERN TAILORS",
+            "address": "RADHAKRISHNAN SL, Block-11, Neyveli TS",
+            "phone": "9364555113",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s637",
+            "name": "NEW TAILORS",
+            "address": "RADHAKRISHNAN SL , Block-11, Neyveli TS",
+            "phone": "9364555113",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s636",
+            "name": "NEYVELI MEDICAL",
+            "address": "RADHAKRISHNAN SL, Block-11, Neyveli TS",
+            "phone": "281429",
+            "hasGPS": true,
+            "lat": 11.614666,
+            "lng": 79.49556
+          }
+        ],
+        "Travel / Courier / Internet / Computer": [
+          {
+            "id": "s638",
+            "name": "USHA COMPUTER INSTITUTE",
+            "address": "RADHAKRISHNAN SL , Block-11, Neyveli TS",
+            "phone": "9362211674",
+            "hasGPS": true,
+            "lat": 11.614666,
+            "lng": 79.49556
+          }
+        ]
+      }
+    },
+    "Block 10": {
+      "total": 11,
+      "withGPS": 11,
+      "withPhone": 11,
+      "categories": {
+        "Other services": [
+          {
+            "id": "s639",
+            "name": "ARUN INSTITUTE",
+            "address": "RAMALINGAR SL, Block-10, Neyveli TS",
+            "phone": "9443044626",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s640",
+            "name": "BAGAVATHI ENTERPRISES",
+            "address": "THANTHAI PERIYAR RD, Block-10, Neyveli TS",
+            "phone": "250913",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s641",
+            "name": "BONE AND JOINT",
+            "address": "RAMALINGAR SL, Block-10, Neyveli TS",
+            "phone": "9443210628",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          },
+          {
+            "id": "s642",
+            "name": "DHANALAKSHMI RICE MILL",
+            "address": "RAMALINGAR RD, Block-10, Neyveli TS",
+            "phone": "9865027512",
+            "hasGPS": true,
+            "lat": 11.606812,
+            "lng": 79.499832
+          },
+          {
+            "id": "s643",
+            "name": "DIAMOND AGENCIES",
+            "address": "RAMALINGAR RD, Block-10, Neyveli TS",
+            "phone": "9443229116",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          },
+          {
+            "id": "s644",
+            "name": "FATHIMA SOFA",
+            "address": "ZH RD , Block-10, Neyveli TS",
+            "phone": "251698",
+            "hasGPS": true,
+            "lat": 11.613571,
+            "lng": 79.505775
+          },
+          {
+            "id": "s646",
+            "name": "KARTHIKEYAN TINKERING WORKS",
+            "address": "RADHAKRISHNAN SL, Block-10, Neyveli TS",
+            "phone": "254715",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          },
+          {
+            "id": "s647",
+            "name": "NAGAKANNI VESSELS",
+            "address": "RADHAKRISHNAN SL, Block-10, Neyveli TS",
+            "phone": "9443986473",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          }
+        ],
+        "Mobile / Electronics": [
+          {
+            "id": "s645",
+            "name": "FRIENDS DIGITAL STUDIO",
+            "address": "RADHAKRISHNAN SL, Block-10, Neyveli TS",
+            "phone": "9443439900",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          },
+          {
+            "id": "s648",
+            "name": "SRI CAUVERY ELECTRONICS",
+            "address": "ZAHIR HUSSAIN RD, Block-10, Neyveli TS",
+            "phone": "254134",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s649",
+            "name": "SRI KRISHNA MEDICALS",
+            "address": "NEAR COMM. HALL , Block-10, Neyveli TS",
+            "phone": "252725",
+            "hasGPS": true,
+            "lat": 11.617793,
+            "lng": 79.507439
+          }
+        ]
+      }
+    },
+    "Block 7": {
+      "total": 3,
+      "withGPS": 0,
+      "withPhone": 3,
+      "categories": {
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s650",
+            "name": "A.K STORES",
+            "address": "1,SHOPPING COMPLEX, Block-7, Neyveli TS",
+            "phone": "9367620498",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s651",
+            "name": "SUNITHA MALIGAI",
+            "address": "2,SHOPPING COMPLEX, Block-7, Neyveli TS",
+            "phone": "8883044551",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Medical": [
+          {
+            "id": "s652",
+            "name": "SURIYA MEDICALS",
+            "address": "2,SH.COMPLES, Block-7, Neyveli TS",
+            "phone": "268996",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    },
+    "Block 6": {
+      "total": 8,
+      "withGPS": 0,
+      "withPhone": 7,
+      "categories": {
+        "Grocery / Maligai / General Store": [
+          {
+            "id": "s653",
+            "name": "HONESTY STORES",
+            "address": "SH.COM, Block-6, Neyveli TS",
+            "phone": "252567",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s654",
+            "name": "MEENA MALIGAI",
+            "address": "RAJAJI RD, Block-6, Neyveli TS",
+            "phone": "2488801218",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s655",
+            "name": "SARASWATHI STORES",
+            "address": "8,SH.COM, Block-6, Neyveli TS",
+            "phone": "944848617",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Salon / Beauty": [
+          {
+            "id": "s656",
+            "name": "SHAKTHI SALOON",
+            "address": "10,SH.COMPLEX, Block-6, Neyveli TS",
+            "phone": "9487327198",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ],
+        "Other services": [
+          {
+            "id": "s657",
+            "name": "SHAKTHI MESS",
+            "address": "9,SH.COMPLEX RD, Block-6, Neyveli TS",
+            "phone": "9443306787",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s658",
+            "name": "SHRIRAM CITY UNION FINANCE LTD",
+            "address": "2,SH.COMPLEX, Block-6, Neyveli TS",
+            "phone": "252753",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s659",
+            "name": "SUN SALAVAIYAGAM",
+            "address": "11,SH.COMPLEX, Block-6, Neyveli TS",
+            "phone": "9367650973",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          },
+          {
+            "id": "s660",
+            "name": "TAMILNADU NUGARPORUL VANIGAVALAGAM PETROL BUNK",
+            "address": "INDHIRA GANDHI RD, Block-6, Neyveli TS",
+            "phone": "",
+            "hasGPS": false,
+            "lat": null,
+            "lng": null
+          }
+        ]
+      }
+    }
+  }
+}

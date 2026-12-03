@@ -1,0 +1,730 @@
+[
+  {
+    "office": "CAMPS OFFICE",
+    "block": 2,
+    "latitude": 11.622364,
+    "longitude": 79.517413,
+    "details": "*2"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 3,
+    "latitude": 11.622515,
+    "longitude": 79.507591,
+    "details": "*3"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 4,
+    "latitude": 11.622515,
+    "longitude": 79.507591,
+    "details": "*3"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 5,
+    "latitude": 11.616744,
+    "longitude": 79.496741,
+    "details": "*11"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 6,
+    "latitude": 11.61647,
+    "longitude": 79.482142,
+    "details": "*13"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 7,
+    "latitude": 11.61647,
+    "longitude": 79.482142,
+    "details": "*13"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 8,
+    "latitude": 11.61647,
+    "longitude": 79.482142,
+    "details": "*13"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 9,
+    "latitude": 11.622515,
+    "longitude": 79.507591,
+    "details": "*3"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 10,
+    "latitude": 11.616744,
+    "longitude": 79.496741,
+    "details": "*11"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 11,
+    "latitude": 11.616744,
+    "longitude": 79.496741,
+    "details": "*11"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 12,
+    "latitude": 11.61647,
+    "longitude": 79.482142,
+    "details": "*13"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 13,
+    "latitude": 11.61647,
+    "longitude": 79.482142,
+    "details": "*13"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 15,
+    "latitude": 11.605975,
+    "longitude": 79.474239,
+    "details": "*27"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 16,
+    "latitude": 11.610073,
+    "longitude": 79.502237,
+    "details": "*17"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 17,
+    "latitude": 11.610073,
+    "longitude": 79.502237,
+    "details": "*17"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 18,
+    "latitude": 11.610073,
+    "longitude": 79.502237,
+    "details": "*17"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 19,
+    "latitude": 11.610073,
+    "longitude": 79.502237,
+    "details": "*17"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 20,
+    "latitude": 11.605975,
+    "longitude": 79.474239,
+    "details": "*27"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 21,
+    "latitude": 11.605975,
+    "longitude": 79.474239,
+    "details": "*27"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 22,
+    "latitude": 11.607598,
+    "longitude": 79.462523,
+    "details": "*22"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 24,
+    "latitude": 11.610073,
+    "longitude": 79.502237,
+    "details": "*17"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 25,
+    "latitude": 11.605895,
+    "longitude": 79.48998,
+    "details": "*26"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 26,
+    "latitude": 11.605895,
+    "longitude": 79.48998,
+    "details": "*26"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 27,
+    "latitude": 11.605975,
+    "longitude": 79.474239,
+    "details": "*27"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 28,
+    "latitude": 11.605975,
+    "longitude": 79.474239,
+    "details": "*27"
+  },
+  {
+    "office": "CAMPS OFFICE",
+    "block": 29,
+    "latitude": 11.607598,
+    "longitude": 79.462523,
+    "details": "*22"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 2,
+    "latitude": 11.622219,
+    "longitude": 79.502073,
+    "details": "*4"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 3,
+    "latitude": 11.622219,
+    "longitude": 79.502073,
+    "details": "*4"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 4,
+    "latitude": 11.622219,
+    "longitude": 79.502073,
+    "details": "*4"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 5,
+    "latitude": 11.622448,
+    "longitude": 79.495192,
+    "details": "*5"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 6,
+    "latitude": 11.62375,
+    "longitude": 79.485892,
+    "details": "*6"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 7,
+    "latitude": 11.62375,
+    "longitude": 79.485892,
+    "details": "*6"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 8,
+    "latitude": 11.62375,
+    "longitude": 79.485892,
+    "details": "*6"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 9,
+    "latitude": 11.616051,
+    "longitude": 79.512212,
+    "details": "*9"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 10,
+    "latitude": 11.616051,
+    "longitude": 79.512212,
+    "details": "*9"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 11,
+    "latitude": 11.608483,
+    "longitude": 79.495798,
+    "details": "*18"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 12,
+    "latitude": 11.617346,
+    "longitude": 79.486709,
+    "details": "*12"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 13,
+    "latitude": 11.617346,
+    "longitude": 79.486709,
+    "details": "*12"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 15,
+    "latitude": 11.601604,
+    "longitude": 79.461367,
+    "details": "*29"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 16,
+    "latitude": 11.617346,
+    "longitude": 79.486709,
+    "details": "*12"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 17,
+    "latitude": 11.599937,
+    "longitude": 79.499174,
+    "details": "*24"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 18,
+    "latitude": 11.608483,
+    "longitude": 79.495798,
+    "details": "*18"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 19,
+    "latitude": 11.608483,
+    "longitude": 79.495798,
+    "details": "*18"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 20,
+    "latitude": 11.608553,
+    "longitude": 79.480742,
+    "details": "*20"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 21,
+    "latitude": 11.601604,
+    "longitude": 79.461367,
+    "details": "*29"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 22,
+    "latitude": 11.607885,
+    "longitude": 79.462545,
+    "details": "*22"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 24,
+    "latitude": 11.599937,
+    "longitude": 79.499174,
+    "details": "*24"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 25,
+    "latitude": 11.608483,
+    "longitude": 79.495798,
+    "details": "*18"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 26,
+    "latitude": 11.602462,
+    "longitude": 79.485468,
+    "details": "*26"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 27,
+    "latitude": 11.608553,
+    "longitude": 79.480742,
+    "details": "*20"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 28,
+    "latitude": 11.601604,
+    "longitude": 79.461367,
+    "details": "*29"
+  },
+  {
+    "office": "FUSE OFF CALL",
+    "block": 29,
+    "latitude": 11.601604,
+    "longitude": 79.461367,
+    "details": "*29"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 2,
+    "latitude": 11.622312,
+    "longitude": 79.515111,
+    "details": "*3"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 3,
+    "latitude": 11.622312,
+    "longitude": 79.515111,
+    "details": "*3"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 4,
+    "latitude": 11.622312,
+    "longitude": 79.515111,
+    "details": "*3"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 5,
+    "latitude": 11.621569,
+    "longitude": 79.487441,
+    "details": "*6"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 6,
+    "latitude": 11.621569,
+    "longitude": 79.487441,
+    "details": "*6"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 7,
+    "latitude": 11.621569,
+    "longitude": 79.487441,
+    "details": "*6"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 8,
+    "latitude": 11.621569,
+    "longitude": 79.487441,
+    "details": "*6"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 9,
+    "latitude": 11.616051,
+    "longitude": 79.512212,
+    "details": "*9"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 10,
+    "latitude": 11.616051,
+    "longitude": 79.512212,
+    "details": "*9"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 11,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 12,
+    "latitude": 11.616945,
+    "longitude": 79.486875,
+    "details": "*12"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 13,
+    "latitude": 11.616945,
+    "longitude": 79.486875,
+    "details": "*12"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 15,
+    "latitude": 11.599725,
+    "longitude": 79.465106,
+    "details": "*29"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 16,
+    "latitude": 11.616945,
+    "longitude": 79.486875,
+    "details": "*12"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 17,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 18,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 19,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 20,
+    "latitude": 11.608573,
+    "longitude": 79.481252,
+    "details": "*20"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 21,
+    "latitude": 11.599725,
+    "longitude": 79.465106,
+    "details": "*29"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 22,
+    "latitude": 11.607846,
+    "longitude": 79.462881,
+    "details": "*22"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 24,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 25,
+    "latitude": 11.608482,
+    "longitude": 79.49561,
+    "details": "*18"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 26,
+    "latitude": 11.608573,
+    "longitude": 79.481252,
+    "details": "*20"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 27,
+    "latitude": 11.608573,
+    "longitude": 79.481252,
+    "details": "*20"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 28,
+    "latitude": 11.599725,
+    "longitude": 79.465106,
+    "details": "*29"
+  },
+  {
+    "office": "HEALTH OFFICE",
+    "block": 29,
+    "latitude": 11.599725,
+    "longitude": 79.465106,
+    "details": "*29"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 2,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 3,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 4,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 5,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 6,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 7,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 8,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 9,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 10,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 11,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 12,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 13,
+    "latitude": 11.623566,
+    "longitude": 79.495343,
+    "details": "*5"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 15,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 16,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 17,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 18,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 19,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 20,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 21,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 22,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 24,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 25,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 26,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 27,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 28,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  },
+  {
+    "office": "ROADS OFFICE",
+    "block": 29,
+    "latitude": 11.612577,
+    "longitude": 79.482584,
+    "details": "*19"
+  }
+]

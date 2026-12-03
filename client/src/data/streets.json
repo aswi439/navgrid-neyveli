@@ -1,0 +1,2828 @@
+[
+  {
+    "blockNumber": "2",
+    "streetName": "BHARATHIDASAN SALAI",
+    "streetCode": "BSA",
+    "streetNumber": 51
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "DOCTOR STREET",
+    "streetCode": "DST",
+    "streetNumber": 151
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "FIG LANE",
+    "streetCode": "FLA",
+    "streetNumber": 201
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "GOOSE BERRY LANE",
+    "streetCode": "GBL",
+    "streetNumber": 226
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "INDIRA GANDHI SALAI",
+    "streetCode": "IGS",
+    "streetNumber": 291
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "MADRAS ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 376
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "MANICKAVASAGAR ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 377
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "METTUR STREET",
+    "streetCode": "MST",
+    "streetNumber": 378
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "N.K.RAMALINGAM SALAI",
+    "streetCode": "NSA",
+    "streetNumber": 426
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "OTTAKUTHAR ROAD",
+    "streetCode": "ORO",
+    "streetNumber": 481
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PAPANASAM STREET",
+    "streetCode": "PST",
+    "streetNumber": 501
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PEN LANE",
+    "streetCode": "PLA",
+    "streetNumber": 502
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PENCIL LANE",
+    "streetCode": "PLA",
+    "streetNumber": 503
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "PUKHAZENDHI ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 504
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "SAILOR LANE",
+    "streetCode": "SLA",
+    "streetNumber": 601
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "SOLDIER LANE",
+    "streetCode": "SLA",
+    "streetNumber": 602
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "T.M.S.MANI ROAD",
+    "streetCode": "TRO",
+    "streetNumber": 702
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "THUNGABHADRA ROAD",
+    "streetCode": "TRO",
+    "streetNumber": 703
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "V.O.CHIDAMBARAM STREET",
+    "streetCode": "VST",
+    "streetNumber": 761
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "VISITORS ROAD",
+    "streetCode": "VRO",
+    "streetNumber": 762
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "streetCode": "APS",
+    "streetNumber": 1
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BALOON LANE",
+    "streetCode": "BLA",
+    "streetNumber": 52
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BANGLE LANE",
+    "streetCode": "BLA",
+    "streetNumber": 53
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BENCH STREET",
+    "streetCode": "BST",
+    "streetNumber": 54
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BHARATHIDASAN SALAI",
+    "streetCode": "BSA",
+    "streetNumber": 51
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "BRAHMAPUTRA ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 55
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "COCK LANE",
+    "streetCode": "CLA",
+    "streetNumber": 101
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "COT LANE",
+    "streetCode": "CLA",
+    "streetNumber": 102
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "CRADLE LANE",
+    "streetCode": "CLA",
+    "streetNumber": 103
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "DISC LANE",
+    "streetCode": "DLA",
+    "streetNumber": 152
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "EMPORIUM ROAD",
+    "streetCode": "ERO",
+    "streetNumber": 177
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "FORK LANE",
+    "streetCode": "FLA",
+    "streetNumber": 202
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "FOWL LANE",
+    "streetCode": "FLA",
+    "streetNumber": 203
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HARE STREET",
+    "streetCode": "HST",
+    "streetNumber": 261
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HAT LANE",
+    "streetCode": "HLA",
+    "streetNumber": 262
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "HEMP LANE",
+    "streetCode": "HLA",
+    "streetNumber": 263
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "INDIRA GANDHI SALAI",
+    "streetCode": "IGS",
+    "streetNumber": 291
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SAMRAT ASHOKAR SALAI",
+    "streetCode": "SAS",
+    "streetNumber": 604
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SATHYAMOORTHY SALAI",
+    "streetCode": "SSA",
+    "streetNumber": 632
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "SWAMI VIVEKANANDA SALAI",
+    "streetCode": "SVS",
+    "streetNumber": 603
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "TAPE LANE",
+    "streetCode": "TLA",
+    "streetNumber": 704
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "TAPTI STREET",
+    "streetCode": "TST",
+    "streetNumber": 705
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "UMBRELLA STREET",
+    "streetCode": "UST",
+    "streetNumber": 731
+  },
+  {
+    "blockNumber": "3",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BALANCE LANE",
+    "streetCode": "BLA",
+    "streetNumber": 56
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BLACK GRAM LANE",
+    "streetCode": "BGL",
+    "streetNumber": 57
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "BRAN LANE",
+    "streetCode": "BLA",
+    "streetNumber": 58
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CAMEL BACK ROAD",
+    "streetCode": "CBR",
+    "streetNumber": 104
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CORIANDER LANE",
+    "streetCode": "CLA",
+    "streetNumber": 105
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "COTTON SEED LANE",
+    "streetCode": "CSL",
+    "streetNumber": 106
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "CROW BAR ROAD",
+    "streetCode": "CBR",
+    "streetNumber": 107
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "FISHERMAN LANE",
+    "streetCode": "FLA",
+    "streetNumber": 204
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "GANGA ROAD",
+    "streetCode": "GRO",
+    "streetNumber": 227
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "HIBISCUS STREET",
+    "streetCode": "HST",
+    "streetNumber": 264
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "HIGH SCHOOL ROAD",
+    "streetCode": "HSR",
+    "streetNumber": 265
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "INDIRA GANDHI SALAI",
+    "streetCode": "IGS",
+    "streetNumber": 291
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KAMBAR ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 329
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KANJIRA LANE",
+    "streetCode": "KLA",
+    "streetNumber": 330
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "KUNDHA STREET",
+    "streetCode": "KST",
+    "streetNumber": 331
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "MICA LANE",
+    "streetCode": "MLA",
+    "streetNumber": 380
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "MRIDANGAM STREET",
+    "streetCode": "MST",
+    "streetNumber": 381
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "OIL CAKE LANE",
+    "streetCode": "OCL",
+    "streetNumber": 482
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "PUNJAB ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 505
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "RED GRAM LANE",
+    "streetCode": "RGL",
+    "streetNumber": 576
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "SWAMI VIVEKANANDA SALAI",
+    "streetCode": "SVS",
+    "streetNumber": 603
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "SWISS LANE",
+    "streetCode": "SLA",
+    "streetNumber": 605
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "TIRUPPATHUR LANE",
+    "streetCode": "TLA",
+    "streetNumber": 706
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "TURMERIC LANE",
+    "streetCode": "TLA",
+    "streetNumber": 707
+  },
+  {
+    "blockNumber": "4",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "5",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "6",
+    "streetName": "G.H.INSIDE COMPOUND",
+    "streetCode": "GCO",
+    "streetNumber": 228
+  },
+  {
+    "blockNumber": "7",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "BANYAN SQUARE",
+    "streetCode": "BSQ",
+    "streetNumber": 59
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "BHARATHIDASAN SALAI",
+    "streetCode": "BSA",
+    "streetNumber": 51
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CANDLE STREET",
+    "streetCode": "CST",
+    "streetNumber": 109
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CARPET STREET",
+    "streetCode": "CST",
+    "streetNumber": 110
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "CHIDAMBARAM ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 111
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "HORSEMAN LANE",
+    "streetCode": "HLA",
+    "streetNumber": 266
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "streetCode": "JNS",
+    "streetNumber": 303
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "MADRAS ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 376
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "ROYAPETTAH ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 577
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "T.M.S.MANI ROAD",
+    "streetCode": "TRO",
+    "streetNumber": 702
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "TAILOR LANE",
+    "streetCode": "TLA",
+    "streetNumber": 708
+  },
+  {
+    "blockNumber": "8",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "streetCode": "APS",
+    "streetNumber": 1
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "ACCOUNTANT ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 2
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "BHARATHI ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 60
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "BHARATHIDASAN SALAI",
+    "streetCode": "BSA",
+    "streetNumber": 51
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "COMMUNITY WELFARE ROAD",
+    "streetCode": "CWR",
+    "streetNumber": 113
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "EAST GRANITE LANE",
+    "streetCode": "EGL",
+    "streetNumber": 178
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "EAST PEBBLE LANE",
+    "streetCode": "EPL",
+    "streetNumber": 179
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "GREENFIELD NORTH LANE",
+    "streetCode": "GNL",
+    "streetNumber": 245
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "GREENFIELD SOUTH LANE",
+    "streetCode": "GSL",
+    "streetNumber": 229
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "J.C.BOSE ROAD",
+    "streetCode": "JRO",
+    "streetNumber": 304
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "JACK TREE EAST LANE",
+    "streetCode": "JTE",
+    "streetNumber": 305
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "JACK TREE WEST LANE",
+    "streetCode": "JTW",
+    "streetNumber": 306
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "KANYAKUMARI STREET",
+    "streetCode": "KST",
+    "streetNumber": 332
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "LADIES CLUB ROAD",
+    "streetCode": "LCR",
+    "streetNumber": 351
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "LECO STREET",
+    "streetCode": "LST",
+    "streetNumber": 352
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MACHINE EAST LANE",
+    "streetCode": "MEL",
+    "streetNumber": 412
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MACHINE WEST LANE",
+    "streetCode": "MWL",
+    "streetNumber": 382
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "MILKMEN LANE",
+    "streetCode": "MLA",
+    "streetNumber": 383
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "NORTH CEMENT STREET",
+    "streetCode": "NCS",
+    "streetNumber": 427
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "NORTH COMB LANE",
+    "streetCode": "NCL",
+    "streetNumber": 428
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "PANRUTI ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 506
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SANDALWOOD STREET",
+    "streetCode": "SST",
+    "streetNumber": 608
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 648
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SOUTH CEMENT STREET",
+    "streetCode": "SCS",
+    "streetNumber": 607
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "SOUTH COMB ROAD",
+    "streetCode": "SCR",
+    "streetNumber": 606
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEAVERS LANE",
+    "streetCode": "WLA",
+    "streetNumber": 801
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEST GRANITE LANE",
+    "streetCode": "WGL",
+    "streetNumber": 802
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WEST PEBBLE LANE",
+    "streetCode": "WPL",
+    "streetNumber": 803
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WRITERS NORTH STREET",
+    "streetCode": "WNS",
+    "streetNumber": 804
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "WRITERS SOUTH STREET",
+    "streetCode": "WSS",
+    "streetNumber": 805
+  },
+  {
+    "blockNumber": "9",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "AEROPLANE STREET",
+    "streetCode": "AST",
+    "streetNumber": 3
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "AXE STREET",
+    "streetCode": "AST",
+    "streetNumber": 4
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "BHAVANI ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 61
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "BHOPAL ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 62
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "EMERALD STREET",
+    "streetCode": "EST",
+    "streetNumber": 180
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "FLUTE LANE",
+    "streetCode": "FLA",
+    "streetNumber": 205
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "GOLDEN ROAD",
+    "streetCode": "GRO",
+    "streetNumber": 230
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "GRAPE LANE",
+    "streetCode": "GLA",
+    "streetNumber": 231
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "HIGH SCHOOL ROAD",
+    "streetCode": "HSR",
+    "streetNumber": 265
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "JAPANESE STREET",
+    "streetCode": "JST",
+    "streetNumber": 307
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MAGICIAN STREET",
+    "streetCode": "MST",
+    "streetNumber": 385
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MAT LANE",
+    "streetCode": "MLA",
+    "streetNumber": 386
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MORSING LANE",
+    "streetCode": "MLA",
+    "streetNumber": 387
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "MYNA LANE",
+    "streetCode": "MLA",
+    "streetNumber": 388
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "NANDHI ROAD",
+    "streetCode": "NRO",
+    "streetNumber": 430
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "NEEDLE LANE",
+    "streetCode": "NLA",
+    "streetNumber": 429
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "PUNJAB ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 505
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "RAMALINGAR ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 578
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "TABALA LANE",
+    "streetCode": "TLA",
+    "streetNumber": 711
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THIRUVALLUVAR SALAI",
+    "streetCode": "TSA",
+    "streetNumber": 709
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "THREAD LANE",
+    "streetCode": "TLA",
+    "streetNumber": 725
+  },
+  {
+    "blockNumber": "10",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "ARCH LANE",
+    "streetCode": "ALA",
+    "streetNumber": 5
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "ARROW STREET",
+    "streetCode": "AST",
+    "streetNumber": 6
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "BOLT LANE",
+    "streetCode": "BLA",
+    "streetNumber": 63
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "BRACKET STREET",
+    "streetCode": "BST",
+    "streetNumber": 64
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "CHENGALPET ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 114
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "COIR LANE",
+    "streetCode": "CLA",
+    "streetNumber": 115
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DAGGER LANE",
+    "streetCode": "DLA",
+    "streetNumber": 154
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DEER STREET",
+    "streetCode": "DST",
+    "streetNumber": 155
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "DUCK LANE",
+    "streetCode": "DLA",
+    "streetNumber": 156
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "FRENCH STREET",
+    "streetCode": "FST",
+    "streetNumber": 206
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "GATAM LANE",
+    "streetCode": "GLA",
+    "streetNumber": 232
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "HIGH SCHOOL ROAD",
+    "streetCode": "HSR",
+    "streetNumber": 265
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "HOOK LANE",
+    "streetCode": "HLA",
+    "streetNumber": 267
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "KUNDAN TANK STREET",
+    "streetCode": "KTS",
+    "streetNumber": 333
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "LANCE STREET",
+    "streetCode": "LST",
+    "streetNumber": 353
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "LILY LANE",
+    "streetCode": "LLA",
+    "streetNumber": 354
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "N.S.C.BOSE ROAD",
+    "streetCode": "NRO",
+    "streetNumber": 431
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "NAGERCOIL ROAD",
+    "streetCode": "NRO",
+    "streetNumber": 432
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PARROT LANE",
+    "streetCode": "PLA",
+    "streetNumber": 507
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PIGEON LANE",
+    "streetCode": "PLA",
+    "streetNumber": 508
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "PONDICHERRY ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 510
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "streetCode": "SNS",
+    "streetNumber": 609
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 648
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SCREW LANE",
+    "streetCode": "SLA",
+    "streetNumber": 610
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "SWORD ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 612
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "T.T.KRISHNAMACHARI SALAI",
+    "streetCode": "TSA",
+    "streetNumber": 712
+  },
+  {
+    "blockNumber": "11",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "ADZE LANE",
+    "streetCode": "ALA",
+    "streetNumber": 8
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "ARECANUT LANE",
+    "streetCode": "ALA",
+    "streetNumber": 9
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BAKERY LANE",
+    "streetCode": "BLA",
+    "streetNumber": 65
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BEE LANE",
+    "streetCode": "BLA",
+    "streetNumber": 66
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "BIRD LANE",
+    "streetCode": "BLA",
+    "streetNumber": 67
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "CUP LANE",
+    "streetCode": "CLA",
+    "streetNumber": 117
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "HOOK LANE",
+    "streetCode": "HLA",
+    "streetNumber": 267
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "IMPHAL STREET",
+    "streetCode": "IST",
+    "streetNumber": 292
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "JAMMU ROAD",
+    "streetCode": "JRO",
+    "streetNumber": 308
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "K.N.SUBBARAMAN SALAI",
+    "streetCode": "KSA",
+    "streetNumber": 116
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "KASHMIR ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 334
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "MANIPUR STREET",
+    "streetCode": "MST",
+    "streetNumber": 390
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "MOSQUE ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 391
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "streetCode": "SNS",
+    "streetNumber": 609
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SARV.DR.S.RADHAKRISHNAN ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 648
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "SEMAPHORE ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 613
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "T.T.KRISHNAMACHARI SALAI",
+    "streetCode": "TSA",
+    "streetNumber": 712
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "12",
+    "streetName": "WIRE NAIL LANE",
+    "streetCode": "WNL",
+    "streetNumber": 806
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "A.SRINIVASAN SALAI",
+    "streetCode": "ASA",
+    "streetNumber": 10
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "C.V.RAMAN SALAI",
+    "streetCode": "CSA",
+    "streetNumber": 119
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MATE LANE",
+    "streetCode": "MLA",
+    "streetNumber": 392
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MEDAL LANE",
+    "streetCode": "MLA",
+    "streetNumber": 393
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "MURUGAN KOIL STREET",
+    "streetCode": "MKS",
+    "streetNumber": 400
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "NEW STREET",
+    "streetCode": "NST",
+    "streetNumber": 435
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PILLOW LANE",
+    "streetCode": "PLA",
+    "streetNumber": 511
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PINAPPLE LANE",
+    "streetCode": "PLA",
+    "streetNumber": 512
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PLOUGH LANE",
+    "streetCode": "PLA",
+    "streetNumber": 513
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "PUPIL LANE",
+    "streetCode": "PLA",
+    "streetNumber": 514
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "QUILT LANE",
+    "streetCode": "QLA",
+    "streetNumber": 571
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RABBIT LANE",
+    "streetCode": "RLA",
+    "streetNumber": 581
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RABINDRANATH TAGORE SALAI",
+    "streetCode": "RTS",
+    "streetNumber": 580
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "RUG LANE",
+    "streetCode": "RLA",
+    "streetNumber": 583
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SAROJINI NAIDU SALAI",
+    "streetCode": "SNS",
+    "streetNumber": 609
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SCALE STREET",
+    "streetCode": "SST",
+    "streetNumber": 615
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SCULPTURE STREET",
+    "streetCode": "SST",
+    "streetNumber": 617
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SMITH LANE",
+    "streetCode": "SLA",
+    "streetNumber": 618
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "SPOON STREET",
+    "streetCode": "SST",
+    "streetNumber": 619
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "THANTHAI PERIYAR ROAD",
+    "streetCode": "TPR",
+    "streetNumber": 701
+  },
+  {
+    "blockNumber": "13",
+    "streetName": "WARRIOR ROAD",
+    "streetCode": "WRO",
+    "streetNumber": 807
+  },
+  {
+    "blockNumber": "15",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "A.K.T. PRAKASAM SALAI",
+    "streetCode": "APS",
+    "streetNumber": 1
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "AMARAVATHY ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 11
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "ARALI LANE",
+    "streetCode": "ALA",
+    "streetNumber": 12
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "CHIMINY LANE",
+    "streetCode": "CLA",
+    "streetNumber": 120
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "CO-OP. BANK ROAD",
+    "streetCode": "CBR",
+    "streetNumber": 121
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "GARDNER LANE",
+    "streetCode": "GLA",
+    "streetNumber": 233
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "streetCode": "JNS",
+    "streetNumber": 303
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "MANIMEKALAI ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 394
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "PEARL LANE",
+    "streetCode": "PLA",
+    "streetNumber": 516
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POST OFFICE ROAD",
+    "streetCode": "POR",
+    "streetNumber": 517
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER EAST LANE",
+    "streetCode": "PEL",
+    "streetNumber": 518
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER NORTH LANE",
+    "streetCode": "PNL",
+    "streetNumber": 519
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "POTTER SOUTH LANE",
+    "streetCode": "PSL",
+    "streetNumber": 520
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "SUN HEDGE LANE",
+    "streetCode": "SHL",
+    "streetNumber": 620
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TAMARIND STREET",
+    "streetCode": "TST",
+    "streetNumber": 713
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TELEPHONE EXCHANGE ROAD",
+    "streetCode": "TER",
+    "streetNumber": 715
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "VELLORE ROAD",
+    "streetCode": "VRO",
+    "streetNumber": 767
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ALUMINIUM STREET",
+    "streetCode": "AST",
+    "streetNumber": 15
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BACHELOR ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 68
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BANGALORE ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 70
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "BRASS LANE",
+    "streetCode": "BLA",
+    "streetNumber": 69
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "COIMBATORE ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 137
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "DIAMOND ROAD",
+    "streetCode": "DRO",
+    "streetNumber": 157
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "GUHA LANE",
+    "streetCode": "GLA",
+    "streetNumber": 234
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "KETHU STREET",
+    "streetCode": "KST",
+    "streetNumber": 335
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "M.G.ROAD",
+    "streetCode": "MGR",
+    "streetNumber": 397
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "MAMOOTI LANE",
+    "streetCode": "MLA",
+    "streetNumber": 396
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "OILMEN STREET",
+    "streetCode": "OST",
+    "streetNumber": 483
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PALAR ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 521
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PATTINATHAR ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 522
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PLANTAIN TREE STREET",
+    "streetCode": "PTS",
+    "streetNumber": 523
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "PRINTERS STREET",
+    "streetCode": "PST",
+    "streetNumber": 524
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SAMANDHI LANE",
+    "streetCode": "SLA",
+    "streetNumber": 623
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SPADE LANE",
+    "streetCode": "SLA",
+    "streetNumber": 624
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "SUN FLOWER STREET",
+    "streetCode": "SFS",
+    "streetNumber": 625
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "THIRUVALLUVAR SALAI",
+    "streetCode": "TSA",
+    "streetNumber": 709
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TIN SMITH LANE",
+    "streetCode": "TSL",
+    "streetNumber": 717
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TOWN CLUB ROAD",
+    "streetCode": "TCR",
+    "streetNumber": 710
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "TURKEY STREET",
+    "streetCode": "TST",
+    "streetNumber": 718
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "VANGI LANE (BANK ROAD)",
+    "streetCode": "VLB",
+    "streetNumber": 769
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "WIREMAN ROAD",
+    "streetCode": "WRO",
+    "streetNumber": 808
+  },
+  {
+    "blockNumber": "17",
+    "streetName": "ZAKIR HUSSAIN ROAD",
+    "streetCode": "ZHR",
+    "streetNumber": 851
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "APPAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 16
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "AUROBINDO STREET",
+    "streetCode": "AST",
+    "streetNumber": 13
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "BELL LANE",
+    "streetCode": "BLA",
+    "streetNumber": 71
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "BRIDGE LANE",
+    "streetCode": "BLA",
+    "streetNumber": 72
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CARPENTER ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 122
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CHENGALPET ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 114
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "COCONUT ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 123
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "CORAL SQUARE",
+    "streetCode": "CSQ",
+    "streetNumber": 124
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DANISH ROAD",
+    "streetCode": "DRO",
+    "streetNumber": 159
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DATE TREE STREET",
+    "streetCode": "DTS",
+    "streetNumber": 158
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "DOME SQUARE",
+    "streetCode": "DSQ",
+    "streetNumber": 160
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "EAST ASWIN STREET",
+    "streetCode": "EAS",
+    "streetNumber": 181
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "EAST PIER STREET",
+    "streetCode": "EPS",
+    "streetNumber": 182
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "GARLAND SQUARE",
+    "streetCode": "GSQ",
+    "streetNumber": 235
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "KAMARAJ ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 339
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "M.G.ROAD",
+    "streetCode": "MGR",
+    "streetNumber": 397
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "N.S.C.BOSE ROAD",
+    "streetCode": "NRO",
+    "streetNumber": 431
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "NORTH VELI LANE",
+    "streetCode": "NVL",
+    "streetNumber": 436
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ORISSA ROAD",
+    "streetCode": "ORO",
+    "streetNumber": 484
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PALMYRAH STREET",
+    "streetCode": "PST",
+    "streetNumber": 525
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PANA SQUARE",
+    "streetCode": "PSQ",
+    "streetNumber": 526
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "PIPE STREET",
+    "streetCode": "PST",
+    "streetNumber": 527
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "RIGHT ANGLE LANE",
+    "streetCode": "RAL",
+    "streetNumber": 584
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "ROSE LANE",
+    "streetCode": "RLA",
+    "streetNumber": 586
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "SAINIK ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 621
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "SOUTH VELI STREET",
+    "streetCode": "SVS",
+    "streetNumber": 626
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "THAMBARAPARANI ROAD",
+    "streetCode": "TRO",
+    "streetNumber": 719
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "TOPAZ LANE",
+    "streetCode": "TLA",
+    "streetNumber": 720
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WELDER STREET",
+    "streetCode": "WST",
+    "streetNumber": 809
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WEST ASWIN STREET",
+    "streetCode": "WAS",
+    "streetNumber": 811
+  },
+  {
+    "blockNumber": "18",
+    "streetName": "WEST PIER LANE",
+    "streetCode": "WPL",
+    "streetNumber": 810
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "AUROBINDO STREET",
+    "streetCode": "AST",
+    "streetNumber": 13
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "BOMBAY CRESCENT",
+    "streetCode": "BCR",
+    "streetNumber": 73
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "COLEROON STREET",
+    "streetCode": "CST",
+    "streetNumber": 125
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "GNANASAMBANDAR ROAD",
+    "streetCode": "GRO",
+    "streetNumber": 237
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "GUJARAT ROAD",
+    "streetCode": "GRO",
+    "streetNumber": 236
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "K.N.SUBBARAMAN SALAI",
+    "streetCode": "KSA",
+    "streetNumber": 116
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "KATTLAI LANE",
+    "streetCode": "KLA",
+    "streetNumber": 336
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "LIME STREET",
+    "streetCode": "LST",
+    "streetNumber": 355
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MAHARASHTRA ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 398
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MERCHANT ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 399
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "MOON ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 389
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "NORTH ARCOT ROAD",
+    "streetCode": "NAR",
+    "streetNumber": 433
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "ORANGE STREET",
+    "streetCode": "OST",
+    "streetNumber": 485
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "PEA COCK STREET",
+    "streetCode": "PCS",
+    "streetNumber": 528
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "PULLAMBADI LANE",
+    "streetCode": "PLA",
+    "streetNumber": 529
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "RUBY ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 587
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "SOUTH ARCOT ROAD",
+    "streetCode": "SAR",
+    "streetNumber": 628
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "SWEEDISH ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 650
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "TANA LANE",
+    "streetCode": "TLA",
+    "streetNumber": 723
+  },
+  {
+    "blockNumber": "19",
+    "streetName": "TWENTY HOUSE STREET",
+    "streetCode": "THS",
+    "streetNumber": 724
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "A.SRINIVASAN SALAI",
+    "streetCode": "ASA",
+    "streetNumber": 10
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AUROBINDO STREET",
+    "streetCode": "AST",
+    "streetNumber": 13
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "AUSTRALIAN ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 17
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BALAGANGADHAR THILAK SALAI",
+    "streetCode": "BTS",
+    "streetNumber": 78
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BIHAR STREET",
+    "streetCode": "BST",
+    "streetNumber": 75
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BOW SQUARE",
+    "streetCode": "BSQ",
+    "streetNumber": 76
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "BRINJAL STREET",
+    "streetCode": "BST",
+    "streetNumber": 77
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CASURINA STREET",
+    "streetCode": "CST",
+    "streetNumber": 126
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CHEMISTRY STREET",
+    "streetCode": "CST",
+    "streetNumber": 127
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "CHISEL STREET",
+    "streetCode": "CST",
+    "streetNumber": 128
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "GOPALAKRISHNA GOKHALE STREET",
+    "streetCode": "GGS",
+    "streetNumber": 246
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "GREEN GRASS LANE",
+    "streetCode": "GGL",
+    "streetNumber": 238
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "HUNTER LANE",
+    "streetCode": "HLA",
+    "streetNumber": 268
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "MURUGAN KOIL STREET",
+    "streetCode": "MKS",
+    "streetNumber": 400
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "NELLIKUPPAM LANE",
+    "streetCode": "NLA",
+    "streetNumber": 437
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "RABINDRANATH TAGORE SALAI",
+    "streetCode": "RTS",
+    "streetNumber": 580
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "RANCHI STREET",
+    "streetCode": "RST",
+    "streetNumber": 588
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "SARDAR VALLABHAI PATEL ROAD",
+    "streetCode": "SVP",
+    "streetNumber": 633
+  },
+  {
+    "blockNumber": "20",
+    "streetName": "VEENA STREET",
+    "streetCode": "VST",
+    "streetNumber": 768
+  },
+  {
+    "blockNumber": "21",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "22",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "23",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BOREWELL LANE",
+    "streetCode": "BLA",
+    "streetNumber": 79
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BUCKET WHEEL ROAD",
+    "streetCode": "BWR",
+    "streetNumber": 80
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "BULL DOZER STREET",
+    "streetCode": "BDS",
+    "streetNumber": 81
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CHURCH ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 129
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CONVEYOR STREET",
+    "streetCode": "CST",
+    "streetNumber": 130
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "CRAWLER STREET",
+    "streetCode": "CST",
+    "streetNumber": 131
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "DRILLER STREET",
+    "streetCode": "DST",
+    "streetNumber": 161
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "DUMPER STREET",
+    "streetCode": "DST",
+    "streetNumber": 162
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "FAILING LANE",
+    "streetCode": "FLA",
+    "streetNumber": 207
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "GADILAM STREET",
+    "streetCode": "GST",
+    "streetNumber": 239
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "H.K.GHOSE LANE",
+    "streetCode": "HLA",
+    "streetNumber": 269
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAMBULINGA MUDALIAR ROAD",
+    "streetCode": "JMR",
+    "streetNumber": 309
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "streetCode": "JNS",
+    "streetNumber": 303
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "KOORAIPETTAI STREET",
+    "streetCode": "KST",
+    "streetNumber": 337
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "LIGNITE ROAD",
+    "streetCode": "LRO",
+    "streetNumber": 356
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "M.G.ROAD",
+    "streetCode": "MGR",
+    "streetNumber": 397
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "MINE ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 402
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "MINERAL STREET",
+    "streetCode": "MST",
+    "streetNumber": 403
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "NORTH PUMP LANE",
+    "streetCode": "NPL",
+    "streetNumber": 438
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "PILOT QUARRY LANE",
+    "streetCode": "PQL",
+    "streetNumber": 530
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "SAND STONE ROAD",
+    "streetCode": "SSR",
+    "streetNumber": 631
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "SOUTH PUMP LANE",
+    "streetCode": "SPL",
+    "streetNumber": 636
+  },
+  {
+    "blockNumber": "24",
+    "streetName": "TRACTOR STREET",
+    "streetCode": "TST",
+    "streetNumber": 726
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "AVVAYAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 18
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "CARPENTER ROAD",
+    "streetCode": "CRO",
+    "streetNumber": 122
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "CASHEW STREET",
+    "streetCode": "CST",
+    "streetNumber": 132
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "EAST CHESS STREET",
+    "streetCode": "ECS",
+    "streetNumber": 183
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "ENGINEER ROAD",
+    "streetCode": "ERO",
+    "streetNumber": 184
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "FENCE STREET",
+    "streetCode": "FST",
+    "streetNumber": 208
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GERMAN ROAD",
+    "streetCode": "GRO",
+    "streetNumber": 242
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GRASS HOPPER LANE",
+    "streetCode": "GHL",
+    "streetNumber": 240
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "GREEN SQUARE",
+    "streetCode": "GSQ",
+    "streetNumber": 241
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "HAND CART STREET",
+    "streetCode": "HCS",
+    "streetNumber": 270
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "streetCode": "JNS",
+    "streetNumber": 303
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "KERALA ROAD",
+    "streetCode": "KRO",
+    "streetNumber": 338
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "M.G.ROAD",
+    "streetCode": "MGR",
+    "streetNumber": 397
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "MESON STREET",
+    "streetCode": "MST",
+    "streetNumber": 404
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "MIDDLE STREET",
+    "streetCode": "MST",
+    "streetNumber": 405
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "NORTH CHESS LANE",
+    "streetCode": "NCL",
+    "streetNumber": 439
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "PARK CLUB ROAD",
+    "streetCode": "PCR",
+    "streetNumber": 531
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "PONNIAYAR ROAD",
+    "streetCode": "PRO",
+    "streetNumber": 533
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "RED SQUARE",
+    "streetCode": "RSQ",
+    "streetNumber": 590
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "SOUTH CHESS LANE",
+    "streetCode": "SCL",
+    "streetNumber": 638
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "THIRU VE KA SALAI",
+    "streetCode": "TVK",
+    "streetNumber": 727
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "WEST CHESS LANE",
+    "streetCode": "WCL",
+    "streetNumber": 812
+  },
+  {
+    "blockNumber": "25",
+    "streetName": "WOOD CUTTER LANE",
+    "streetCode": "WCL",
+    "streetNumber": 813
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "AMPHERE STREET",
+    "streetCode": "AST",
+    "streetNumber": 19
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BOILER ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 83
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BOKHARO ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 84
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "BROADWAY ROAD",
+    "streetCode": "BRO",
+    "streetNumber": 85
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "CABLE STREET",
+    "streetCode": "CST",
+    "streetNumber": 133
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "COPPER STREET",
+    "streetCode": "CST",
+    "streetNumber": 134
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EARTH STREET",
+    "streetCode": "EST",
+    "streetNumber": 185
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "EAST CLIP LANE",
+    "streetCode": "ECL",
+    "streetNumber": 186
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "ELECTRIC LANE",
+    "streetCode": "ELA",
+    "streetNumber": 187
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "JAWAHARLAL NEHRU SALAI",
+    "streetCode": "JNS",
+    "streetNumber": 303
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MAGNET STREET",
+    "streetCode": "MST",
+    "streetNumber": 401
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MANIMUTHAR ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 407
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MOSCOW ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 408
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "MYSORE ROAD",
+    "streetCode": "MRO",
+    "streetNumber": 395
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "NEW STREET",
+    "streetCode": "NST",
+    "streetNumber": 435
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "NORTH ISLAND STREET",
+    "streetCode": "NIS",
+    "streetNumber": 440
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "OHM LANE",
+    "streetCode": "OLA",
+    "streetNumber": 486
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "POSITIVE STREET",
+    "streetCode": "PST",
+    "streetNumber": 535
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "PYLON LANE",
+    "streetCode": "PLA",
+    "streetNumber": 536
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "RAJAJI ROAD",
+    "streetCode": "RRO",
+    "streetNumber": 579
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SHORT STREET",
+    "streetCode": "SST",
+    "streetNumber": 639
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SOUTH ISLAND STREET",
+    "streetCode": "SIS",
+    "streetNumber": 640
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "SUNDARAR ROAD",
+    "streetCode": "SRO",
+    "streetNumber": 641
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TABLE LANE",
+    "streetCode": "TLA",
+    "streetNumber": 728
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "TURBINE ROAD",
+    "streetCode": "TRO",
+    "streetNumber": 729
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "U.V.SWAMINATHA IYER SALAI",
+    "streetCode": "UIS",
+    "streetNumber": 752
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "VOLT LANE",
+    "streetCode": "VLA",
+    "streetNumber": 770
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WATT LANE",
+    "streetCode": "WLA",
+    "streetNumber": 816
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WEST CLIP LANE",
+    "streetCode": "WCL",
+    "streetNumber": 814
+  },
+  {
+    "blockNumber": "26",
+    "streetName": "WOOD APPLE STREET",
+    "streetCode": "WAS",
+    "streetNumber": 815
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALKALI LANE",
+    "streetCode": "ALA",
+    "streetNumber": 20
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALMOND LANE",
+    "streetCode": "ALA",
+    "streetNumber": 21
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ALWAYE ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 22
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "AMBEDKAR ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 7
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "AMMONIA STREET",
+    "streetCode": "AST",
+    "streetNumber": 23
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ANNA ROAD",
+    "streetCode": "ARO",
+    "streetNumber": 14
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "BUNSEN ALLEY LANE",
+    "streetCode": "BAL",
+    "streetNumber": 86
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "COMPRESSOR LANE",
+    "streetCode": "CLA",
+    "streetNumber": 135
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "DELHI ROAD",
+    "streetCode": "DRO",
+    "streetNumber": 163
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "FOUR HOUSE LANE",
+    "streetCode": "FHL",
+    "streetNumber": 209
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "GOLD SMITH LANE",
+    "streetCode": "GSL",
+    "streetNumber": 243
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "HYDROGEN LANE",
+    "streetCode": "HLA",
+    "streetNumber": 271
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "ITALIAN AVENUE",
+    "streetCode": "IAV",
+    "streetNumber": 294
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "LANTERN STREET",
+    "streetCode": "LST",
+    "streetNumber": 357
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MARGOSA LANE",
+    "streetCode": "MLA",
+    "streetNumber": 409
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MERCURY LANE",
+    "streetCode": "MLA",
+    "streetNumber": 410
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "MURUGAN KOIL STREET",
+    "streetCode": "MKS",
+    "streetNumber": 400
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "NANGAL ROAD",
+    "streetCode": "NRO",
+    "streetNumber": 441
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "NORTH DRUM LANE",
+    "streetCode": "NDL",
+    "streetNumber": 442
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "OXYGEN LANE",
+    "streetCode": "OLA",
+    "streetNumber": 487
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "PERUMAL KOIL STREET",
+    "streetCode": "PKS",
+    "streetNumber": 537
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "RAJENDRA PRASAD ROAD",
+    "streetCode": "RPR",
+    "streetNumber": 589
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "SOUTH DRUM STREET",
+    "streetCode": "SDS",
+    "streetNumber": 653
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "SUGAR CANE LANE",
+    "streetCode": "SCL",
+    "streetNumber": 642
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "U.V.SWAMINATHA IYER SALAI",
+    "streetCode": "UIS",
+    "streetNumber": 752
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "UREA STREET",
+    "streetCode": "UST",
+    "streetNumber": 753
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VELLYANKUPPAM STREET",
+    "streetCode": "VST",
+    "streetNumber": 772
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VISITORS HOSTEL EAST STREET",
+    "streetCode": "VHE",
+    "streetNumber": 773
+  },
+  {
+    "blockNumber": "27",
+    "streetName": "VISITORS HOSTEL WEST ROAD",
+    "streetCode": "VHW",
+    "streetNumber": 771
+  },
+  {
+    "blockNumber": "28",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "29",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "1",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "2",
+    "streetName": "-",
+    "streetCode": "UNK",
+    "streetNumber": 999
+  },
+  {
+    "blockNumber": "16",
+    "streetName": "TEACHERS STREET",
+    "streetCode": "UNK",
+    "streetNumber": 714
+  }
+]

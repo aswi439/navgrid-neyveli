@@ -1,0 +1,17 @@
+[
+  { "id": "atm-1",  "name": "SBI ATM",                     "lat": 11.618930308349837, "lng": 79.50651213315511, "subtitle": "Block-10" },
+  { "id": "atm-2",  "name": "SBI Bank and ATM",            "lat": 11.612497922866647, "lng": 79.49158856388159, "subtitle": "Block-18" },
+  { "id": "atm-3",  "name": "SBI ATM",                     "lat": 11.619120308937845, "lng": 79.48182658084328, "subtitle": "Block-13" },
+  { "id": "atm-4",  "name": "SBI ATM",                     "lat": 11.604362761319589, "lng": 79.46547868165126, "subtitle": "Block-29" },
+  { "id": "atm-5",  "name": "SBI ATM",                     "lat": 11.621896972011395, "lng": 79.52527410822819, "subtitle": "Block-2"  },
+  { "id": "atm-6",  "name": "Karur Vysya Bank and ATM",    "lat": 11.606216874779125, "lng": 79.50807356221559, "subtitle": "Block-16" },
+  { "id": "atm-7",  "name": "Canara Bank ATM",             "lat": 11.611809370395559, "lng": 79.4875998710999,  "subtitle": "Main Bazaar" },
+  { "id": "atm-8",  "name": "Canara Bank ATM",             "lat": 11.619466843407471, "lng": 79.48914481783575, "subtitle": "Block-6"  },
+  { "id": "atm-9",  "name": "Canara Bank",                 "lat": 11.612940860446919, "lng": 79.50682463102196, "subtitle": "Block-10" },
+  { "id": "atm-10", "name": "Indian Bank ATM (CBS)",       "lat": 11.605362263024007, "lng": 79.50726112368208, "subtitle": "CBS"      },
+  { "id": "atm-11", "name": "Indian Bank",                 "lat": 11.613059987611438, "lng": 79.48867530182689, "subtitle": "Main Bazaar" },
+  { "id": "atm-12", "name": "ICICI Bank ATM",              "lat": 11.611863711214077, "lng": 79.48708336030528, "subtitle": "Main Bazaar" },
+  { "id": "atm-13", "name": "ICICI Bank ATM (CBS)",        "lat": 11.605250819867852, "lng": 79.50728998292308, "subtitle": "CBS"      },
+  { "id": "atm-14", "name": "ICICI Bank ATM",              "lat": 11.59699109577462,  "lng": 79.47832865921455, "subtitle": "Block-27" },
+  { "id": "atm-15", "name": "IndusInd Bank ATM",           "lat": 11.608704077600349, "lng": 79.49058182896249, "subtitle": "Block-19" }
+]

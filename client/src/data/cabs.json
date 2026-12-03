@@ -1,0 +1,10 @@
+[
+  { "id": "cab-1", "name": "Palani Murugan Travels (Taxi & Cabs)", "lat": 11.613092031439786, "lng": 79.49042853415182, "subtitle": "Block-12 · Phone: 8012849411" },
+  { "id": "cab-2", "name": "Neyveli Guru Travels", "lat": 11.622497099938222, "lng": 79.54929975936341, "subtitle": "Phone: 9965190200" },
+  { "id": "cab-3", "name": "TiMe Cabs", "lat": 11.618272372368555, "lng": 79.51938199051341, "subtitle": "Block-8 · Phone: 8248837820" },
+  { "id": "cab-4", "name": "Felic Cabs", "lat": 11.602196810012812, "lng": 79.4998505115732, "subtitle": "Block-24 · Phone: 9443884334" },
+  { "id": "cab-5", "name": "AL Bismi Travels", "lat": 11.612922344670343, "lng": 79.48889280835446, "subtitle": "Block-12 · Phone: 7550326623" },
+  { "id": "cab-6", "name": "Raghu Travels and Cabs", "lat": 11.620698222757223, "lng": 79.51131233396875, "subtitle": "Block-3 · Phone: 8667254586" },
+  { "id": "cab-7", "name": "Swami Travels", "lat": 11.618984424086694, "lng": 79.48156863247267, "subtitle": "Block-13 · Phone: 9444125233" },
+  { "id": "cab-8", "name": "Magamariyaman Taxi and Cabs", "lat": 11.620545296516772, "lng": 79.54928282099499, "subtitle": "Neyveli Archgate · Phone: 9842327749" }
+]

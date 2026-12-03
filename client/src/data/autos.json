@@ -1,0 +1,6 @@
+[
+  { "id": "auto-1", "name": "Main Bazaar Car and Auto Stand", "lat": 11.613127531911744, "lng": 79.49035149759355, "subtitle": "Phone: 9942309436" },
+  { "id": "auto-2", "name": "Pudhukupam Auto and Car Stand", "lat": 11.605606563818245, "lng": 79.48239405472808, "subtitle": "Phone: 04142228877" },
+  { "id": "auto-3", "name": "Block-5 Taxi & AutoRickshaw Stand", "lat": 11.619428964874995, "lng": 79.490459981372, "subtitle": "Block-5" },
+  { "id": "auto-4", "name": "Block-29 Auto Stand", "lat": 11.604722126440214, "lng": 79.46558550978878, "subtitle": "Block-29" }
+]

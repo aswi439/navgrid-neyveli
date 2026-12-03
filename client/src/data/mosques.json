@@ -1,0 +1,10 @@
+[
+  {"id":"mq-1","name":"Masjid Neyveli Block-12","block":"Block-12","lat":11.614482964689412,"lng":79.48506893746348},
+  {"id":"mq-2","name":"Mosque Block-3","block":"Block-3","lat":11.619451923264268,"lng":79.50881201119279},
+  {"id":"mq-3","name":"Masjid E Azam Block-18","block":"Block-18","lat":11.608833437480508,"lng":79.49638563555186},
+  {"id":"mq-4","name":"NMJ Sub-Masjid Block-3","block":"Block-3","lat":11.62221828041207,"lng":79.51087799322286},
+  {"id":"mq-5","name":"21 Block Masjid","block":"Block-21","lat":11.605509871518157,"lng":79.46744802020979},
+  {"id":"mq-6","name":"Block-11 Masjid","block":"Block-11","lat":11.616753204563203,"lng":79.49125388217847},
+  {"id":"mq-7","name":"Block-19 Mosque","block":"Block-19","lat":11.610695911024957,"lng":79.48994172404285},
+  {"id":"mq-8","name":"Block-30 Masjid E Nabawi","block":"Block-30","lat":11.601186446364576,"lng":79.45466577577996}
+]
