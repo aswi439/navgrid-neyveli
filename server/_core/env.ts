@@ -46,7 +46,7 @@ const cookieSecret =
 // Set OPENAI_API_KEY or OPENROUTER_API_KEY in `.env` (local) or Vercel Env Vars.
 // ---------------------------------------------------------------------------
 
-const DEFAULT_MODEL = "google/gemini-2.5-flash";
+const DEFAULT_MODEL = "google/gemini-3.8-flash";
 const DEFAULT_API_URL = "https://openrouter.ai/api";
 
 export const ENV = {

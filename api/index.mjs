@@ -78,7 +78,7 @@ if (isProduction && (!rawJwtSecret || rawJwtSecret.length < 32)) {
   );
 }
 var cookieSecret = rawJwtSecret && rawJwtSecret.length >= 32 ? rawJwtSecret : isProduction ? crypto.randomBytes(32).toString("hex") : "dev-only-insecure-jwt-secret-please-change-in-production-32chars";
-var DEFAULT_MODEL = "google/gemini-2.5-flash";
+var DEFAULT_MODEL = "google/gemini-3.8-flash";
 var DEFAULT_API_URL = "https://openrouter.ai/api";
 var ENV = {
   appId: process.env.VITE_APP_ID ?? "",
