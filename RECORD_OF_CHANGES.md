@@ -14,13 +14,13 @@ This document is the dedicated, separate chronological record of all changes, mo
 
 ---
 
-## 📅 Entry 004: GitHub Secret Cleanup, Merge Conflict Resolution & Vercel Full-Stack Deployment
+## 📅 Entry 004: GitHub Secret Cleanup, Merge Conflict Resolution & Vercel Deployment Setup
 **Date:** December 3, 2026  
 **Author:** Antigravity AI Assistant  
-**Status:** Completed  
+**Status:** GitHub Push Completed; Vercel Deployment Blocked on Token Permissions  
 
 ### 1. Objective & Scope
-- Prepare the `neyveli-updated` repository for a clean GitHub push to `https://github.com/aswi439/navgrid-neyveli.git` and full-stack deployment on Vercel (both React/Vite SPA frontend and Express/tRPC/Voice backend).
+- Cleanly push the `neyveli-updated` repository to `https://github.com/aswi439/navgrid-neyveli.git` and configure full-stack deployment on Vercel (React/Vite SPA + Express/tRPC/Voice serverless functions).
 
 ### 2. Implementation Details
 1. **Security & Environment Hardening (`server/_core/env.ts`):**
@@ -35,6 +35,12 @@ This document is the dedicated, separate chronological record of all changes, mo
    - Created `api/index.ts` as the Vercel serverless entry point and `vercel.json` with SPA + `/api/*` rewrites and `includeFiles: "client/src/data/**"`.
    - Updated `server/_core/chatbotData.ts` to resolve `client/src/data` reliably across local dev and Vercel `/var/task` runtime paths.
    - Replaced `@shared/*` TypeScript path aliases in `server/` with explicit relative imports for universal Node/Vercel ESM resolution, and added `"api/**/*"` to `tsconfig.json`.
+   - Added `.vercel/` to `.gitignore`.
+
+### 3. Verification & Status
+- **Checks:** `npx tsc --noEmit` (0 errors), `npx vitest run` (1/1 passed), `npx vite build` (built cleanly).
+- **GitHub Push:** Squashed local commits onto remote `Initial commit` (`b6f7ab2`) to wipe earlier hardcoded key from history, pushed cleanly to `https://github.com/aswi439/navgrid-neyveli.git` (`main`).
+- **Vercel Deployment:** Blocked with `403 forbidden` (`You don't have permission to create the project` / `You don't have permission to list the team`, account `limited: true`). Requires full-scope Vercel token / 2FA setup or importing the GitHub repo directly in the Vercel dashboard.
 
 ## 📅 Entry 003: Complete Removal of Pre-Loader Animation
 **Date:** November 29, 2026  
