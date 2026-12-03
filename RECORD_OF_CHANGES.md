@@ -36,7 +36,7 @@ This document is the dedicated, separate chronological record of all changes, mo
    - Updated `server/_core/chatbotData.ts` to resolve `client/src/data` reliably across local dev and Vercel `/var/task` runtime paths.
    - Replaced `@shared/*` TypeScript path aliases in `server/` with explicit relative imports and added `.vercel/` to `.gitignore`.
 
-   - Updated default OpenRouter model from discontinued `google/gemini-2.5-flash` to active `google/gemini-3.8-flash` in `server/_core/env.ts`, `.env.example`, and Vercel project env vars.
+   - Updated default OpenRouter model from discontinued `google/gemini-2.5-flash` to active `google/gemini-3.8-flash` in `server/_core/env.ts`, `.env.example`, and Vercel project env vars, and set a bounded `maxTokens: 1024` default in `server/_core/llm.ts` & `server/routers.ts` (with automatic `:free` model fallback on 402 credit exhaustion).
 
 ### 3. Verification & Status
 - **Checks:** `npx tsc --noEmit` (0 errors), `npx vitest run` (1/1 passed), `npx vite build` + `npm run build:api` (clean), local production ESM smoke test (`HEALTHZ: 200 {"status":"ok"}`).

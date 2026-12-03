@@ -367,7 +367,7 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     messages: messages.map(normalizeMessage),
   };
 
-  payload.model = model || ENV.llmModel || "google/gemini-2.5-flash";
+  payload.model = model || ENV.llmModel || "google/gemini-3.8-flash";
 
   if (tools && tools.length > 0) {
     payload.tools = tools;
@@ -381,7 +381,7 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     payload.tool_choice = normalizedToolChoice;
   }
 
-  const resolvedMaxTokens = max_tokens ?? maxTokens;
+  const resolvedMaxTokens = max_tokens ?? maxTokens ?? 1024;
   if (typeof resolvedMaxTokens === "number") {
     payload.max_tokens = resolvedMaxTokens;
   }
@@ -404,7 +404,7 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     payload.response_format = normalizedResponseFormat;
   }
 
-  const response = await fetchWithBackoff(resolveApiUrl(), {
+  let response = await fetchWithBackoff(resolveApiUrl(), {
     method: "POST",
     headers: {
       "content-type": "application/json",
@@ -415,6 +415,25 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     },
     body: JSON.stringify(payload),
   });
+
+  // If OpenRouter returns 402 (credits exhausted for paid model), fall back to a free model.
+  if (
+    response.status === 402 &&
+    typeof payload.model === "string" &&
+    !payload.model.endsWith(":free")
+  ) {
+    payload.model = "nvidia/nemotron-3.5-super-vl:free";
+    response = await fetchWithBackoff(resolveApiUrl(), {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        authorization: `Bearer ${ENV.forgeApiKey}`,
+        "HTTP-Referer": "https://neyveli-navigator.local",
+        "X-Title": "Neyveli Navigator",
+      },
+      body: JSON.stringify(payload),
+    });
+  }
 
   if (!response.ok) {
     const errorText = await response.text();

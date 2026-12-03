@@ -839,7 +839,7 @@ async function invokeLLM(params) {
   const payload = {
     messages: messages.map(normalizeMessage)
   };
-  payload.model = model || ENV.llmModel || "google/gemini-2.5-flash";
+  payload.model = model || ENV.llmModel || "google/gemini-3.8-flash";
   if (tools && tools.length > 0) {
     payload.tools = tools;
   }
@@ -850,7 +850,7 @@ async function invokeLLM(params) {
   if (normalizedToolChoice) {
     payload.tool_choice = normalizedToolChoice;
   }
-  const resolvedMaxTokens = max_tokens ?? maxTokens;
+  const resolvedMaxTokens = max_tokens ?? maxTokens ?? 1024;
   if (typeof resolvedMaxTokens === "number") {
     payload.max_tokens = resolvedMaxTokens;
   }
@@ -869,7 +869,7 @@ async function invokeLLM(params) {
   if (normalizedResponseFormat) {
     payload.response_format = normalizedResponseFormat;
   }
-  const response = await fetchWithBackoff(resolveApiUrl(), {
+  let response = await fetchWithBackoff(resolveApiUrl(), {
     method: "POST",
     headers: {
       "content-type": "application/json",
@@ -880,6 +880,19 @@ async function invokeLLM(params) {
     },
     body: JSON.stringify(payload)
   });
+  if (response.status === 402 && typeof payload.model === "string" && !payload.model.endsWith(":free")) {
+    payload.model = "nvidia/nemotron-3.5-super-vl:free";
+    response = await fetchWithBackoff(resolveApiUrl(), {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        authorization: `Bearer ${ENV.forgeApiKey}`,
+        "HTTP-Referer": "https://neyveli-navigator.local",
+        "X-Title": "Neyveli Navigator"
+      },
+      body: JSON.stringify(payload)
+    });
+  }
   if (!response.ok) {
     const errorText = await response.text();
     throw new Error(
@@ -1349,6 +1362,7 @@ How to reply:
         const ctx = retrieveContext(query);
         const contextBlock = contextToPrompt(ctx);
         const response = await invokeLLM({
+          maxTokens: 1024,
           messages: [
             { role: "system", content: SYSTEM_PROMPT },
             ...input.messages.slice(-8).map((m) => ({

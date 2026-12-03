@@ -192,6 +192,7 @@ How to reply:
           const contextBlock = contextToPrompt(ctx);
 
           const response = await invokeLLM({
+            maxTokens: 1024,
             messages: [
               { role: "system", content: SYSTEM_PROMPT },
               ...input.messages.slice(-8).map((m) => ({
