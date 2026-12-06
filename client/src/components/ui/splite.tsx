@@ -8,57 +8,39 @@ const Spline = lazy(() => import('@splinetool/react-spline'))
 interface SplineSceneProps {
   scene: string
   className?: string
-  /** When false, pauses WebGL rendering and pointer tracking without unmounting the scene. */
+  /** When false, pauses pointer tracking off-home without resetting Spline play mode. */
   active?: boolean
 }
 
 /**
  * SplineScene wraps the Spline canvas and ensures the robot's look-at tracking
  * follows the cursor with requestAnimationFrame throttling for smooth 60fps performance.
+ *
+ * Note: Intentionally avoids calling `splineApp.stop()` / `play()` across route switches
+ * because Spline's runtime `stop()` exits play mode and `play()` re-triggers all `Start`
+ * entrance animations from scratch on return. Keeping `renderOnDemand` (default true) with
+ * pointer relay gated by `active` keeps off-home overhead minimal while preserving state.
  */
 export function SplineScene({ scene, className, active = true }: SplineSceneProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null)
-  const splineAppRef = useRef<Application | null>(null)
   const activeRef = useRef(active)
   const relayCleanupRef = useRef<(() => void) | null>(null)
 
   useEffect(() => {
     activeRef.current = active
-    const app = splineAppRef.current
-    if (!app) return
-    try {
-      if (active) {
-        if (app.isStopped) app.play()
-      } else {
-        if (!app.isStopped) app.stop()
-      }
-    } catch {
-      // Ignore transient runtime state errors during disposal
-    }
   }, [active])
 
   useEffect(() => {
     return () => {
       relayCleanupRef.current?.()
       relayCleanupRef.current = null
-      splineAppRef.current = null
     }
   }, [])
 
   const handleLoad = useCallback((splineApp: Application) => {
-    splineAppRef.current = splineApp
     const canvas = splineApp?.canvas as HTMLCanvasElement | undefined
     if (!canvas) return
     canvasRef.current = canvas
-
-    // If the user navigated away before initial load completed, pause immediately
-    if (!activeRef.current) {
-      try {
-        if (!splineApp.isStopped) splineApp.stop()
-      } catch {
-        /* ignore */
-      }
-    }
 
     let rafId: number | null = null
     let latestEvent: PointerEvent | null = null

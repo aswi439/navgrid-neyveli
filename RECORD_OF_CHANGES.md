@@ -12,7 +12,22 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 004** (December 3, 2026): GitHub Secret Cleanup, Merge Conflict Resolution & Vercel Full-Stack Deployment
 - **Entry 005** (December 7, 2026): Direct Route Navigation for Floating 3D Crystal Orbs
 - **Entry 006** (December 7, 2026): Persistent 3D Spline Robot Mounting Across Route Changes
+- **Entry 007** (December 7, 2026): Eliminate Spline Start-Animation Replay on Route Return
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 007: Eliminate Spline Start-Animation Replay on Route Return
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Fix the root cause where returning to `/` still replayed the Spline robot's startup/entrance sequence even while the component stayed mounted.
+
+### 2. Root Cause & Implementation
+- Inspection of `@splinetool/runtime` (`Application.stop()` / `play()`) showed that calling `stop()` invokes `eventManager.pause()` -> `deactivate()` -> `animationControls.onExitPlayMode()`, and calling `play()` invokes `eventManager.resume()` -> `activate()`, which reconnects and re-fires all `Start` handlers.
+- **`client/src/components/ui/splite.tsx`:** Removed `app.stop()` / `app.play()` calls across route switches; preserved `hasLoadedSpline` persistent mounting with `opacity-0 invisible` hiding off-home and `activeRef.current` gating on the `pointermove` relay so the robot never exits play mode or replays its intro after initial load.
 
 ---
 
