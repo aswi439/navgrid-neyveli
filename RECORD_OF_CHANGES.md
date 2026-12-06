@@ -11,7 +11,30 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 003** (November 29, 2026): Complete Removal of Pre-Loader Animation
 - **Entry 004** (December 3, 2026): GitHub Secret Cleanup, Merge Conflict Resolution & Vercel Full-Stack Deployment
 - **Entry 005** (December 7, 2026): Direct Route Navigation for Floating 3D Crystal Orbs
+- **Entry 006** (December 7, 2026): Persistent 3D Spline Robot Mounting Across Route Changes
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 006: Persistent 3D Spline Robot Mounting Across Route Changes
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Fix the issue where navigating away from the home page (`/`) and returning caused the 3D Spline robot to unmount, re-download/re-initialize, and replay its loading state every time.
+
+### 2. Implementation Details
+1. **`client/src/components/ui/splite.tsx`:**
+   - Added an `active?: boolean` prop to `SplineScene` (defaults to `true`).
+   - Stored the `@splinetool/runtime` `Application` instance ref and toggled `app.stop()` / `app.play()` when `active` changes so WebGL rendering pauses off-home instead of destroying the scene.
+   - Gated the `window` `pointermove` relay on `activeRef.current` so background mouse events aren't processed while on subpages.
+2. **`client/src/components/ui/spline-background.tsx`:**
+   - Replaced conditional unmounting (`{isHome && <SplineScene />}`) with a persistent `hasLoadedSpline` flag that mounts `<SplineScene />` once on entering `/` and keeps it mounted across route transitions.
+   - Hid the 3D canvas off-home (`opacity-0 invisible`) and passed `active={isHome}` so returning to `/` shows the already-loaded robot instantaneously.
+
+### 3. Verification & Status
+- **Checks:** Verified with `npx tsc --noEmit`, `npx vitest run`, and `npx vite build`.
 
 ---
 

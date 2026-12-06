@@ -1,17 +1,25 @@
 'use client'
 
+import { useEffect, useState } from 'react'
 import { useLocation } from 'wouter'
 import { SplineScene } from '@/components/ui/splite'
 import { Spotlight } from '@/components/ui/spotlight'
 
 /**
  * Full-screen background with Spotlight.
- * The heavy interactive 3D robot is rendered on the Home page where it is featured,
- * and omitted on deep subpages (locator, lists) to keep scrolling and navigation 100% smooth.
+ * The interactive 3D robot loads once when visiting Home ('/') and stays mounted
+ * (hidden & paused off-home) so returning to the main page never reloads it.
  */
 const SplineBackground = () => {
   const [location] = useLocation()
   const isHome = location === '/'
+  const [hasLoadedSpline, setHasLoadedSpline] = useState(isHome)
+
+  useEffect(() => {
+    if (isHome) {
+      setHasLoadedSpline(true)
+    }
+  }, [isHome])
 
   return (
     <div
@@ -24,11 +32,16 @@ const SplineBackground = () => {
         fill="#5eead4"
       />
 
-      {/* 3D scene — active on home page where the robot is prominently displayed */}
-      {isHome && (
-        <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
+      {/* 3D scene — loaded once on home entry and paused/hidden on subpages */}
+      {hasLoadedSpline && (
+        <div
+          className={`absolute inset-0 pointer-events-none flex items-center justify-center ${
+            isHome ? 'opacity-100 visible' : 'opacity-0 invisible'
+          }`}
+        >
           <SplineScene
             scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
+            active={isHome}
             className="w-full h-full"
           />
         </div>
