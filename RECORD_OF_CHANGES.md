@@ -10,7 +10,34 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 002** (November 28, 2026): Spatial Radar Pre-Loader Animation & 3D Synchronization
 - **Entry 003** (November 29, 2026): Complete Removal of Pre-Loader Animation
 - **Entry 004** (December 3, 2026): GitHub Secret Cleanup, Merge Conflict Resolution & Vercel Full-Stack Deployment
+- **Entry 005** (December 7, 2026): Direct Route Navigation for Floating 3D Crystal Orbs
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 005: Direct Route Navigation for Floating 3D Crystal Orbs
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Wire every floating 3D crystal orb on the home page (`UpperHUDRight` in `client/src/components/UpperHUD.tsx`) to navigate directly to its corresponding listed directory section instead of opening the chatbot modal.
+
+### 2. Implementation Details
+1. **Direct Wouter Routing (`client/src/components/UpperHUD.tsx`):**
+   - Replaced chatbot query dispatch (`nn-open-chat` custom event) with `useLocation()` `setLocation(orb.path)`.
+   - Mapped all 7 floating orbs directly to their listed sections:
+     - **Hospitals & Medical** → `/admin-offices/category/Medical`
+     - **Schools & Education** → `/schools`
+     - **Admin & NLC Offices** → `/admin-offices`
+     - **Shops & Bazaar** → `/shops`
+     - **Parks & Eco Recreation** → `/parks`
+     - **Fuel & Petrol** → `/public-amenities/fuel`
+     - **Temples & Worship** → `/places-of-worship`
+   - Converted clickable orb containers from `<motion.div>` to accessible `<motion.button type="button">` with `aria-label`, `onFocus`/`onBlur` hover tooltips, and `whileTap={{ scale: 0.94 }}` feedback.
+
+### 3. Verification & Status
+- **Checks:** `npx tsc --noEmit`, `npx vitest run`, and `npx vite build` verified.
 
 ---
 

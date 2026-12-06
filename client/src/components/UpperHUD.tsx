@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useLocation } from "wouter";
 import {
   Flame,
   ShoppingBag,
@@ -10,7 +11,6 @@ import {
   Building2,
   Trees,
 } from "lucide-react";
-import { toast } from "sonner";
 
 /**
  * PURE TYPOGRAPHIC STORYTELLING SEQUENCE (NO BOXES!):
@@ -168,7 +168,7 @@ export function UpperHUDLeft() {
 interface FloatingOrbData {
   id: string;
   name: string;
-  query: string;
+  path: string;
   icon: React.ReactNode;
   positionClasses: string;
   wobbleX: number[];
@@ -186,7 +186,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "school",
     name: "Schools & Education",
-    query: "Find schools and educational institutes in Neyveli",
+    path: "/schools",
     icon: (
       <div className="relative flex items-center justify-center">
         <GraduationCap
@@ -211,7 +211,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "admin",
     name: "Admin & NLC Offices",
-    query: "Where is NLC Corporate Office and CAMPS administrative offices?",
+    path: "/admin-offices",
     icon: (
       <div className="relative flex items-center justify-center">
         <Building2
@@ -236,7 +236,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "hospital",
     name: "Hospitals & Medical",
-    query: "How do I reach NLC General Hospital?",
+    path: "/admin-offices/category/Medical",
     icon: (
       <div className="relative flex items-center justify-center">
         <HeartPulse
@@ -263,7 +263,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "shops",
     name: "Shops & Bazaar",
-    query: "Show directions to Main Bazaar shops and commercial complex",
+    path: "/shops",
     icon: (
       <div className="relative flex items-center justify-center">
         <ShoppingBag
@@ -288,7 +288,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "parks",
     name: "Parks & Eco Recreation",
-    query: "Find parks, eco parks, thermal park and recreation areas in Neyveli",
+    path: "/parks",
     icon: (
       <div className="relative flex items-center justify-center">
         <Trees
@@ -315,7 +315,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "petrol",
     name: "Fuel & Petrol",
-    query: "Locate nearest petrol bunk and fuel station in Neyveli",
+    path: "/public-amenities/fuel",
     icon: (
       <div className="relative flex items-center justify-center">
         <Flame
@@ -340,7 +340,7 @@ const FLOATING_ORBS: FloatingOrbData[] = [
   {
     id: "temple",
     name: "Temples & Worship",
-    query: "Find temples, churches and places of worship in Neyveli",
+    path: "/places-of-worship",
     icon: (
       <div className="relative flex items-center justify-center">
         <Landmark
@@ -366,17 +366,10 @@ const FLOATING_ORBS: FloatingOrbData[] = [
 
 export function UpperHUDRight() {
   const [hoveredOrb, setHoveredOrb] = useState<string | null>(null);
+  const [, setLocation] = useLocation();
 
   const handleOrbClick = (orb: FloatingOrbData) => {
-    toast.info(`Navigating to ${orb.name}...`, {
-      description: "Opening Neyveli Voice & AI Assistant...",
-      duration: 2200,
-    });
-    window.dispatchEvent(
-      new CustomEvent("nn-open-chat", {
-        detail: { query: orb.query },
-      })
-    );
+    setLocation(orb.path);
   };
 
   return (
@@ -395,24 +388,29 @@ export function UpperHUDRight() {
         const isHovered = hoveredOrb === orb.id;
 
         return (
-          <motion.div
+          <motion.button
             key={orb.id}
+            type="button"
+            aria-label={orb.name}
             onClick={() => handleOrbClick(orb)}
             onMouseEnter={() => setHoveredOrb(orb.id)}
             onMouseLeave={() => setHoveredOrb(null)}
+            onFocus={() => setHoveredOrb(orb.id)}
+            onBlur={() => setHoveredOrb(null)}
             animate={{
               x: isHovered ? 0 : orb.wobbleX,
               y: isHovered ? -8 : orb.wobbleY,
               rotate: isHovered ? 0 : orb.wobbleRotate,
               scale: isHovered ? 1.25 : 1,
             }}
+            whileTap={{ scale: 0.94 }}
             transition={{
               x: { duration: orb.duration, repeat: Infinity, ease: "easeInOut" },
               y: { duration: orb.duration, repeat: Infinity, ease: "easeInOut" },
               rotate: { duration: orb.duration, repeat: Infinity, ease: "easeInOut" },
               scale: { duration: 0.25 },
             }}
-            className={`absolute ${orb.positionClasses} cursor-pointer z-20 group`}
+            className={`absolute ${orb.positionClasses} cursor-pointer z-20 group bg-transparent border-0 p-0 appearance-none rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400`}
           >
             {/* 3D Glass Crystal Orb Body */}
             <div
@@ -460,7 +458,7 @@ export function UpperHUDRight() {
                 </motion.div>
               )}
             </AnimatePresence>
-          </motion.div>
+          </motion.button>
         );
       })}
     </div>
