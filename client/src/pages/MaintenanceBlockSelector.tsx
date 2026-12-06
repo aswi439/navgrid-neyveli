@@ -78,45 +78,28 @@ export default function MaintenanceBlockSelector({ slug }: Props) {
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="font-bold text-white drop-shadow-md text-2xl mb-6">Select a Block (1–32)</h2>
 
-          <div className="grid grid-cols-8 gap-3">
+          <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2.5 sm:gap-3">
             {allBlocks.map((block) => (
-              <div
+              <button
+                type="button"
                 key={block.blockNumber}
+                disabled={!block.hasData}
                 onClick={() => handleBlockClick(block)}
-                className={`group relative p-[2px] rounded-[12px] transition-all ${
+                className={`rounded-xl border p-3 sm:py-4 text-center transition-all duration-150 ${
                   block.hasData
-                    ? "cursor-pointer hover:scale-110"
-                    : "opacity-40 cursor-not-allowed"
+                    ? "cursor-pointer border-white/15 bg-zinc-950/80 hover:-translate-y-0.5 hover:border-teal-400/55 hover:bg-zinc-900/90 hover:shadow-[0_6px_20px_rgba(20,184,166,0.2)] active:scale-95"
+                    : "opacity-40 cursor-not-allowed border-white/10 bg-zinc-950/50"
                 }`}
-                style={{
-                  background: block.hasData
-                    ? "radial-gradient(circle 60px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))"
-                    : "radial-gradient(circle 60px at 80% -10%, rgba(100,100,100,0.05), rgba(24,27,27,0.2))",
-                }}
               >
-                {block.hasData && (
-                  <div className="absolute top-0 right-0 w-[50%] h-[50%] rounded-[80px] shadow-[0_0_15px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] transition-all duration-300 ease-out -z-10" />
-                )}
-                {block.hasData && (
-                  <div
-                    className="absolute bottom-0 left-0 w-[30px] h-[40%] rounded-[12px] transition-all duration-300 ease-out 
-                    bg-[radial-gradient(circle_40px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)] 
-                    shadow-[-2px_9px_30px_#00ff2d40] 
-                    group-hover:w-[50px] group-hover:shadow-[-4px_1px_35px_#00ff2d60]"
-                  />
-                )}
-                <div className="relative px-3 py-4 group-hover:scale-105 rounded-[10px] text-white bg-[radial-gradient(circle_60px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 transition-all duration-300 backdrop-blur-sm border border-white/10 text-center">
-                  <h3 className="font-bold text-lg">{block.blockNumber}</h3>
-                  <p className="text-xs text-gray-300">
-                    {block.hasData ? (
-                      <ExternalLink className="w-3 h-3 mx-auto text-teal-300" />
-                    ) : (
-                      "•"
-                    )}
-                  </p>
-                  <div className="absolute inset-0 rounded-[10px] bg-[radial-gradient(circle_40px_at_0%_100%,_#00e1ff1a,_#0000ff11,_transparent)] z-[-1]" />
-                </div>
-              </div>
+                <h3 className="font-bold text-base sm:text-lg text-white">{block.blockNumber}</h3>
+                <p className="text-xs text-gray-300 mt-1">
+                  {block.hasData ? (
+                    <ExternalLink className="w-3 h-3 mx-auto text-teal-300" />
+                  ) : (
+                    "•"
+                  )}
+                </p>
+              </button>
             ))}
           </div>
 

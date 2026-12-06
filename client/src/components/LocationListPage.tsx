@@ -76,43 +76,33 @@ export default function LocationListPage({
               <p className="text-gray-300 text-sm">No {itemLabelPlural} match your search.</p>
             )}
             {visible.map((i) => (
-              <div
+              <button
+                type="button"
                 key={i.id}
                 onClick={() => openMap(i)}
-                className="group relative p-[2px] rounded-[14px] cursor-pointer transition-all hover:scale-[1.02]"
-                style={{
-                  background:
-                    "radial-gradient(circle 80px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))",
-                }}
+                className="w-full text-left group rounded-xl border border-white/12 bg-zinc-950/80 px-5 py-4 text-white transition-all duration-150 cursor-pointer hover:border-teal-400/50 hover:bg-zinc-900/90 hover:shadow-[0_4px_18px_rgba(20,184,166,0.16)]"
               >
-                <div className="absolute top-0 right-0 w-[55%] h-[55%] rounded-[100px] shadow-[0_0_15px_rgba(255,255,255,0.15)] group-hover:shadow-[0_0_30px_rgba(255,255,255,0.25)] transition-all duration-300 ease-out -z-10" />
-                <div className="absolute bottom-0 left-0 w-[40px] h-[45%] rounded-[14px] transition-all duration-300 ease-out
-                  bg-[radial-gradient(circle_50px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)]
-                  shadow-[-2px_9px_30px_#00ff2d40]
-                  group-hover:w-[70px]" />
-                <div className="relative px-5 py-4 rounded-[12px] text-white bg-[radial-gradient(circle_80px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 backdrop-blur-sm border border-white/10">
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex items-start gap-3 flex-1 min-w-0">
-                      <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center border border-white/20 flex-shrink-0">
-                        {itemIcon}
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <h3 className="font-semibold text-white">{i.name}</h3>
-                        {i.subtitle && (
-                          <p className="text-xs text-gray-300 mt-1 flex items-start gap-1">
-                            <MapPin className="w-3 h-3 mt-0.5 flex-shrink-0" />
-                            <span className="truncate">{i.subtitle}</span>
-                          </p>
-                        )}
-                      </div>
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex items-start gap-3 flex-1 min-w-0">
+                    <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center border border-white/15 flex-shrink-0">
+                      {itemIcon}
                     </div>
-                    <div className="flex items-center gap-1 text-teal-300 text-sm font-semibold flex-shrink-0">
-                      Map
-                      <ExternalLink className="w-4 h-4" />
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-semibold text-white">{i.name}</h3>
+                      {i.subtitle && (
+                        <p className="text-xs text-gray-300 mt-1 flex items-start gap-1">
+                          <MapPin className="w-3 h-3 mt-0.5 flex-shrink-0" />
+                          <span className="truncate">{i.subtitle}</span>
+                        </p>
+                      )}
                     </div>
                   </div>
+                  <div className="flex items-center gap-1 text-teal-300 text-sm font-semibold flex-shrink-0">
+                    Map
+                    <ExternalLink className="w-4 h-4" />
+                  </div>
                 </div>
-              </div>
+              </button>
             ))}
           </div>
         </div>

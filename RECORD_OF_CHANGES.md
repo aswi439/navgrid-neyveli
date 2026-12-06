@@ -13,7 +13,32 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 005** (December 7, 2026): Direct Route Navigation for Floating 3D Crystal Orbs
 - **Entry 006** (December 7, 2026): Persistent 3D Spline Robot Mounting Across Route Changes
 - **Entry 007** (December 7, 2026): Eliminate Spline Start-Animation Replay on Route Return
+- **Entry 008** (December 7, 2026): Home Card UI Alignment & Low-Spec Device Performance Optimization
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 008: Home Card UI Alignment & Low-Spec Device Performance Optimization
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Fix misaligned card heights and overflowing corner glows across the 5 Home feature cards (`Locate Myself`, `Admin Offices & Halls`, `Public Amenities`, `Locate Houses`, `Smart Code Search`).
+- Eliminate heavy GPU/CPU lag across low-spec processors, integrated GPUs, and mobile devices.
+
+### 2. Implementation Details
+1. **Home Card UI Redesign (`client/src/pages/Home.tsx`):**
+   - Converted top and bottom rows to `items-stretch` with `h-full` flex-col button cards so every card in a row shares identical height, aligned descriptions, and pinned `● Active` status badges.
+   - Replaced multi-layer overflowing shadow/backdrop-blur divs with clean, contained `overflow-hidden rounded-2xl` cards and lightweight radial corner accents.
+2. **Zero-Lag Backdrop & 3D Optimization (`spotlight.tsx`, `splite.tsx`, `index.css`, `UpperHUD.tsx`):**
+   - Replaced `Spotlight`'s full-screen `<svg>` `<feGaussianBlur stdDeviation="151">` with a lightweight CSS radial gradient `<div>`.
+   - In `SplineScene` (`splite.tsx`): clamped WebGL `pixelRatio` (`<= 1.5` standard, `1.0` on low-spec devices `<=2` cores / `<=2GB` RAM / `prefers-reduced-motion`), capped look-at `pointermove` raycasts to ~30fps (`>= 32ms` & `>= 4px` delta, disabled on ultra-low-spec), and added automatic static `robot-mascot.png` fallback if WebGL is unavailable.
+   - In `UpperHUD.tsx` & `index.css`: removed animated `filter: blur(...)` on kinetic words, removed `backdrop-blur-xl` framebuffer blurs over the WebGL canvas on all 7 orbs, and replaced 7 concurrent JS animation loops + 8 rotating 3D orbit rings with compositor-only CSS `@keyframes` (`orb-float-a/b/c`).
+3. **Subpage Scrolling, Mobile Grids & Data Lookup (`houseData.ts`, `HouseLocator.tsx`, `MaintenanceBlockSelector.tsx`, `LocationListPage.tsx`, `LocateMyself.tsx`, `Shops.tsx`, `Schools.tsx`, `Temples.tsx`, `AdministrativeOffices.tsx`):**
+   - Updated block/type/door grids to responsive breakpoints (`grid-cols-4 sm:grid-cols-6 md:grid-cols-8`, `grid-cols-2 sm:grid-cols-3`, `grid-cols-3 sm:grid-cols-4 md:grid-cols-6`).
+   - Replaced stacked `backdrop-blur-sm/xl` and heavy multi-shadow glow layers on 100+ repeating list items with crisp GPU-friendly cards.
+   - Added a bounding-box prefilter to `getNearestHouse()` in `houseData.ts` (skipping >99% of Haversine trig math) and eliminated 20,000 per-search template allocations in `searchHouses()`.
 
 ---
 

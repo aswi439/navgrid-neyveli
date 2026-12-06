@@ -210,3 +210,30 @@
     font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
 }
+
+/* Compositor-only GPU float animations for UpperHUD crystal orbs (zero main-thread JS ticks) */
+@keyframes orb-float-a {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(6px, -10px, 0) rotate(3deg); }
+}
+@keyframes orb-float-b {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(-7px, 9px, 0) rotate(-3deg); }
+}
+@keyframes orb-float-c {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(8px, 8px, 0) rotate(2.5deg); }
+}
+
+.orb-float-a { animation: orb-float-a 6.8s ease-in-out infinite; will-change: transform; }
+.orb-float-b { animation: orb-float-b 7.6s ease-in-out infinite; will-change: transform; }
+.orb-float-c { animation: orb-float-c 8.4s ease-in-out infinite; will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .orb-float-a,
+  .orb-float-b,
+  .orb-float-c {
+    animation: none;
+  }
+}
+

@@ -189,37 +189,22 @@ export default function HouseLocator() {
             <div className="space-y-6">
               <h2 className="font-bold text-white drop-shadow-md text-2xl mb-6">Select a Block</h2>
               {blocksQuery.isLoading && <p className="text-center text-gray-300">Loading blocks...</p>}
-              <div className="grid grid-cols-8 gap-3">
+              <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2.5 sm:gap-3">
                 {allBlocks.map((block) => (
-                  <div
+                  <button
+                    type="button"
                     key={block.blockNumber}
+                    disabled={!block.hasData}
                     onClick={() => handleBlockSelect(block.blockNumber)}
-                    className={`group relative p-[2px] rounded-[12px] cursor-pointer transition-all ${
-                      block.hasData ? "hover:scale-110" : "opacity-50 cursor-not-allowed"
+                    className={`group relative rounded-xl border p-3 sm:py-4 text-center transition-all duration-150 ${
+                      block.hasData
+                        ? "cursor-pointer border-white/15 bg-zinc-950/80 hover:-translate-y-0.5 hover:border-teal-400/55 hover:bg-zinc-900/90 hover:shadow-[0_6px_20px_rgba(20,184,166,0.2)] active:scale-95"
+                        : "opacity-45 cursor-not-allowed border-white/10 bg-zinc-950/50"
                     }`}
-                    style={{
-                      background: block.hasData
-                        ? "radial-gradient(circle 60px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))"
-                        : "radial-gradient(circle 60px at 80% -10%, rgba(100,100,100,0.05), rgba(24,27,27,0.2))",
-                    }}
                   >
-                    {block.hasData && (
-                      <div className="absolute top-0 right-0 w-[50%] h-[50%] rounded-[80px] shadow-[0_0_15px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] transition-all duration-300 ease-out -z-10" />
-                    )}
-
-                    {block.hasData && (
-                      <div className="absolute bottom-0 left-0 w-[30px] h-[40%] rounded-[12px] transition-all duration-300 ease-out 
-                        bg-[radial-gradient(circle_40px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)] 
-                        shadow-[-2px_9px_30px_#00ff2d40] 
-                        group-hover:w-[50px] group-hover:shadow-[-4px_1px_35px_#00ff2d60]" />
-                    )}
-
-                    <div className="relative px-3 py-4 group-hover:scale-105 rounded-[10px] text-white bg-[radial-gradient(circle_60px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 transition-all duration-300 backdrop-blur-sm border border-white/10 text-center">
-                      <h3 className="font-bold text-lg">{block.blockNumber}</h3>
-                      <p className="text-xs text-gray-300">{block.hasData ? "✓" : "•"}</p>
-                      <div className="absolute inset-0 rounded-[10px] bg-[radial-gradient(circle_40px_at_0%_100%,_#00e1ff1a,_#0000ff11,_transparent)] z-[-1]" />
-                    </div>
-                  </div>
+                    <h3 className="font-bold text-base sm:text-lg text-white">{block.blockNumber}</h3>
+                    <p className="text-xs text-teal-300/90 mt-0.5">{block.hasData ? "✓" : "•"}</p>
+                  </button>
                 ))}
               </div>
               <p className="text-xs text-gray-300 text-center mt-4">✓ = Data available | • = Coming soon</p>
@@ -231,34 +216,22 @@ export default function HouseLocator() {
             <div className="space-y-4">
               <h2 className="font-bold text-white drop-shadow-md text-2xl mb-6">Select a Street</h2>
               {streetsQuery.isLoading && <p className="text-center text-gray-300">Loading streets...</p>}
-              <div className="space-y-3">
+              <div className="space-y-2.5">
                 {streetsQuery.data?.map((street) => (
-                  <div
+                  <button
+                    type="button"
                     key={street.streetName}
                     onClick={() => handleStreetSelect(street.streetName)}
-                    className="group relative p-[2px] rounded-[14px] cursor-pointer transition-all hover:scale-105"
-                    style={{
-                      background: "radial-gradient(circle 80px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))",
-                    }}
+                    className="w-full text-left group rounded-xl border border-white/12 bg-zinc-950/80 px-5 py-4 text-white transition-all duration-150 cursor-pointer hover:border-teal-400/50 hover:bg-zinc-900/90 hover:shadow-[0_4px_18px_rgba(20,184,166,0.16)]"
                   >
-                    <div className="absolute top-0 right-0 w-[65%] h-[60%] rounded-[100px] shadow-[0_0_20px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] transition-all duration-300 ease-out -z-10" />
-
-                    <div className="absolute bottom-0 left-0 w-[50px] h-[50%] rounded-[14px] transition-all duration-300 ease-out 
-                      bg-[radial-gradient(circle_60px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)] 
-                      shadow-[-2px_9px_40px_#00ff2d40] 
-                      group-hover:w-[80px] group-hover:shadow-[-4px_1px_45px_#00ff2d60]" />
-
-                    <div className="relative px-6 py-4 group-hover:scale-105 rounded-[12px] text-white bg-[radial-gradient(circle_80px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 transition-all duration-300 backdrop-blur-sm border border-white/10">
-                      <div className="flex items-center justify-between">
-                        <div>
-                          <h3 className="font-semibold text-white">{street.streetName}</h3>
-                          <p className="text-xs text-gray-300">Code: {street.streetCode}</p>
-                        </div>
-                        <span className="text-teal-300 font-semibold">→</span>
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="min-w-0">
+                        <h3 className="font-semibold text-white truncate">{street.streetName}</h3>
+                        <p className="text-xs text-gray-300 mt-0.5">Code: {street.streetCode}</p>
                       </div>
-                      <div className="absolute inset-0 rounded-[12px] bg-[radial-gradient(circle_60px_at_0%_100%,_#00e1ff1a,_#0000ff11,_transparent)] z-[-1]" />
+                      <span className="text-teal-300 font-semibold flex-shrink-0">→</span>
                     </div>
-                  </div>
+                  </button>
                 ))}
               </div>
             </div>
@@ -269,28 +242,16 @@ export default function HouseLocator() {
             <div className="space-y-4">
               <h2 className="font-bold text-white drop-shadow-md text-2xl mb-6">Select House Type</h2>
               {typesQuery.isLoading && <p className="text-center text-gray-300">Loading types...</p>}
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
                 {typesQuery.data?.map((type) => (
-                  <div
+                  <button
+                    type="button"
                     key={type}
                     onClick={() => handleTypeSelect(type)}
-                    className="group relative p-[2px] rounded-[14px] cursor-pointer transition-all hover:scale-110"
-                    style={{
-                      background: "radial-gradient(circle 80px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))",
-                    }}
+                    className="rounded-xl border border-white/15 bg-zinc-950/80 px-5 py-4 text-center text-white transition-all duration-150 cursor-pointer hover:-translate-y-0.5 hover:border-teal-400/55 hover:bg-zinc-900/90 hover:shadow-[0_6px_20px_rgba(20,184,166,0.2)] active:scale-95"
                   >
-                    <div className="absolute top-0 right-0 w-[65%] h-[60%] rounded-[100px] shadow-[0_0_20px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] transition-all duration-300 ease-out -z-10" />
-
-                    <div className="absolute bottom-0 left-0 w-[50px] h-[50%] rounded-[14px] transition-all duration-300 ease-out 
-                      bg-[radial-gradient(circle_60px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)] 
-                      shadow-[-2px_9px_40px_#00ff2d40] 
-                      group-hover:w-[80px] group-hover:shadow-[-4px_1px_45px_#00ff2d60]" />
-
-                    <div className="relative px-6 py-4 group-hover:scale-110 rounded-[12px] text-white bg-[radial-gradient(circle_80px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 transition-all duration-300 backdrop-blur-sm border border-white/10 text-center">
-                      <h3 className="font-bold text-lg text-teal-300">{type}</h3>
-                      <div className="absolute inset-0 rounded-[12px] bg-[radial-gradient(circle_60px_at_0%_100%,_#00e1ff1a,_#0000ff11,_transparent)] z-[-1]" />
-                    </div>
-                  </div>
+                    <h3 className="font-bold text-lg text-teal-300">{type}</h3>
+                  </button>
                 ))}
               </div>
             </div>
@@ -301,28 +262,16 @@ export default function HouseLocator() {
             <div className="space-y-4">
               <h2 className="font-bold text-white drop-shadow-md text-2xl mb-6">Select Door Number</h2>
               {doorsQuery.isLoading && <p className="text-center text-gray-300">Loading doors...</p>}
-              <div className="grid grid-cols-6 gap-2">
+              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-2.5">
                 {doorsQuery.data?.map((door) => (
-                  <div
+                  <button
+                    type="button"
                     key={door.door}
                     onClick={() => handleDoorSelect(door.door)}
-                    className="group relative p-[2px] rounded-[12px] cursor-pointer transition-all hover:scale-110"
-                    style={{
-                      background: "radial-gradient(circle 60px at 80% -10%, rgba(255,255,255,0.1), rgba(24,27,27,0.3))",
-                    }}
+                    className="rounded-xl border border-white/15 bg-zinc-950/80 px-3 py-3.5 text-center text-white transition-all duration-150 cursor-pointer hover:-translate-y-0.5 hover:border-teal-400/55 hover:bg-zinc-900/90 active:scale-95"
                   >
-                    <div className="absolute top-0 right-0 w-[50%] h-[50%] rounded-[80px] shadow-[0_0_15px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] transition-all duration-300 ease-out -z-10" />
-
-                    <div className="absolute bottom-0 left-0 w-[30px] h-[40%] rounded-[12px] transition-all duration-300 ease-out 
-                      bg-[radial-gradient(circle_40px_at_0%_100%,_#3fff75,_#00ff8050,_transparent)] 
-                      shadow-[-2px_9px_30px_#00ff2d40] 
-                      group-hover:w-[50px] group-hover:shadow-[-4px_1px_35px_#00ff2d60]" />
-
-                    <div className="relative px-3 py-4 group-hover:scale-110 rounded-[10px] text-white bg-[radial-gradient(circle_60px_at_80%_-50%,_rgba(119,119,119,0.2),_rgba(15,17,17,0.6))] z-10 transition-all duration-300 backdrop-blur-sm border border-white/10 text-center">
-                      <p className="font-semibold text-white">{door.door}</p>
-                      <div className="absolute inset-0 rounded-[10px] bg-[radial-gradient(circle_40px_at_0%_100%,_#00e1ff1a,_#0000ff11,_transparent)] z-[-1]" />
-                    </div>
-                  </div>
+                    <p className="font-semibold text-white">{door.door}</p>
+                  </button>
                 ))}
               </div>
             </div>
