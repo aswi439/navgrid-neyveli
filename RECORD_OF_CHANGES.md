@@ -15,7 +15,24 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 007** (December 7, 2026): Eliminate Spline Start-Animation Replay on Route Return
 - **Entry 008** (December 7, 2026): Home Card UI Alignment & Low-Spec Device Performance Optimization *(Reverted in Entry 009)*
 - **Entry 009** (December 7, 2026): Complete Rollback of UI & Design Changes to Commit `a178a63`
+- **Entry 010** (December 7, 2026): Home Feature Card Height & Alignment Fix (Preserving Original Theme)
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 010: Home Feature Card Height & Alignment Fix
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Fixed vertical height mismatches and uneven bottom/top edges across the 5 Home page `FeatureCard` boxes (`Locate Houses`, `Smart Code Search`, `Public Amenities`, `Locate Myself`, and `Admin Offices & Community Halls`) while strictly preserving the exact existing green-glow radial glassmorphic visual design, typography, HUD, and subpages.
+
+### 2. Root Cause & Changes Applied
+- **`client/src/pages/Home.tsx`**:
+  - Changed the top 2-card row from `items-end` to `items-stretch` and added `h-full` to its card wrapper containers so `Locate Houses` and `Smart Code Search` align cleanly on both top and bottom edges regardless of 1-line vs 2-line description wrapping.
+  - Added `items-stretch` to the bottom 3-card grid and `h-full` to both the outer gradient border wrapper and inner card surface (`flex flex-col justify-between`) of `FeatureCard`, preventing `Locate Myself` and `Admin Offices & Community Halls` from stopping short above the outer card frame and bottom-left green corner glow.
+  - Placed the `● Active` / `● Coming Soon` pill inside a consistent bottom-aligned row (`pl-16 pt-3`) aligned with the text column so status badges sit on an even horizontal baseline across each row.
 
 ---
 
