@@ -13,8 +13,23 @@ This document is the dedicated, separate chronological record of all changes, mo
 - **Entry 005** (December 7, 2026): Direct Route Navigation for Floating 3D Crystal Orbs
 - **Entry 006** (December 7, 2026): Persistent 3D Spline Robot Mounting Across Route Changes
 - **Entry 007** (December 7, 2026): Eliminate Spline Start-Animation Replay on Route Return
-- **Entry 008** (December 7, 2026): Home Card UI Alignment & Low-Spec Device Performance Optimization
+- **Entry 008** (December 7, 2026): Home Card UI Alignment & Low-Spec Device Performance Optimization *(Reverted in Entry 009)*
+- **Entry 009** (December 7, 2026): Complete Rollback of UI & Design Changes to Commit `a178a63`
 - *(Future modifications and fixes will be appended sequentially below)*
+
+---
+
+## 📅 Entry 009: Complete Rollback of UI & Design Changes to Commit `a178a63`
+**Date:** December 7, 2026  
+**Author:** Antigravity AI Assistant  
+**Status:** Completed  
+
+### 1. Objective & Scope
+- Reverted all UI, design, styling, and optimization edits introduced in Entry 008 (`61f1aba`) per user feedback, restoring `client/` byte-for-byte to commit `a178a63`.
+
+### 2. Restored Files
+- Checked out exact `a178a63` versions of `Home.tsx`, `UpperHUD.tsx`, `splite.tsx`, `spotlight.tsx`, `index.css`, `houseData.ts`, `LocationListPage.tsx`, `AdministrativeOffices.tsx`, `HouseLocator.tsx`, `LocateMyself.tsx`, `MaintenanceBlockSelector.tsx`, `Schools.tsx`, `Shops.tsx`, and `Temples.tsx`.
+- Preserved direct floating crystal orb navigation (Entry 005) and persistent Spline 3D robot mounting without Start-animation replay (Entries 006 & 007).
 
 ---
 

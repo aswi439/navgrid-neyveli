@@ -258,10 +258,8 @@ export function searchHouses(query: string, limit = 50): HouseResult[] {
     if (h.street.includes(q)) score += 10;
     if (h.type.includes(q)) score += 8;
     if (h.door === q || h.door === normalizedDoor) score += 12;
-    if (score === 0 && q.includes(" ")) {
-      const composite = `BLOCK ${h.block} ${h.street} ${h.type} ${h.door}`;
-      if (composite.includes(q)) score += 6;
-    }
+    const composite = `BLOCK ${h.block} ${h.street} ${h.type} ${h.door}`;
+    if (composite.includes(q)) score += 6;
 
     if (score > 0) results.push({ score, h });
   }
@@ -279,28 +277,16 @@ export function getNearestHouse(
   let nearest: RawHouse | null = null;
   let minDistance = maxDistance;
 
-  // Fast bounding-box prefilter eliminates >99% of houses before trigonometric math
-  const latRad = (latitude * Math.PI) / 180;
-  const maxLatDelta = maxDistance / 110.574;
-  const cosLat = Math.max(0.01, Math.cos(latRad));
-  const maxLonDelta = maxDistance / (111.32 * cosLat);
   const R = 6371; // km
-
   for (const h of houses) {
-    if (
-      Math.abs(h.lat - latitude) > maxLatDelta ||
-      Math.abs(h.lng - longitude) > maxLonDelta
-    ) {
-      continue;
-    }
-
     const dLat = ((h.lat - latitude) * Math.PI) / 180;
     const dLon = ((h.lng - longitude) * Math.PI) / 180;
-    const sinHalfLat = Math.sin(dLat / 2);
-    const sinHalfLon = Math.sin(dLon / 2);
     const a =
-      sinHalfLat * sinHalfLat +
-      cosLat * Math.cos((h.lat * Math.PI) / 180) * sinHalfLon * sinHalfLon;
+      Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos((latitude * Math.PI) / 180) *
+        Math.cos((h.lat * Math.PI) / 180) *
+        Math.sin(dLon / 2) *
+        Math.sin(dLon / 2);
     const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     const distance = R * c;
 

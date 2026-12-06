@@ -54,12 +54,12 @@ export default function LocateMyself() {
     }
   };
 
-  const glassCard = "rounded-2xl border border-white/15 bg-zinc-950/80 shadow-[0_8px_28px_rgba(0,0,0,0.45)]";
+  const glassCard = "rounded-2xl border border-white/15 bg-white/5 backdrop-blur-xl shadow-[0_0_25px_rgba(20,184,166,0.15),0_0_50px_rgba(59,130,246,0.08)]";
 
   return (
     <div className="min-h-screen bg-transparent flex flex-col">
       {/* Header */}
-      <header className="bg-zinc-950/85 border-b border-white/10 sticky top-0 z-10">
+      <header className="bg-white/5 backdrop-blur-md border-b border-white/10 sticky top-0 z-10">
         <div className="container mx-auto px-4 py-4 flex items-center gap-3">
           <button
             onClick={() => setLocation("/")}
